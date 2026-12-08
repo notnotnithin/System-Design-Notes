@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seat booking states · State machine</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --color-paper:   #2d3142;
+      --color-ink:     #f5f5f5;
+      --color-muted:   #bfc0c0;
+      --color-accent:  #f08a59;
+      --font-sans:     'Geist', system-ui, sans-serif;
+      --font-serif:    'Instrument Serif', serif;
+      --font-mono:     'Geist Mono', ui-monospace, monospace;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--color-paper);
+      color: var(--color-ink);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3rem 2rem;
+    }
+
+    .frame { max-width: 1200px; width: 100%; }
+
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--color-muted);
+      margin-bottom: 0.5rem;
+    }
+
+    h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.5rem, 2.4vw + 0.75rem, 2rem);
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      color: var(--color-ink);
+      margin-bottom: 1.5rem;
+    }
+
+    .diagram-container { width: 100%; overflow-x: auto; }
+    svg { width: 100%; min-width: 900px; display: block; }
+    @media print { .diagram-container { overflow-x: visible; } svg { min-width: 0; } }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">State machine · Diagram Design</p>
+    <h1>Seat booking states</h1>
+
+    <div class="diagram-container">
+    <svg viewBox="0 0 900 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="seat-booking-states-title seat-booking-states-desc">
+      <title id="seat-booking-states-title">Seat booking states</title>
+      <desc id="seat-booking-states-desc">State machine: a seat is AVAILABLE, becomes LOCKED on lockSeats, then BOOKED when payment succeeds or back to AVAILABLE when payment fails.</desc>
+        <defs>
+          <pattern id="seat-booking-states-dots" width="22" height="22" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(245,245,245,0.10)"/>
+          </pattern>
+          <marker id="seat-booking-states-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#bfc0c0"/></marker>
+          <marker id="seat-booking-states-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#f08a59"/></marker>
+        </defs>
+
+        <rect width="100%" height="100%" fill="#2d3142"/>
+        <rect width="100%" height="100%" fill="url(#seat-booking-states-dots)" opacity="0.55"/>
+
+        <path d="M 160 70 L 160 120" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#seat-booking-states-arrow)"/>
+        <path d="M 240 144 L 360 144" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#seat-booking-states-arrow)"/>
+        <path d="M 360 168 L 240 168" fill="none" stroke="#bfc0c0" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#seat-booking-states-arrow)"/>
+        <path d="M 520 156 L 640 156" fill="none" stroke="#f08a59" stroke-width="1.4" marker-end="url(#seat-booking-states-arrow-accent)"/>
+        <path d="M 800 156 L 840 156" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#seat-booking-states-arrow)"/>
+
+        <rect x="268" y="122" width="64" height="12" rx="2" fill="#2d3142"/>
+        <text x="300" y="131" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">LOCK SEATS</text>
+        <rect x="257" y="178" width="86" height="12" rx="2" fill="#2d3142"/>
+        <text x="300" y="187" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">PAYMENT FAILED</text>
+        <rect x="548" y="134" width="64" height="12" rx="2" fill="#2d3142"/>
+        <text x="580" y="143" fill="#f08a59" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">PAYMENT OK</text>
+
+        <circle cx="160" cy="64" r="6" fill="#f5f5f5"/>
+        <circle cx="848" cy="156" r="8" fill="none" stroke="#f5f5f5" stroke-width="1"/>
+        <circle cx="848" cy="156" r="5" fill="#f5f5f5"/>
+        <rect x="80" y="120" width="160" height="72" rx="8" fill="#393e53" stroke="#f5f5f5" stroke-width="1"/>
+        <rect x="88" y="128" width="40" height="12" rx="2" fill="transparent" stroke="rgba(245,245,245,0.40)" stroke-width="0.8"/>
+        <text x="108" y="137" fill="#f5f5f5" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">STATE</text>
+        <text x="160" y="168" fill="#f5f5f5" font-size="14" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">AVAILABLE</text>
+        <rect x="360" y="120" width="160" height="72" rx="8" fill="#393e53" stroke="#f5f5f5" stroke-width="1"/>
+        <rect x="368" y="128" width="40" height="12" rx="2" fill="transparent" stroke="rgba(245,245,245,0.40)" stroke-width="0.8"/>
+        <text x="388" y="137" fill="#f5f5f5" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">STATE</text>
+        <text x="440" y="168" fill="#f5f5f5" font-size="14" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">LOCKED</text>
+        <rect x="640" y="120" width="160" height="72" rx="8" fill="rgba(240,138,89,0.10)" stroke="#f08a59" stroke-width="1"/>
+        <rect x="648" y="128" width="40" height="12" rx="2" fill="transparent" stroke="rgba(240,138,89,0.50)" stroke-width="0.8"/>
+        <text x="668" y="137" fill="#f08a59" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">STATE</text>
+        <text x="720" y="168" fill="#f5f5f5" font-size="14" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">BOOKED</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

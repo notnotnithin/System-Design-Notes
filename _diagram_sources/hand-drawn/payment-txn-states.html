@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payment transaction states · State machine</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --color-paper:   #2d3142;
+      --color-ink:     #f5f5f5;
+      --color-muted:   #bfc0c0;
+      --color-accent:  #f08a59;
+      --font-sans:     'Geist', system-ui, sans-serif;
+      --font-serif:    'Instrument Serif', serif;
+      --font-mono:     'Geist Mono', ui-monospace, monospace;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--color-paper);
+      color: var(--color-ink);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3rem 2rem;
+    }
+
+    .frame { max-width: 1200px; width: 100%; }
+
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--color-muted);
+      margin-bottom: 0.5rem;
+    }
+
+    h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.5rem, 2.4vw + 0.75rem, 2rem);
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      color: var(--color-ink);
+      margin-bottom: 1.5rem;
+    }
+
+    .diagram-container { width: 100%; overflow-x: auto; }
+    svg { width: 100%; min-width: 720px; display: block; }
+    @media print { .diagram-container { overflow-x: visible; } svg { min-width: 0; } }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">State machine · Diagram Design</p>
+    <h1>Payment transaction states</h1>
+
+    <div class="diagram-container">
+    <svg viewBox="0 0 720 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="payment-txn-states-title payment-txn-states-desc">
+      <title id="payment-txn-states-title">Payment transaction states</title>
+      <desc id="payment-txn-states-desc">State machine: a transaction starts PENDING and ends SUCCESS or FAILURE when the processor responds.</desc>
+        <defs>
+          <pattern id="payment-txn-states-dots" width="22" height="22" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(245,245,245,0.10)"/>
+          </pattern>
+          <marker id="payment-txn-states-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#bfc0c0"/></marker>
+          <marker id="payment-txn-states-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#f08a59"/></marker>
+        </defs>
+
+        <rect width="100%" height="100%" fill="#2d3142"/>
+        <rect width="100%" height="100%" fill="url(#payment-txn-states-dots)" opacity="0.55"/>
+
+        <path d="M 170 94 L 170 160" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#payment-txn-states-arrow)"/>
+        <path d="M 260 184 L 322 184 A 8 8 0 0 0 330 176 L 330 124 A 8 8 0 0 1 338 116 L 420 116" fill="none" stroke="#f08a59" stroke-width="1.4" marker-end="url(#payment-txn-states-arrow-accent)"/>
+        <path d="M 260 208 L 342 208 A 8 8 0 0 1 350 216 L 350 268 A 8 8 0 0 0 358 276 L 420 276" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#payment-txn-states-arrow)"/>
+
+        <rect x="178" y="118" width="86" height="12" rx="2" fill="#2d3142"/>
+        <text x="221" y="127" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">VALIDATE, SAVE</text>
+        <rect x="349" y="94" width="53" height="12" rx="2" fill="#2d3142"/>
+        <text x="375.5" y="103" fill="#f08a59" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">CALLBACK</text>
+        <rect x="359" y="286" width="53" height="12" rx="2" fill="#2d3142"/>
+        <text x="385.5" y="295" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">CALLBACK</text>
+
+        <circle cx="170" cy="88" r="6" fill="#f5f5f5"/>
+        <rect x="80" y="160" width="180" height="72" rx="8" fill="#393e53" stroke="#f5f5f5" stroke-width="1"/>
+        <rect x="88" y="168" width="40" height="12" rx="2" fill="transparent" stroke="rgba(245,245,245,0.40)" stroke-width="0.8"/>
+        <text x="108" y="177" fill="#f5f5f5" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">STATE</text>
+        <text x="170" y="208" fill="#f5f5f5" font-size="14" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">PENDING</text>
+        <rect x="420" y="80" width="160" height="72" rx="8" fill="rgba(240,138,89,0.10)" stroke="#f08a59" stroke-width="1"/>
+        <rect x="428" y="88" width="40" height="12" rx="2" fill="transparent" stroke="rgba(240,138,89,0.50)" stroke-width="0.8"/>
+        <text x="448" y="97" fill="#f08a59" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">STATE</text>
+        <text x="500" y="128" fill="#f5f5f5" font-size="14" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">SUCCESS</text>
+        <rect x="420" y="240" width="160" height="72" rx="8" fill="#393e53" stroke="#f5f5f5" stroke-width="1"/>
+        <rect x="428" y="248" width="40" height="12" rx="2" fill="transparent" stroke="rgba(245,245,245,0.40)" stroke-width="0.8"/>
+        <text x="448" y="257" fill="#f5f5f5" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">STATE</text>
+        <text x="500" y="288" fill="#f5f5f5" font-size="14" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">FAILURE</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

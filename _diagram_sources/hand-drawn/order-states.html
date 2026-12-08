@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order states · State machine</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --color-paper:   #2d3142;
+      --color-ink:     #f5f5f5;
+      --color-muted:   #bfc0c0;
+      --color-accent:  #f08a59;
+      --font-sans:     'Geist', system-ui, sans-serif;
+      --font-serif:    'Instrument Serif', serif;
+      --font-mono:     'Geist Mono', ui-monospace, monospace;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--color-paper);
+      color: var(--color-ink);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3rem 2rem;
+    }
+
+    .frame { max-width: 1200px; width: 100%; }
+
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--color-muted);
+      margin-bottom: 0.5rem;
+    }
+
+    h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.5rem, 2.4vw + 0.75rem, 2rem);
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      color: var(--color-ink);
+      margin-bottom: 1.5rem;
+    }
+
+    .diagram-container { width: 100%; overflow-x: auto; }
+    svg { width: 100%; min-width: 980px; display: block; }
+    @media print { .diagram-container { overflow-x: visible; } svg { min-width: 0; } }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">State machine · Diagram Design</p>
+    <h1>Order states</h1>
+
+    <div class="diagram-container">
+    <svg viewBox="0 0 980 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="order-states-title order-states-desc">
+      <title id="order-states-title">Order states</title>
+      <desc id="order-states-desc">State machine: an order is Placed, becomes Paid on payment success or CANCELLED, then Paid orders are DELIVERED or UNDELIVERED, and DELIVERED orders can be RETURNED.</desc>
+        <defs>
+          <pattern id="order-states-dots" width="22" height="22" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(245,245,245,0.10)"/>
+          </pattern>
+          <marker id="order-states-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#bfc0c0"/></marker>
+          <marker id="order-states-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#f08a59"/></marker>
+        </defs>
+
+        <rect width="100%" height="100%" fill="#2d3142"/>
+        <rect width="100%" height="100%" fill="url(#order-states-dots)" opacity="0.55"/>
+
+        <path d="M 130 70 L 130 120" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#order-states-arrow)"/>
+        <path d="M 200 156 L 300 156" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#order-states-arrow)"/>
+        <path d="M 440 156 L 540 156" fill="none" stroke="#f08a59" stroke-width="1.4" marker-end="url(#order-states-arrow-accent)"/>
+        <path d="M 680 156 L 780 156" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#order-states-arrow)"/>
+        <path d="M 130 192 L 130 280" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#order-states-arrow)"/>
+        <path d="M 370 192 L 370 280" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#order-states-arrow)"/>
+
+        <rect x="218" y="134" width="64" height="12" rx="2" fill="#2d3142"/>
+        <text x="250" y="143" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">PAYMENT OK</text>
+        <rect x="378" y="230" width="80" height="12" rx="2" fill="#2d3142"/>
+        <text x="418" y="239" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">NOT DELIVERED</text>
+
+        <circle cx="130" cy="64" r="6" fill="#f5f5f5"/>
+        <rect x="60" y="120" width="140" height="72" rx="8" fill="#393e53" stroke="#f5f5f5" stroke-width="1"/>
+        <rect x="68" y="128" width="40" height="12" rx="2" fill="transparent" stroke="rgba(245,245,245,0.40)" stroke-width="0.8"/>
+        <text x="88" y="137" fill="#f5f5f5" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">STATE</text>
+        <text x="130" y="168" fill="#f5f5f5" font-size="14" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Placed</text>
+        <rect x="300" y="120" width="140" height="72" rx="8" fill="#393e53" stroke="#f5f5f5" stroke-width="1"/>
+        <rect x="308" y="128" width="40" height="12" rx="2" fill="transparent" stroke="rgba(245,245,245,0.40)" stroke-width="0.8"/>
+        <text x="328" y="137" fill="#f5f5f5" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">STATE</text>
+        <text x="370" y="168" fill="#f5f5f5" font-size="14" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Paid</text>
+        <rect x="540" y="120" width="140" height="72" rx="8" fill="rgba(240,138,89,0.10)" stroke="#f08a59" stroke-width="1"/>
+        <rect x="548" y="128" width="40" height="12" rx="2" fill="transparent" stroke="rgba(240,138,89,0.50)" stroke-width="0.8"/>
+        <text x="568" y="137" fill="#f08a59" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">STATE</text>
+        <text x="610" y="168" fill="#f5f5f5" font-size="14" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">DELIVERED</text>
+        <rect x="780" y="120" width="140" height="72" rx="8" fill="#393e53" stroke="#f5f5f5" stroke-width="1"/>
+        <rect x="788" y="128" width="40" height="12" rx="2" fill="transparent" stroke="rgba(245,245,245,0.40)" stroke-width="0.8"/>
+        <text x="808" y="137" fill="#f5f5f5" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">STATE</text>
+        <text x="850" y="168" fill="#f5f5f5" font-size="14" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">RETURNED</text>
+        <rect x="60" y="280" width="140" height="72" rx="8" fill="#393e53" stroke="#f5f5f5" stroke-width="1"/>
+        <rect x="68" y="288" width="40" height="12" rx="2" fill="transparent" stroke="rgba(245,245,245,0.40)" stroke-width="0.8"/>
+        <text x="88" y="297" fill="#f5f5f5" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">STATE</text>
+        <text x="130" y="328" fill="#f5f5f5" font-size="14" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">CANCELLED</text>
+        <rect x="300" y="280" width="140" height="72" rx="8" fill="#393e53" stroke="#f5f5f5" stroke-width="1"/>
+        <rect x="308" y="288" width="40" height="12" rx="2" fill="transparent" stroke="rgba(245,245,245,0.40)" stroke-width="0.8"/>
+        <text x="328" y="297" fill="#f5f5f5" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">STATE</text>
+        <text x="370" y="328" fill="#f5f5f5" font-size="14" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">UNDELIVERED</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

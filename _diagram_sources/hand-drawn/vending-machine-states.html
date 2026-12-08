@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vending machine states · State machine</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --color-paper:   #2d3142;
+      --color-ink:     #f5f5f5;
+      --color-muted:   #bfc0c0;
+      --color-accent:  #f08a59;
+      --font-sans:     'Geist', system-ui, sans-serif;
+      --font-serif:    'Instrument Serif', serif;
+      --font-mono:     'Geist Mono', ui-monospace, monospace;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--color-paper);
+      color: var(--color-ink);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3rem 2rem;
+    }
+
+    .frame { max-width: 1200px; width: 100%; }
+
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--color-muted);
+      margin-bottom: 0.5rem;
+    }
+
+    h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.5rem, 2.4vw + 0.75rem, 2rem);
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      color: var(--color-ink);
+      margin-bottom: 1.5rem;
+    }
+
+    .diagram-container { width: 100%; overflow-x: auto; }
+    svg { width: 100%; min-width: 960px; display: block; }
+    @media print { .diagram-container { overflow-x: visible; } svg { min-width: 0; } }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">State machine · Diagram Design</p>
+    <h1>Vending machine states</h1>
+
+    <div class="diagram-container">
+    <svg viewBox="0 0 960 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="vending-machine-states-title vending-machine-states-desc">
+      <title id="vending-machine-states-title">Vending machine states</title>
+      <desc id="vending-machine-states-desc">State machine: Idle moves to HasMoney on the insert coin button, then to Selection, then to Dispense and back to Idle; refunds return to Idle.</desc>
+        <defs>
+          <pattern id="vending-machine-states-dots" width="22" height="22" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(245,245,245,0.10)"/>
+          </pattern>
+          <marker id="vending-machine-states-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#bfc0c0"/></marker>
+          <marker id="vending-machine-states-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#f08a59"/></marker>
+        </defs>
+
+        <rect width="100%" height="100%" fill="#2d3142"/>
+        <rect width="100%" height="100%" fill="url(#vending-machine-states-dots)" opacity="0.55"/>
+
+        <path d="M 50 156 L 80 156" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#vending-machine-states-arrow)"/>
+        <path d="M 240 144 L 360 144" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#vending-machine-states-arrow)"/>
+        <path d="M 360 168 L 240 168" fill="none" stroke="#bfc0c0" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#vending-machine-states-arrow)"/>
+        <path d="M 520 156 L 640 156" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#vending-machine-states-arrow)"/>
+        <path d="M 408 192 L 408 208 A 8 8 0 0 0 416 216 L 464 216 A 8 8 0 0 0 472 208 L 472 192" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#vending-machine-states-arrow)"/>
+        <path d="M 676 192 L 676 208 A 8 8 0 0 0 684 216 L 716 216 A 8 8 0 0 0 724 208 L 724 192" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#vending-machine-states-arrow)"/>
+        <path d="M 768 192 L 768 300" fill="none" stroke="#f08a59" stroke-width="1.4" marker-end="url(#vending-machine-states-arrow-accent)"/>
+        <path d="M 720 120 L 720 88 A 8 8 0 0 0 712 80 L 128 80 A 8 8 0 0 0 120 88 L 120 120" fill="none" stroke="#bfc0c0" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#vending-machine-states-arrow)"/>
+        <path d="M 640 336 L 168 336 A 8 8 0 0 1 160 328 L 160 192" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#vending-machine-states-arrow)"/>
+
+        <rect x="260" y="122" width="80" height="12" rx="2" fill="#2d3142"/>
+        <text x="300" y="131" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">INSERT BUTTON</text>
+        <rect x="279" y="178" width="42" height="12" rx="2" fill="#2d3142"/>
+        <text x="300" y="187" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">REFUND</text>
+        <rect x="543" y="134" width="75" height="12" rx="2" fill="#2d3142"/>
+        <text x="580.5" y="143" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">START SELECT</text>
+        <rect x="406" y="224" width="69" height="12" rx="2" fill="#2d3142"/>
+        <text x="440.5" y="233" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">INSERT COIN</text>
+        <rect x="668" y="224" width="64" height="12" rx="2" fill="#2d3142"/>
+        <text x="700" y="233" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">NOT ENOUGH</text>
+        <rect x="776" y="240" width="75" height="12" rx="2" fill="#2d3142"/>
+        <text x="813.5" y="249" fill="#f08a59" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">ENOUGH MONEY</text>
+        <rect x="399" y="58" width="42" height="12" rx="2" fill="#2d3142"/>
+        <text x="420" y="67" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">REFUND</text>
+        <rect x="360" y="314" width="80" height="12" rx="2" fill="#2d3142"/>
+        <text x="400" y="323" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">RETURN CHANGE</text>
+
+        <circle cx="44" cy="156" r="6" fill="#f5f5f5"/>
+        <rect x="80" y="120" width="160" height="72" rx="8" fill="#393e53" stroke="#f5f5f5" stroke-width="1"/>
+        <rect x="88" y="128" width="40" height="12" rx="2" fill="transparent" stroke="rgba(245,245,245,0.40)" stroke-width="0.8"/>
+        <text x="108" y="137" fill="#f5f5f5" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">STATE</text>
+        <text x="160" y="168" fill="#f5f5f5" font-size="14" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Idle</text>
+        <rect x="360" y="120" width="160" height="72" rx="8" fill="#393e53" stroke="#f5f5f5" stroke-width="1"/>
+        <rect x="368" y="128" width="40" height="12" rx="2" fill="transparent" stroke="rgba(245,245,245,0.40)" stroke-width="0.8"/>
+        <text x="388" y="137" fill="#f5f5f5" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">STATE</text>
+        <text x="440" y="168" fill="#f5f5f5" font-size="14" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">HasMoney</text>
+        <rect x="640" y="120" width="160" height="72" rx="8" fill="#393e53" stroke="#f5f5f5" stroke-width="1"/>
+        <rect x="648" y="128" width="40" height="12" rx="2" fill="transparent" stroke="rgba(245,245,245,0.40)" stroke-width="0.8"/>
+        <text x="668" y="137" fill="#f5f5f5" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">STATE</text>
+        <text x="720" y="168" fill="#f5f5f5" font-size="14" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Selection</text>
+        <rect x="640" y="300" width="160" height="72" rx="8" fill="rgba(240,138,89,0.10)" stroke="#f08a59" stroke-width="1"/>
+        <rect x="648" y="308" width="40" height="12" rx="2" fill="transparent" stroke="rgba(240,138,89,0.50)" stroke-width="0.8"/>
+        <text x="668" y="317" fill="#f08a59" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">STATE</text>
+        <text x="720" y="348" fill="#f5f5f5" font-size="14" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Dispense</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

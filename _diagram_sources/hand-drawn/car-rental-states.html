@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Car rental booking states · State machine</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --color-paper:   #2d3142;
+      --color-ink:     #f5f5f5;
+      --color-muted:   #bfc0c0;
+      --color-accent:  #f08a59;
+      --font-sans:     'Geist', system-ui, sans-serif;
+      --font-serif:    'Instrument Serif', serif;
+      --font-mono:     'Geist Mono', ui-monospace, monospace;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--color-paper);
+      color: var(--color-ink);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3rem 2rem;
+    }
+
+    .frame { max-width: 1200px; width: 100%; }
+
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--color-muted);
+      margin-bottom: 0.5rem;
+    }
+
+    h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.5rem, 2.4vw + 0.75rem, 2rem);
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      color: var(--color-ink);
+      margin-bottom: 1.5rem;
+    }
+
+    .diagram-container { width: 100%; overflow-x: auto; }
+    svg { width: 100%; min-width: 900px; display: block; }
+    @media print { .diagram-container { overflow-x: visible; } svg { min-width: 0; } }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">State machine · Diagram Design</p>
+    <h1>Car rental booking states</h1>
+
+    <div class="diagram-container">
+    <svg viewBox="0 0 900 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="car-rental-states-title car-rental-states-desc">
+      <title id="car-rental-states-title">Car rental booking states</title>
+      <desc id="car-rental-states-desc">State machine: a booking is SCHEDULED on reserve, becomes IN_USE when the trip starts and COMPLETED when the vehicle is submitted, or CANCELLED from SCHEDULED.</desc>
+        <defs>
+          <pattern id="car-rental-states-dots" width="22" height="22" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(245,245,245,0.10)"/>
+          </pattern>
+          <marker id="car-rental-states-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#bfc0c0"/></marker>
+          <marker id="car-rental-states-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#f08a59"/></marker>
+        </defs>
+
+        <rect width="100%" height="100%" fill="#2d3142"/>
+        <rect width="100%" height="100%" fill="url(#car-rental-states-dots)" opacity="0.55"/>
+
+        <path d="M 160 70 L 160 120" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#car-rental-states-arrow)"/>
+        <path d="M 240 156 L 360 156" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#car-rental-states-arrow)"/>
+        <path d="M 520 156 L 640 156" fill="none" stroke="#f08a59" stroke-width="1.4" marker-end="url(#car-rental-states-arrow-accent)"/>
+        <path d="M 800 156 L 840 156" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#car-rental-states-arrow)"/>
+        <path d="M 160 192 L 160 260" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#car-rental-states-arrow)"/>
+        <path d="M 240 296 L 320 296" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#car-rental-states-arrow)"/>
+
+        <rect x="168" y="89" width="48" height="12" rx="2" fill="#2d3142"/>
+        <text x="192" y="98" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">RESERVE</text>
+        <rect x="268" y="134" width="64" height="12" rx="2" fill="#2d3142"/>
+        <text x="300" y="143" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">START TRIP</text>
+        <rect x="537" y="134" width="86" height="12" rx="2" fill="#2d3142"/>
+        <text x="580" y="143" fill="#f08a59" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">SUBMIT VEHICLE</text>
+        <rect x="168" y="220" width="42" height="12" rx="2" fill="#2d3142"/>
+        <text x="189" y="229" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">CANCEL</text>
+
+        <circle cx="160" cy="64" r="6" fill="#f5f5f5"/>
+        <circle cx="848" cy="156" r="8" fill="none" stroke="#f5f5f5" stroke-width="1"/>
+        <circle cx="848" cy="156" r="5" fill="#f5f5f5"/>
+        <circle cx="328" cy="296" r="8" fill="none" stroke="#f5f5f5" stroke-width="1"/>
+        <circle cx="328" cy="296" r="5" fill="#f5f5f5"/>
+        <rect x="80" y="120" width="160" height="72" rx="8" fill="#393e53" stroke="#f5f5f5" stroke-width="1"/>
+        <rect x="88" y="128" width="40" height="12" rx="2" fill="transparent" stroke="rgba(245,245,245,0.40)" stroke-width="0.8"/>
+        <text x="108" y="137" fill="#f5f5f5" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">STATE</text>
+        <text x="160" y="168" fill="#f5f5f5" font-size="14" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">SCHEDULED</text>
+        <rect x="360" y="120" width="160" height="72" rx="8" fill="#393e53" stroke="#f5f5f5" stroke-width="1"/>
+        <rect x="368" y="128" width="40" height="12" rx="2" fill="transparent" stroke="rgba(245,245,245,0.40)" stroke-width="0.8"/>
+        <text x="388" y="137" fill="#f5f5f5" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">STATE</text>
+        <text x="440" y="168" fill="#f5f5f5" font-size="14" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">IN_USE</text>
+        <rect x="640" y="120" width="160" height="72" rx="8" fill="rgba(240,138,89,0.10)" stroke="#f08a59" stroke-width="1"/>
+        <rect x="648" y="128" width="40" height="12" rx="2" fill="transparent" stroke="rgba(240,138,89,0.50)" stroke-width="0.8"/>
+        <text x="668" y="137" fill="#f08a59" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">STATE</text>
+        <text x="720" y="168" fill="#f5f5f5" font-size="14" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">COMPLETED</text>
+        <rect x="80" y="260" width="160" height="72" rx="8" fill="#393e53" stroke="#f5f5f5" stroke-width="1"/>
+        <rect x="88" y="268" width="40" height="12" rx="2" fill="transparent" stroke="rgba(245,245,245,0.40)" stroke-width="0.8"/>
+        <text x="108" y="277" fill="#f5f5f5" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">STATE</text>
+        <text x="160" y="308" fill="#f5f5f5" font-size="14" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">CANCELLED</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meeting invite response states · State machine</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --color-paper:   #2d3142;
+      --color-ink:     #f5f5f5;
+      --color-muted:   #bfc0c0;
+      --color-accent:  #f08a59;
+      --font-sans:     'Geist', system-ui, sans-serif;
+      --font-serif:    'Instrument Serif', serif;
+      --font-mono:     'Geist Mono', ui-monospace, monospace;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--color-paper);
+      color: var(--color-ink);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3rem 2rem;
+    }
+
+    .frame { max-width: 1200px; width: 100%; }
+
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--color-muted);
+      margin-bottom: 0.5rem;
+    }
+
+    h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.5rem, 2.4vw + 0.75rem, 2rem);
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      color: var(--color-ink);
+      margin-bottom: 1.5rem;
+    }
+
+    .diagram-container { width: 100%; overflow-x: auto; }
+    svg { width: 100%; min-width: 960px; display: block; }
+    @media print { .diagram-container { overflow-x: visible; } svg { min-width: 0; } }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">State machine · Diagram Design</p>
+    <h1>Meeting invite response states</h1>
+
+    <div class="diagram-container">
+    <svg viewBox="0 0 960 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="meeting-response-states-title meeting-response-states-desc">
+      <title id="meeting-response-states-title">Meeting invite response states</title>
+      <desc id="meeting-response-states-desc">State machine: an invite starts NOT_RESPONDED and can become ACCEPTED, DECLINED or TENTATIVE; a TENTATIVE reply can later become ACCEPTED or DECLINED.</desc>
+        <defs>
+          <pattern id="meeting-response-states-dots" width="22" height="22" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(245,245,245,0.10)"/>
+          </pattern>
+          <marker id="meeting-response-states-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#bfc0c0"/></marker>
+          <marker id="meeting-response-states-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#f08a59"/></marker>
+        </defs>
+
+        <rect width="100%" height="100%" fill="#2d3142"/>
+        <rect width="100%" height="100%" fill="url(#meeting-response-states-dots)" opacity="0.55"/>
+
+        <path d="M 140 94 L 140 200" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#meeting-response-states-arrow)"/>
+        <path d="M 280 236 L 420 236" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#meeting-response-states-arrow)"/>
+        <path d="M 220 200 L 220 132 A 8 8 0 0 1 228 124 L 760 124" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#meeting-response-states-arrow)"/>
+        <path d="M 620 212 L 682 212 A 8 8 0 0 0 690 204 L 690 156 A 8 8 0 0 1 698 148 L 760 148" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#meeting-response-states-arrow)"/>
+        <path d="M 220 272 L 220 340 A 8 8 0 0 0 228 348 L 760 348" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#meeting-response-states-arrow)"/>
+        <path d="M 620 260 L 682 260 A 8 8 0 0 1 690 268 L 690 316 A 8 8 0 0 0 698 324 L 760 324" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#meeting-response-states-arrow)"/>
+
+        <rect x="63" y="140" width="69" height="12" rx="2" fill="#2d3142"/>
+        <text x="97.5" y="149" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">INVITE SENT</text>
+
+        <circle cx="140" cy="88" r="6" fill="#f5f5f5"/>
+        <rect x="80" y="200" width="200" height="72" rx="8" fill="#393e53" stroke="#f5f5f5" stroke-width="1"/>
+        <rect x="88" y="208" width="40" height="12" rx="2" fill="transparent" stroke="rgba(245,245,245,0.40)" stroke-width="0.8"/>
+        <text x="108" y="217" fill="#f5f5f5" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">STATE</text>
+        <text x="180" y="248" fill="#f5f5f5" font-size="14" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">NOT_RESPONDED</text>
+        <rect x="420" y="200" width="200" height="72" rx="8" fill="#393e53" stroke="#f5f5f5" stroke-width="1"/>
+        <rect x="428" y="208" width="40" height="12" rx="2" fill="transparent" stroke="rgba(245,245,245,0.40)" stroke-width="0.8"/>
+        <text x="448" y="217" fill="#f5f5f5" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">STATE</text>
+        <text x="520" y="248" fill="#f5f5f5" font-size="14" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">TENTATIVE</text>
+        <rect x="760" y="100" width="160" height="72" rx="8" fill="rgba(240,138,89,0.10)" stroke="#f08a59" stroke-width="1"/>
+        <rect x="768" y="108" width="40" height="12" rx="2" fill="transparent" stroke="rgba(240,138,89,0.50)" stroke-width="0.8"/>
+        <text x="788" y="117" fill="#f08a59" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">STATE</text>
+        <text x="840" y="148" fill="#f5f5f5" font-size="14" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">ACCEPTED</text>
+        <rect x="760" y="300" width="160" height="72" rx="8" fill="#393e53" stroke="#f5f5f5" stroke-width="1"/>
+        <rect x="768" y="308" width="40" height="12" rx="2" fill="transparent" stroke="rgba(245,245,245,0.40)" stroke-width="0.8"/>
+        <text x="788" y="317" fill="#f5f5f5" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">STATE</text>
+        <text x="840" y="348" fill="#f5f5f5" font-size="14" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">DECLINED</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>
