@@ -32,7 +32,7 @@ The same question can be asked in different ways: design a **data-resiliency** a
 <!-- diagram:15-0 -->
 **A single database is a single point of failure**
 
-![Diagram](diagrams/15_High_Availability_Architecture_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/15_High_Availability_Architecture_Notes-01.png)
 <!-- /diagram:15-0 -->
 
 
@@ -65,7 +65,7 @@ Take a client (mobile / PC), a **load balancer**, several applications (X, Y, Z)
 <!-- diagram:15-1 -->
 **Active-passive: one live primary, one replica**
 
-![Diagram](diagrams/15_High_Availability_Architecture_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/15_High_Availability_Architecture_Notes-02.png)
 <!-- /diagram:15-1 -->
 
 
@@ -110,7 +110,7 @@ Take a client (mobile / PC), a **load balancer**, several applications (X, Y, Z)
 <!-- diagram:15-2 -->
 **Active-active: both data centres read and write**
 
-![Diagram](diagrams/15_High_Availability_Architecture_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/15_High_Availability_Architecture_Notes-03.png)
 <!-- /diagram:15-2 -->
 
 

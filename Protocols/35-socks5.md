@@ -8,11 +8,11 @@
 
 ## Overview
 
-![SOCKS5 overview](images/35-socks5--overview.jpg)
+![SOCKS5 overview](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/35-socks5--overview.jpg)
 
 ### How the layers fit together (outer to inner)
 
-![Diagram](diagrams/35-socks5-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/35-socks5-01.png)
 
 ## In-depth explanation of the example (plain-language version)
 
@@ -80,23 +80,23 @@ After the success reply, **SOCKS steps aside**: the proxy just copies bytes both
 
 ### Step 1: TO THE PROXY – TCP to port 1080
 
-![SOCKS5 step 1](images/35-socks5--step1.jpg)
+![SOCKS5 step 1](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/35-socks5--step1.jpg)
 
 ### Step 2: GREETING – Version 5, and how to log in
 
-![SOCKS5 step 2](images/35-socks5--step2.jpg)
+![SOCKS5 step 2](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/35-socks5--step2.jpg)
 
 ### Step 3: WHERE TO? – Connect to www.example.com:443
 
-![SOCKS5 step 3](images/35-socks5--step3.jpg)
+![SOCKS5 step 3](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/35-socks5--step3.jpg)
 
 ### Step 4: IN THE TUNNEL – Copied both ways, unread
 
-![SOCKS5 step 4](images/35-socks5--step4.jpg)
+![SOCKS5 step 4](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/35-socks5--step4.jpg)
 
 ### Lesson summary
 
-![SOCKS5 summary](images/35-socks5--summary.jpg)
+![SOCKS5 summary](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/35-socks5--summary.jpg)
 
 ## Packet flow (whole lesson)
 
@@ -119,11 +119,11 @@ After the success reply, **SOCKS steps aside**: the proxy just copies bytes both
 
 ### Sequence diagram
 
-![Diagram](diagrams/35-socks5-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/35-socks5-02.png)
 
 *The lesson's own sequence diagram:*
 
-![SOCKS5 sequence](images/35-socks5--sequence.jpg)
+![SOCKS5 sequence](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/35-socks5--sequence.jpg)
 
 ## Packet decoder screenshots
 
@@ -133,19 +133,19 @@ The lesson's decoder view for the first, middle and last packet: headers, field 
 
 *192.168.1.10 → 192.0.2.80 · 66 B · t = 0.000s*
 
-![SOCKS5 packet 1 decode](images/35-socks5--packet1.jpg)
+![SOCKS5 packet 1 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/35-socks5--packet1.jpg)
 
 ### Packet 8: TCP – 443 → 40220 [SYN, ACK] Seq=0 Ack=1
 
 *203.0.113.10 → 192.0.2.80 · 74 B · t = 0.063s*
 
-![SOCKS5 packet 8 decode](images/35-socks5--packet8.jpg)
+![SOCKS5 packet 8 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/35-socks5--packet8.jpg)
 
 ### Packet 14: TLSv1.3 – Server Hello + encrypted handshake, 2 segments
 
 *192.0.2.80 → 192.168.1.10 · 2.9 KB · t = 0.108s*
 
-![SOCKS5 packet 14 decode](images/35-socks5--packet14.jpg)
+![SOCKS5 packet 14 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/35-socks5--packet14.jpg)
 
 ---
 

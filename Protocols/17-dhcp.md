@@ -8,11 +8,11 @@
 
 ## Overview
 
-![DHCP overview](images/17-dhcp--overview.jpg)
+![DHCP overview](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/17-dhcp--overview.jpg)
 
 ### How the layers fit together (outer to inner)
 
-![Diagram](diagrams/17-dhcp-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/17-dhcp-01.png)
 
 ## In-depth explanation of the example (plain-language version)
 
@@ -91,31 +91,31 @@ An address is only **leased**. To keep it:
 
 ### Step 1: NO ADDRESS YET – The laptop joins the network
 
-![DHCP step 1](images/17-dhcp--step1.jpg)
+![DHCP step 1](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/17-dhcp--step1.jpg)
 
 ### Step 2: DISCOVER – Shout to the whole network
 
-![DHCP step 2](images/17-dhcp--step2.jpg)
+![DHCP step 2](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/17-dhcp--step2.jpg)
 
 ### Step 3: OFFER – The router proposes an address
 
-![DHCP step 3](images/17-dhcp--step3.jpg)
+![DHCP step 3](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/17-dhcp--step3.jpg)
 
 ### Step 4: REQUEST – Accept, out loud
 
-![DHCP step 4](images/17-dhcp--step4.jpg)
+![DHCP step 4](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/17-dhcp--step4.jpg)
 
 ### Step 5: ACKNOWLEDGE – The address is the laptop’s
 
-![DHCP step 5](images/17-dhcp--step5.jpg)
+![DHCP step 5](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/17-dhcp--step5.jpg)
 
 ### Step 6: RENEW – Halfway through the lease
 
-![DHCP step 6](images/17-dhcp--step6.jpg)
+![DHCP step 6](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/17-dhcp--step6.jpg)
 
 ### Lesson summary
 
-![DHCP summary](images/17-dhcp--summary.jpg)
+![DHCP summary](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/17-dhcp--summary.jpg)
 
 ## Packet flow (whole lesson)
 
@@ -130,11 +130,11 @@ An address is only **leased**. To keep it:
 
 ### Sequence diagram
 
-![Diagram](diagrams/17-dhcp-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/17-dhcp-02.png)
 
 *The lesson's own sequence diagram:*
 
-![DHCP sequence](images/17-dhcp--sequence.jpg)
+![DHCP sequence](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/17-dhcp--sequence.jpg)
 
 ## Packet decoder screenshots
 
@@ -144,19 +144,19 @@ The lesson's decoder view for the first, middle and last packet: headers, field 
 
 *0.0.0.0 → 255.255.255.255 · 342 B · t = 0.000s*
 
-![DHCP packet 1 decode](images/17-dhcp--packet1.jpg)
+![DHCP packet 1 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/17-dhcp--packet1.jpg)
 
 ### Packet 4: DHCP – DHCP ACK - Transaction ID 0x3903f326
 
 *192.168.1.1 → 192.168.1.10 · 342 B · t = 0.009s*
 
-![DHCP packet 4 decode](images/17-dhcp--packet4.jpg)
+![DHCP packet 4 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/17-dhcp--packet4.jpg)
 
 ### Packet 6: DHCP – DHCP ACK - Transaction ID 0x7a1c22e5
 
 *192.168.1.1 → 192.168.1.10 · 342 B · t = 43200.003s*
 
-![DHCP packet 6 decode](images/17-dhcp--packet6.jpg)
+![DHCP packet 6 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/17-dhcp--packet6.jpg)
 
 ---
 

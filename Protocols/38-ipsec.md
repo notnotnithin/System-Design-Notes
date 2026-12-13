@@ -8,11 +8,11 @@
 
 ## Overview
 
-![IPsec overview](images/38-ipsec--overview.jpg)
+![IPsec overview](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/38-ipsec--overview.jpg)
 
 ### How the layers fit together (outer to inner)
 
-![Diagram](diagrams/38-ipsec-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/38-ipsec-01.png)
 
 ## In-depth explanation of the example (plain-language version)
 
@@ -95,31 +95,31 @@ Four IKE messages agreed on the methods, found the router, proved both identitie
 
 ### Step 1: IKE_SA_INIT – Agree on algorithms, swap keys
 
-![IPsec step 1](images/38-ipsec--step1.jpg)
+![IPsec step 1](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/38-ipsec--step1.jpg)
 
 ### Step 2: A NAT IN THE WAY – So everything moves to port 4500
 
-![IPsec step 2](images/38-ipsec--step2.jpg)
+![IPsec step 2](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/38-ipsec--step2.jpg)
 
 ### Step 3: IKE_AUTH – Prove who you are, encrypted
 
-![IPsec step 3](images/38-ipsec--step3.jpg)
+![IPsec step 3](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/38-ipsec--step3.jpg)
 
 ### Step 4: INTO THE TUNNEL – The whole packet, encrypted
 
-![IPsec step 4](images/38-ipsec--step4.jpg)
+![IPsec step 4](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/38-ipsec--step4.jpg)
 
 ### Step 5: OUT AND BACK – Through the gateway and home again
 
-![IPsec step 5](images/38-ipsec--step5.jpg)
+![IPsec step 5](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/38-ipsec--step5.jpg)
 
 ### Step 6: WHICH VPN? – IPsec or WireGuard
 
-![IPsec step 6](images/38-ipsec--step6.jpg)
+![IPsec step 6](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/38-ipsec--step6.jpg)
 
 ### Lesson summary
 
-![IPsec summary](images/38-ipsec--summary.jpg)
+![IPsec summary](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/38-ipsec--summary.jpg)
 
 ## Packet flow (whole lesson)
 
@@ -136,11 +136,11 @@ Four IKE messages agreed on the methods, found the router, proved both identitie
 
 ### Sequence diagram
 
-![Diagram](diagrams/38-ipsec-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/38-ipsec-02.png)
 
 *The lesson's own sequence diagram:*
 
-![IPsec sequence](images/38-ipsec--sequence.jpg)
+![IPsec sequence](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/38-ipsec--sequence.jpg)
 
 ## Packet decoder screenshots
 
@@ -150,19 +150,19 @@ The lesson's decoder view for the first, middle and last packet: headers, field 
 
 *192.168.1.10 → 192.0.2.51 · 242 B · t = 0.000s*
 
-![IPsec packet 1 decode](images/38-ipsec--packet1.jpg)
+![IPsec packet 1 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/38-ipsec--packet1.jpg)
 
 ### Packet 5: ESP – ESP (SPI=0xc5a1e7d2)
 
 *192.168.1.10 → 192.0.2.51 · 130 B · t = 0.070s*
 
-![IPsec packet 5 decode](images/38-ipsec--packet5.jpg)
+![IPsec packet 5 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/38-ipsec--packet5.jpg)
 
 ### Packet 8: ESP – ESP (SPI=0x8b3f6a11)
 
 *192.0.2.51 → 192.168.1.10 · 130 B · t = 0.105s*
 
-![IPsec packet 8 decode](images/38-ipsec--packet8.jpg)
+![IPsec packet 8 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/38-ipsec--packet8.jpg)
 
 ---
 

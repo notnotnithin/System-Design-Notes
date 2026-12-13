@@ -8,11 +8,11 @@
 
 ## Overview
 
-![Wi-Fi overview](images/23-wi-fi--overview.jpg)
+![Wi-Fi overview](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/23-wi-fi--overview.jpg)
 
 ### How the layers fit together (outer to inner)
 
-![Diagram](diagrams/23-wi-fi-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/23-wi-fi-01.png)
 
 ## In-depth explanation of the example (plain-language version)
 
@@ -93,27 +93,27 @@ Anyone nearby can **record the four handshake messages** (they can even force a 
 
 ### Step 1: FIND THE NETWORK – A beacon, then a probe
 
-![Wi-Fi step 1](images/23-wi-fi--step1.jpg)
+![Wi-Fi step 1](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/23-wi-fi--step1.jpg)
 
 ### Step 2: JOIN THE NETWORK – Two formalities: hello, then join
 
-![Wi-Fi step 2](images/23-wi-fi--step2.jpg)
+![Wi-Fi step 2](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/23-wi-fi--step2.jpg)
 
 ### Step 3: MESSAGES 1 AND 2 – The 4-way handshake: nonces
 
-![Wi-Fi step 3](images/23-wi-fi--step3.jpg)
+![Wi-Fi step 3](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/23-wi-fi--step3.jpg)
 
 ### Step 4: MESSAGES 3 AND 4 – The 4-way handshake: keys
 
-![Wi-Fi step 4](images/23-wi-fi--step4.jpg)
+![Wi-Fi step 4](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/23-wi-fi--step4.jpg)
 
 ### Step 5: ENCRYPTED NOW – And what a listener could still do
 
-![Wi-Fi step 5](images/23-wi-fi--step5.jpg)
+![Wi-Fi step 5](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/23-wi-fi--step5.jpg)
 
 ### Lesson summary
 
-![Wi-Fi summary](images/23-wi-fi--summary.jpg)
+![Wi-Fi summary](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/23-wi-fi--summary.jpg)
 
 ## Packet flow (whole lesson)
 
@@ -134,11 +134,11 @@ Anyone nearby can **record the four handshake messages** (they can even force a 
 
 ### Sequence diagram
 
-![Diagram](diagrams/23-wi-fi-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/23-wi-fi-02.png)
 
 *The lesson's own sequence diagram:*
 
-![Wi-Fi sequence](images/23-wi-fi--sequence.jpg)
+![Wi-Fi sequence](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/23-wi-fi--sequence.jpg)
 
 ## Packet decoder screenshots
 
@@ -148,19 +148,19 @@ The lesson's decoder view for the first, middle and last packet: headers, field 
 
 *00:00:5e:00:53:01 → Broadcast · 279 B · t = 0.000s*
 
-![Wi-Fi packet 1 decode](images/23-wi-fi--packet1.jpg)
+![Wi-Fi packet 1 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/23-wi-fi--packet1.jpg)
 
 ### Packet 7: 802.11 – Association Response, AID 1
 
 *00:00:5e:00:53:01 → 00:00:5e:00:53:10 · 200 B · t = 0.054s*
 
-![Wi-Fi packet 7 decode](images/23-wi-fi--packet7.jpg)
+![Wi-Fi packet 7 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/23-wi-fi--packet7.jpg)
 
 ### Packet 12: 802.11 – QoS Data (encrypted)
 
 *00:00:5e:00:53:10 → Broadcast · 378 B · t = 0.080s*
 
-![Wi-Fi packet 12 decode](images/23-wi-fi--packet12.jpg)
+![Wi-Fi packet 12 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/23-wi-fi--packet12.jpg)
 
 ---
 

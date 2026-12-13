@@ -8,11 +8,11 @@
 
 ## Overview
 
-![UDP overview](images/10-udp--overview.jpg)
+![UDP overview](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/10-udp--overview.jpg)
 
 ### How the layers fit together (outer to inner)
 
-![Diagram](diagrams/10-udp-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/10-udp-01.png)
 
 ## In-depth explanation of the example (plain-language version)
 
@@ -83,27 +83,27 @@ Sound started with the very first packet (zero set-up time), each packet travell
 
 ### Step 1: SEND RIGHT AWAY – No handshake, data goes first
 
-![UDP step 1](images/10-udp--step1.jpg)
+![UDP step 1](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/10-udp--step1.jpg)
 
 ### Step 2: A STREAM OF DATAGRAMS – One every 20 ms, each on its own
 
-![UDP step 2](images/10-udp--step2.jpg)
+![UDP step 2](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/10-udp--step2.jpg)
 
 ### Step 3: LOST ON THE WAY – Nobody resends it
 
-![UDP step 3](images/10-udp--step3.jpg)
+![UDP step 3](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/10-udp--step3.jpg)
 
 ### Step 4: REPLIES COME BACK – The other voice comes back
 
-![UDP step 4](images/10-udp--step4.jpg)
+![UDP step 4](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/10-udp--step4.jpg)
 
 ### Step 5: THE APP DECIDES – Reliability is up to the app
 
-![UDP step 5](images/10-udp--step5.jpg)
+![UDP step 5](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/10-udp--step5.jpg)
 
 ### Lesson summary
 
-![UDP summary](images/10-udp--summary.jpg)
+![UDP summary](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/10-udp--summary.jpg)
 
 ## Packet flow (whole lesson)
 
@@ -123,11 +123,11 @@ Sound started with the very first packet (zero set-up time), each packet travell
 
 ### Sequence diagram
 
-![Diagram](diagrams/10-udp-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/10-udp-02.png)
 
 *The lesson's own sequence diagram:*
 
-![UDP sequence](images/10-udp--sequence.jpg)
+![UDP sequence](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/10-udp--sequence.jpg)
 
 ## Packet decoder screenshots
 
@@ -137,19 +137,19 @@ The lesson's decoder view for the first, middle and last packet: headers, field 
 
 *192.168.1.10 → 203.0.113.20 · 134 B · t = 0.000s*
 
-![UDP packet 1 decode](images/10-udp--packet1.jpg)
+![UDP packet 1 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/10-udp--packet1.jpg)
 
 ### Packet 6: UDP – 50000 → 5004 Len=92
 
 *192.168.1.10 → 203.0.113.20 · 134 B · t = 0.100s*
 
-![UDP packet 6 decode](images/10-udp--packet6.jpg)
+![UDP packet 6 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/10-udp--packet6.jpg)
 
 ### Packet 11: UDP – 5004 → 50000 Len=92
 
 *203.0.113.20 → 192.168.1.10 · 134 B · t = 0.190s*
 
-![UDP packet 11 decode](images/10-udp--packet11.jpg)
+![UDP packet 11 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/10-udp--packet11.jpg)
 
 ---
 

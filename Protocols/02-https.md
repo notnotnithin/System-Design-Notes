@@ -8,11 +8,11 @@
 
 ## Overview
 
-![HTTPS overview](images/02-https--overview.jpg)
+![HTTPS overview](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/02-https--overview.jpg)
 
 ### How the layers fit together (outer to inner)
 
-![Diagram](diagrams/02-https-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/02-https-01.png)
 
 ## In-depth explanation of the example (plain-language version)
 
@@ -108,31 +108,31 @@ The browser unscrambles the page, draws it and shows the **padlock**: "the line 
 
 ### Step 1: SECURE REQUEST – Browser asks for https://
 
-![HTTPS step 1](images/02-https--step1.jpg)
+![HTTPS step 1](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/02-https--step1.jpg)
 
 ### Step 2: DNS LOOKUP – Same lookup as HTTP, not encrypted
 
-![HTTPS step 2](images/02-https--step2.jpg)
+![HTTPS step 2](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/02-https--step2.jpg)
 
 ### Step 3: TCP HANDSHAKE – Opens a connection to port 443
 
-![HTTPS step 3](images/02-https--step3.jpg)
+![HTTPS step 3](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/02-https--step3.jpg)
 
 ### Step 4: TLS HANDSHAKE – Agrees on keys, checks the certificate
 
-![HTTPS step 4](images/02-https--step4.jpg)
+![HTTPS step 4](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/02-https--step4.jpg)
 
 ### Step 5: ENCRYPTED EXCHANGE – HTTP inside TLS records
 
-![HTTPS step 5](images/02-https--step5.jpg)
+![HTTPS step 5](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/02-https--step5.jpg)
 
 ### Step 6: PAGE RENDERING – Browser shows the padlock
 
-![HTTPS step 6](images/02-https--step6.jpg)
+![HTTPS step 6](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/02-https--step6.jpg)
 
 ### Lesson summary
 
-![HTTPS summary](images/02-https--summary.jpg)
+![HTTPS summary](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/02-https--summary.jpg)
 
 ## Packet flow (whole lesson)
 
@@ -152,11 +152,11 @@ The browser unscrambles the page, draws it and shows the **padlock**: "the line 
 
 ### Sequence diagram
 
-![Diagram](diagrams/02-https-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/02-https-02.png)
 
 *The lesson's own sequence diagram:*
 
-![HTTPS sequence](images/02-https--sequence.jpg)
+![HTTPS sequence](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/02-https--sequence.jpg)
 
 ## Packet decoder screenshots
 
@@ -166,19 +166,19 @@ The lesson's decoder view for the first, middle and last packet: headers, field 
 
 *192.168.1.10 → 8.8.8.8 · 75 B · t = 0.000s*
 
-![HTTPS packet 1 decode](images/02-https--packet1.jpg)
+![HTTPS packet 1 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/02-https--packet1.jpg)
 
 ### Packet 6: TLSv1.3 – Client Hello (SNI=www.example.com), 2 segments
 
 *192.168.1.10 → 203.0.113.10 · 1.9 KB · t = 0.058s*
 
-![HTTPS packet 6 decode](images/02-https--packet6.jpg)
+![HTTPS packet 6 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/02-https--packet6.jpg)
 
 ### Packet 11: TLSv1.3 – Application Data (HTTP response), 9 segments
 
 *203.0.113.10 → 192.168.1.10 · 12.9 KB · t = 0.112s*
 
-![HTTPS packet 11 decode](images/02-https--packet11.jpg)
+![HTTPS packet 11 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/02-https--packet11.jpg)
 
 ---
 

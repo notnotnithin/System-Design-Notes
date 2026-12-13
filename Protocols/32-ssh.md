@@ -8,11 +8,11 @@
 
 ## Overview
 
-![SSH overview](images/32-ssh--overview.jpg)
+![SSH overview](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/32-ssh--overview.jpg)
 
 ### How the layers fit together (outer to inner)
 
-![Diagram](diagrams/32-ssh-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/32-ssh-01.png)
 
 ## In-depth explanation of the example (plain-language version)
 
@@ -89,31 +89,31 @@ SSH carries many **channels** over the single encrypted connection: a shell, a c
 
 ### Step 1: SAY HELLO – Versions, in plain text
 
-![SSH step 1](images/32-ssh--step1.jpg)
+![SSH step 1](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/32-ssh--step1.jpg)
 
 ### Step 2: AGREE ON ALGORITHMS – KEXINIT lists, first match wins
 
-![SSH step 2](images/32-ssh--step2.jpg)
+![SSH step 2](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/32-ssh--step2.jpg)
 
 ### Step 3: KEY EXCHANGE – Shared keys, and a host key check
 
-![SSH step 3](images/32-ssh--step3.jpg)
+![SSH step 3](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/32-ssh--step3.jpg)
 
 ### Step 4: LOG IN WITH A KEY – Sign, don’t send a secret
 
-![SSH step 4](images/32-ssh--step4.jpg)
+![SSH step 4](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/32-ssh--step4.jpg)
 
 ### Step 5: OPEN A SESSION – Channels inside one connection
 
-![SSH step 5](images/32-ssh--step5.jpg)
+![SSH step 5](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/32-ssh--step5.jpg)
 
 ### Step 6: TYPE A COMMAND – Every key is a packet
 
-![SSH step 6](images/32-ssh--step6.jpg)
+![SSH step 6](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/32-ssh--step6.jpg)
 
 ### Lesson summary
 
-![SSH summary](images/32-ssh--summary.jpg)
+![SSH summary](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/32-ssh--summary.jpg)
 
 ## Packet flow (whole lesson)
 
@@ -151,11 +151,11 @@ SSH carries many **channels** over the single encrypted connection: a shell, a c
 
 ### Sequence diagram
 
-![Diagram](diagrams/32-ssh-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/32-ssh-02.png)
 
 *The lesson's own sequence diagram:*
 
-![SSH sequence](images/32-ssh--sequence.jpg)
+![SSH sequence](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/32-ssh--sequence.jpg)
 
 ## Packet decoder screenshots
 
@@ -165,19 +165,19 @@ The lesson's decoder view for the first, middle and last packet: headers, field 
 
 *192.168.1.10 → 203.0.113.22 · 66 B · t = 0.000s*
 
-![SSH packet 1 decode](images/32-ssh--packet1.jpg)
+![SSH packet 1 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/32-ssh--packet1.jpg)
 
 ### Packet 15: SSH – Encrypted (len=52): try publickey,password
 
 *203.0.113.22 → 192.168.1.10 · 106 B · t = 0.135s*
 
-![SSH packet 15 decode](images/32-ssh--packet15.jpg)
+![SSH packet 15 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/32-ssh--packet15.jpg)
 
 ### Packet 29: SSH – Encrypted (len=132): output and a new prompt
 
 *203.0.113.22 → 192.168.1.10 · 186 B · t = 2.435s*
 
-![SSH packet 29 decode](images/32-ssh--packet29.jpg)
+![SSH packet 29 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/32-ssh--packet29.jpg)
 
 ---
 

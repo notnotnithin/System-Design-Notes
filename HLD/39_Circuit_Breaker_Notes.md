@@ -13,7 +13,7 @@ Source: https://drive.google.com/file/d/1ApUVMYBXzsEiW_tCL_ZpfX0IGKZQ2IZe/view?u
 <!-- diagram:39-0 -->
 **Without and with a circuit breaker**
 
-![Diagram](diagrams/39_Circuit_Breaker_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/39_Circuit_Breaker_Notes-01.png)
 <!-- /diagram:39-0 -->
 
 
@@ -43,7 +43,7 @@ The flow: calls to Product fail → the **failure threshold is reached → futur
 <!-- diagram:39-1 -->
 **Circuit breaker states**
 
-![Diagram](diagrams/39_Circuit_Breaker_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/39_Circuit_Breaker_Notes-02.png)
 <!-- /diagram:39-1 -->
 
 
@@ -199,7 +199,7 @@ By default the circuit breaker records **all `RuntimeException`s and `Error`s as
 <!-- diagram:39-2 -->
 **Inside the framework**
 
-![Diagram](diagrams/39_Circuit_Breaker_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/39_Circuit_Breaker_Notes-03.png)
 <!-- /diagram:39-2 -->
 
 

@@ -8,11 +8,11 @@
 
 ## Overview
 
-![Modbus overview](images/39-modbus--overview.jpg)
+![Modbus overview](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/39-modbus--overview.jpg)
 
 ### How the layers fit together (outer to inner)
 
-![Diagram](diagrams/39-modbus-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/39-modbus-01.png)
 
 ## In-depth explanation of the example (plain-language version)
 
@@ -93,31 +93,31 @@ Each action was a **tiny request with a short answer.** **No message contained a
 
 ### Step 1: PORT 502 – A TCP connection to the PLC
 
-![Modbus step 1](images/39-modbus--step1.jpg)
+![Modbus step 1](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/39-modbus--step1.jpg)
 
 ### Step 2: READ REGISTERS – Function 3: four numbers
 
-![Modbus step 2](images/39-modbus--step2.jpg)
+![Modbus step 2](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/39-modbus--step2.jpg)
 
 ### Step 3: WRITE A SETPOINT – Function 6: one register
 
-![Modbus step 3](images/39-modbus--step3.jpg)
+![Modbus step 3](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/39-modbus--step3.jpg)
 
 ### Step 4: START A PUMP – Function 5: a coil
 
-![Modbus step 4](images/39-modbus--step4.jpg)
+![Modbus step 4](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/39-modbus--step4.jpg)
 
 ### Step 5: AN EXCEPTION – No such register
 
-![Modbus step 5](images/39-modbus--step5.jpg)
+![Modbus step 5](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/39-modbus--step5.jpg)
 
 ### Step 6: NO SECURITY – Anyone who can reach it
 
-![Modbus step 6](images/39-modbus--step6.jpg)
+![Modbus step 6](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/39-modbus--step6.jpg)
 
 ### Lesson summary
 
-![Modbus summary](images/39-modbus--summary.jpg)
+![Modbus summary](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/39-modbus--summary.jpg)
 
 ## Packet flow (whole lesson)
 
@@ -137,11 +137,11 @@ Each action was a **tiny request with a short answer.** **No message contained a
 
 ### Sequence diagram
 
-![Diagram](diagrams/39-modbus-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/39-modbus-02.png)
 
 *The lesson's own sequence diagram:*
 
-![Modbus sequence](images/39-modbus--sequence.jpg)
+![Modbus sequence](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/39-modbus--sequence.jpg)
 
 ## Packet decoder screenshots
 
@@ -151,19 +151,19 @@ The lesson's decoder view for the first, middle and last packet: headers, field 
 
 *192.168.1.10 → 192.168.1.20 · 66 B · t = 0.000s*
 
-![Modbus packet 1 decode](images/39-modbus--packet1.jpg)
+![Modbus packet 1 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/39-modbus--packet1.jpg)
 
 ### Packet 6: Modbus/TCP – Query: Trans: 2; Unit: 1, Func: 6: Write Single Register
 
 *192.168.1.10 → 192.168.1.20 · 66 B · t = 3.000s*
 
-![Modbus packet 6 decode](images/39-modbus--packet6.jpg)
+![Modbus packet 6 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/39-modbus--packet6.jpg)
 
 ### Packet 11: Modbus/TCP – Response: Trans: 4; Unit: 1, Func: 131: Exception: Illegal data address
 
 *192.168.1.20 → 192.168.1.10 · 63 B · t = 7.002s*
 
-![Modbus packet 11 decode](images/39-modbus--packet11.jpg)
+![Modbus packet 11 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/39-modbus--packet11.jpg)
 
 ---
 

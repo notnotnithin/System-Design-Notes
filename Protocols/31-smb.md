@@ -8,11 +8,11 @@
 
 ## Overview
 
-![SMB overview](images/31-smb--overview.jpg)
+![SMB overview](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/31-smb--overview.jpg)
 
 ### How the layers fit together (outer to inner)
 
-![Diagram](diagrams/31-smb-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/31-smb-01.png)
 
 ## In-depth explanation of the example (plain-language version)
 
@@ -93,39 +93,39 @@ The command is called **`CREATE`** (it can also create files). Here it **opens `
 
 ### Step 1: PORT 445 – A TCP connection to the NAS
 
-![SMB step 1](images/31-smb--step1.jpg)
+![SMB step 1](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/31-smb--step1.jpg)
 
 ### Step 2: NEGOTIATE – Agree on a version
 
-![SMB step 2](images/31-smb--step2.jpg)
+![SMB step 2](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/31-smb--step2.jpg)
 
 ### Step 3: NTLM CHALLENGE – The NAS sends a random number
 
-![SMB step 3](images/31-smb--step3.jpg)
+![SMB step 3](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/31-smb--step3.jpg)
 
 ### Step 4: NTLM RESPONSE – Proof, not the password
 
-![SMB step 4](images/31-smb--step4.jpg)
+![SMB step 4](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/31-smb--step4.jpg)
 
 ### Step 5: CONNECT A SHARE – \\nas\Documents
 
-![SMB step 5](images/31-smb--step5.jpg)
+![SMB step 5](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/31-smb--step5.jpg)
 
 ### Step 6: OPEN THE FILE – With CREATE
 
-![SMB step 6](images/31-smb--step6.jpg)
+![SMB step 6](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/31-smb--step6.jpg)
 
 ### Step 7: READ IT – The whole file in one request
 
-![SMB step 7](images/31-smb--step7.jpg)
+![SMB step 7](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/31-smb--step7.jpg)
 
 ### Step 8: CLOSE THE FILE – And keep 445 at home
 
-![SMB step 8](images/31-smb--step8.jpg)
+![SMB step 8](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/31-smb--step8.jpg)
 
 ### Lesson summary
 
-![SMB summary](images/31-smb--summary.jpg)
+![SMB summary](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/31-smb--summary.jpg)
 
 ## Packet flow (whole lesson)
 
@@ -151,11 +151,11 @@ The command is called **`CREATE`** (it can also create files). Here it **opens `
 
 ### Sequence diagram
 
-![Diagram](diagrams/31-smb-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/31-smb-02.png)
 
 *The lesson's own sequence diagram:*
 
-![SMB sequence](images/31-smb--sequence.jpg)
+![SMB sequence](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/31-smb--sequence.jpg)
 
 ## Packet decoder screenshots
 
@@ -165,19 +165,19 @@ The lesson's decoder view for the first, middle and last packet: headers, field 
 
 *192.168.1.10 → 192.168.1.20 · 66 B · t = 0.000s*
 
-![SMB packet 1 decode](images/31-smb--packet1.jpg)
+![SMB packet 1 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/31-smb--packet1.jpg)
 
 ### Packet 9: SMB2 – Session Setup Response
 
 *192.168.1.20 → 192.168.1.10 · 139 B · t = 0.013s*
 
-![SMB packet 9 decode](images/31-smb--packet9.jpg)
+![SMB packet 9 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/31-smb--packet9.jpg)
 
 ### Packet 17: SMB2 – Close Response File: report.pdf
 
 *192.168.1.20 → 192.168.1.10 · 182 B · t = 0.032s*
 
-![SMB packet 17 decode](images/31-smb--packet17.jpg)
+![SMB packet 17 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/31-smb--packet17.jpg)
 
 ---
 

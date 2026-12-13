@@ -23,7 +23,7 @@ We design a key-value database like **DynamoDB**, which Amazon uses for its **"A
 <!-- diagram:09-0 -->
 **Partitioning with a ring and virtual nodes**
 
-![Diagram](diagrams/09_Key_Value_DB_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/09_Key_Value_DB_Notes-01.png)
 <!-- /diagram:09-0 -->
 
 
@@ -41,7 +41,7 @@ A simple map (person → cart list) **does not scale**: as users grow we cannot 
 <!-- diagram:09-1 -->
 **Replication: coordinator and backups (preference list)**
 
-![Diagram](diagrams/09_Key_Value_DB_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/09_Key_Value_DB_Notes-02.png)
 <!-- /diagram:09-1 -->
 
 
@@ -59,7 +59,7 @@ To avoid a single point of failure, the data is copied. In the example the key *
 <!-- diagram:09-2 -->
 **Quorum: R + W > N**
 
-![Diagram](diagrams/09_Key_Value_DB_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/09_Key_Value_DB_Notes-03.png)
 <!-- /diagram:09-2 -->
 
 
@@ -83,7 +83,7 @@ To avoid a single point of failure, the data is copied. In the example the key *
 <!-- diagram:09-3 -->
 **Versions with vector clocks**
 
-![Diagram](diagrams/09_Key_Value_DB_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/09_Key_Value_DB_Notes-04.png)
 <!-- /diagram:09-3 -->
 
 

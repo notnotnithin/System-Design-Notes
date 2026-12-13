@@ -24,11 +24,11 @@ A `Dog` is created with `LungBreathing`, a `Fish` with `GillBreathing`. A new an
 
 **Living things and breathing processes**
 
-![Diagram](diagrams/26_Bridge_Pattern_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/26_Bridge_Pattern_Notes-01.png)
 
 **the two hierarchies and the bridge**
 
-![Diagram](diagrams/26_Bridge_Pattern_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/26_Bridge_Pattern_Notes-02.png)
 
 *The bridge is the field*
 

@@ -33,7 +33,7 @@ Example: **"Sign in with Gmail":** a user on the *XYZ website* clicks **"I want 
 <!-- diagram:24-0 -->
 **The four roles in "Sign in with Gmail"**
 
-![Diagram](diagrams/24_OAuth_2.0_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/24_OAuth_2.0_Notes-01.png)
 <!-- /diagram:24-0 -->
 
 
@@ -75,7 +75,7 @@ A grant type is the **mechanism a client uses to get an Access Token.** There ar
 <!-- diagram:24-1 -->
 **Authorization code flow**
 
-![Diagram](diagrams/24_OAuth_2.0_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/24_OAuth_2.0_Notes-02.png)
 <!-- /diagram:24-1 -->
 
 
@@ -271,7 +271,7 @@ GET /token?
 ```
 Response: `access_token`, `token_type = Bearer`, `expires_in = 3600`. **No refresh token is required, and there is no authorization call either.**
 
-![Diagram](diagrams/24_OAuth_2.0_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/24_OAuth_2.0_Notes-03.png)
 
 **In simple words:** the Authorization Code flow has two steps (get a code, then swap it for a token). The implicit flow skips the swap and hands the token straight back (so there is no refresh token). The password flow sends the user's own username and password in one call. Client credentials is for app-to-app calls with no user at all. The refresh grant just trades an old refresh token for new tokens.
 

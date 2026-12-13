@@ -22,13 +22,13 @@ A pizza shop has many bases and many toppings. If every combination is a subclas
 
 **Pizza and toppings**
 
-![Diagram](diagrams/04_Decorator_Pattern_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/04_Decorator_Pattern_Notes-01.png)
 
 **how the wrapping works**
 
-![Diagram](diagrams/04_Decorator_Pattern_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/04_Decorator_Pattern_Notes-02.png)
 
-![Diagram](diagrams/04_Decorator_Pattern_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/04_Decorator_Pattern_Notes-03.png)
 
 *A decorator adds its bit to the wrapped object's result*
 

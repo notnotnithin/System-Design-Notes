@@ -8,11 +8,11 @@
 
 ## Overview
 
-![RTSP overview](images/06-rtsp--overview.jpg)
+![RTSP overview](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/06-rtsp--overview.jpg)
 
 ### How the layers fit together (outer to inner)
 
-![Diagram](diagrams/06-rtsp-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/06-rtsp-01.png)
 
 ## In-depth explanation of the example (plain-language version)
 
@@ -97,31 +97,31 @@ When you close the stream, VLC sends **`TEARDOWN`** with the session ID. The cam
 
 ### Step 1: WHAT CAN YOU DO? – OPTIONS over a TCP connection
 
-![RTSP step 1](images/06-rtsp--step1.jpg)
+![RTSP step 1](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/06-rtsp--step1.jpg)
 
 ### Step 2: DESCRIBE THE STREAM – SDP says what the video is
 
-![RTSP step 2](images/06-rtsp--step2.jpg)
+![RTSP step 2](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/06-rtsp--step2.jpg)
 
 ### Step 3: SET UP – Agree on ports for the video
 
-![RTSP step 3](images/06-rtsp--step3.jpg)
+![RTSP step 3](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/06-rtsp--step3.jpg)
 
 ### Step 4: PLAY – The remote control’s PLAY button
 
-![RTSP step 4](images/06-rtsp--step4.jpg)
+![RTSP step 4](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/06-rtsp--step4.jpg)
 
 ### Step 5: VIDEO ARRIVES – A key frame in RTP packets
 
-![RTSP step 5](images/06-rtsp--step5.jpg)
+![RTSP step 5](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/06-rtsp--step5.jpg)
 
 ### Step 6: STOP – TEARDOWN ends the session
 
-![RTSP step 6](images/06-rtsp--step6.jpg)
+![RTSP step 6](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/06-rtsp--step6.jpg)
 
 ### Lesson summary
 
-![RTSP summary](images/06-rtsp--summary.jpg)
+![RTSP summary](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/06-rtsp--summary.jpg)
 
 ## Packet flow (whole lesson)
 
@@ -148,11 +148,11 @@ When you close the stream, VLC sends **`TEARDOWN`** with the session ID. The cam
 
 ### Sequence diagram
 
-![Diagram](diagrams/06-rtsp-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/06-rtsp-02.png)
 
 *The lesson's own sequence diagram:*
 
-![RTSP sequence](images/06-rtsp--sequence.jpg)
+![RTSP sequence](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/06-rtsp--sequence.jpg)
 
 ## Packet decoder screenshots
 
@@ -162,19 +162,19 @@ The lesson's decoder view for the first, middle and last packet: headers, field 
 
 *192.168.1.10 → 192.168.1.64 · 66 B · t = 0.000s*
 
-![RTSP packet 1 decode](images/06-rtsp--packet1.jpg)
+![RTSP packet 1 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/06-rtsp--packet1.jpg)
 
 ### Packet 10: RTSP – SETUP rtsp://192.168.1.64:554/stream1/trackID=1 RTSP/1.0
 
 *192.168.1.10 → 192.168.1.64 · 407 B · t = 0.023s*
 
-![RTSP packet 10 decode](images/06-rtsp--packet10.jpg)
+![RTSP packet 10 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/06-rtsp--packet10.jpg)
 
 ### Packet 18: RTSP – Reply: RTSP/1.0 200 OK
 
 *192.168.1.64 → 192.168.1.10 · 101 B · t = 12.403s*
 
-![RTSP packet 18 decode](images/06-rtsp--packet18.jpg)
+![RTSP packet 18 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/06-rtsp--packet18.jpg)
 
 ---
 

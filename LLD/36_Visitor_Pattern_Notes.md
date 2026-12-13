@@ -22,11 +22,11 @@ A hotel has `StandardRoom`, `DeluxeRoom` and `SuiteRoom`. We need operations suc
 
 **Hotel rooms and visitors**
 
-![Diagram](diagrams/36_Visitor_Pattern_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/36_Visitor_Pattern_Notes-01.png)
 
 **a visit (double dispatch)**
 
-![Diagram](diagrams/36_Visitor_Pattern_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/36_Visitor_Pattern_Notes-02.png)
 
 The **first dispatch** picks `accept` by the room type; the **second dispatch** (inside `accept`) picks the visitor method by the room type again, so the visitor gets the exact room type without any `instanceof` checks.
 

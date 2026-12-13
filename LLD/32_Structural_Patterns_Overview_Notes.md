@@ -12,7 +12,7 @@ A **structural design pattern is a way to combine or arrange different classes a
 
 ### 1. Decorator – add more functionality to an existing object without changing its structure
 
-![Diagram](diagrams/32_Structural_Patterns_Overview_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/32_Structural_Patterns_Overview_Notes-01.png)
 
 `BasePizza pizza = new Mushroom(new ExtraCheese(new Farmhouse()));`
 
@@ -20,7 +20,7 @@ A **structural design pattern is a way to combine or arrange different classes a
 
 ### 2. Proxy – provide controlled access to the original object
 
-![Diagram](diagrams/32_Structural_Patterns_Overview_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/32_Structural_Patterns_Overview_Notes-02.png)
 
 `EmployeeDao empProxyObj = new EmployeeDaoProxy(); empProxyObj.create();`
 
@@ -29,7 +29,7 @@ A **structural design pattern is a way to combine or arrange different classes a
 ### 3. Composite – object inside object (tree-like structure)
 Examples: **Delivery Box** (contains items and more delivery boxes) and **File System** (contains files and directories, which contain more files and directories).
 
-![Diagram](diagrams/32_Structural_Patterns_Overview_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/32_Structural_Patterns_Overview_Notes-03.png)
 
 File system example: `interface FileSystem { ls(); }`, `File implements FileSystem` (`ls()` prints the file name), `Directory implements FileSystem` (keeps a `List<FileSystem>`, `add(fs)` adds to it, `ls()` loops over the list and calls `ls()` on each).
 
@@ -48,7 +48,7 @@ parentDir.add(childDir);
 ### 4. Adapter – a bridge between two incompatible interfaces
 Think of a plug (Client), a travel adapter (Adaptor) and a wall socket (Adaptee).
 
-![Diagram](diagrams/32_Structural_Patterns_Overview_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/32_Structural_Patterns_Overview_Notes-04.png)
 
 `WeightMachineAdaptor machineAdaptorObj = new WeightMachineAdaptorImpl(new WeightMachineImpl()); machineAdaptorObj.getWeightInKg();`
 
@@ -59,7 +59,7 @@ First the problem: `abstract LivingThings { abstract void breatheProcess(); }` w
 
 Solution:
 
-![Diagram](diagrams/32_Structural_Patterns_Overview_Notes-05.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/32_Structural_Patterns_Overview_Notes-05.png)
 
 Each of `Dog`, `Fish`, `Tree` takes a `BreatheImplementor` in its constructor and its `breatheProcess()` just calls `breatheImplementor.breatheProcess()`. `LandBreathe` = nose / oxygen in / CO2 out; `WaterBreathe` = gills / absorb oxygen / release CO2; `TreeBreathe` = leaves / absorb CO2 / release oxygen.
 
@@ -71,7 +71,7 @@ Each of `Dog`, `Fish`, `Tree` takes a `BreatheImplementor` in its constructor an
 - **Example 1: expose only the necessary details to the client.** `EmployeeClient` creates `EmployeeFacade` and calls `obj.insert()`. The facade holds an `EmployeeDAO` and forwards `insert()`, while the DAO also has `delete()` and `updateByID()` that the client does not see.
 - **Example 2: hide the system complexity.** The client creates `ACFacade` and calls `turnOnButtonClicked()`. Inside, the facade calls `internalUnit.acceptUserTempCmd()`, then `externalUnit.checkVoltage()`, `consumeNitrogen()` and `startCondensor()`. (The "complex system" is `ACExternalUnit` with `checkVoltage / consumeNitrogen / startCondensor` and `ACInternalUnit` with `acceptUserTempCmd / acceptUserOnCmd / acceptUserOffCmd`.)
 
-![Diagram](diagrams/32_Structural_Patterns_Overview_Notes-06.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/32_Structural_Patterns_Overview_Notes-06.png)
 
 **In simple words:** one button press for the client, many calls behind the scenes.
 
@@ -84,7 +84,7 @@ Each of `Dog`, `Fish`, `Tree` takes a `BreatheImplementor` in its constructor an
 - Extrinsic data is passed as a **parameter** to the flyweight class.
 - **Caching** can be used for the flyweight object and reused whenever required.
 
-![Diagram](diagrams/32_Structural_Patterns_Overview_Notes-07.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/32_Structural_Patterns_Overview_Notes-07.png)
 
 `RoboticFactory.createRobot("HUMANOID")` returns the cached object if one exists for that type, otherwise creates it (with one `Sprite`), stores it in `roboticObjectCache` and returns it. Then `humanoidRobot1.display(1, 2)` and `humanoidRobot2.display(10, 20)` reuse the same object with different coordinates.
 
@@ -103,12 +103,12 @@ Each of `Dog`, `Fish`, `Tree` takes a `BreatheImplementor` in its constructor an
 | **Flyweight** | "I have too many similar objects." | share the common data | [30](30_Flyweight_Word_Processor_Notes.md) |
 | **Proxy** | "I need to control access to an object." | stand-in with the same interface | [13](13_Proxy_Pattern_Notes.md) |
 
-![Diagram](diagrams/32_Structural_Patterns_Overview_Notes-08.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/32_Structural_Patterns_Overview_Notes-08.png)
 
 ## Look-alikes: which one do I need?
 Adapter, Decorator and Proxy all *wrap* an object. They differ in intent:
 
-![Diagram](diagrams/32_Structural_Patterns_Overview_Notes-09.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/32_Structural_Patterns_Overview_Notes-09.png)
 
 - **Adapter** – different interface, same job.
 - **Decorator** – same interface, *more* behaviour (and you can stack wrappers).

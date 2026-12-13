@@ -15,7 +15,7 @@ Sources:
 <!-- diagram:33-0 -->
 **Two ways the dual write goes wrong**
 
-![Diagram](diagrams/33_Dual_Write_Problem_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/33_Dual_Write_Problem_Notes-01.png)
 <!-- /diagram:33-0 -->
 
 
@@ -77,7 +77,7 @@ The first idea is **2PC (Two-Phase Commit):** a **coordinator** sends a **Prepar
 <!-- diagram:33-1 -->
 **Transactional outbox**
 
-![Diagram](diagrams/33_Dual_Write_Problem_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/33_Dual_Write_Problem_Notes-02.png)
 <!-- /diagram:33-1 -->
 
 
@@ -139,7 +139,7 @@ Instead of writing to the DB **and** publishing an event, **write the event into
 <!-- diagram:33-2 -->
 **Listen-to-yourself**
 
-![Diagram](diagrams/33_Dual_Write_Problem_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/33_Dual_Write_Problem_Notes-03.png)
 <!-- /diagram:33-2 -->
 
 

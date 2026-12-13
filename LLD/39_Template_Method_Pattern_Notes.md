@@ -24,11 +24,11 @@ Sending money always follows the same flow: **validate → debit → calculate f
 
 **Payment flow**
 
-![Diagram](diagrams/39_Template_Method_Pattern_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/39_Template_Method_Pattern_Notes-01.png)
 
 **the template in action**
 
-![Diagram](diagrams/39_Template_Method_Pattern_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/39_Template_Method_Pattern_Notes-02.png)
 
 *The final template method fixes the order*
 

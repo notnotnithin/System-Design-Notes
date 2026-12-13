@@ -31,7 +31,7 @@ SQL has three things to say about structure: data is stored in **tables, rows an
 <!-- diagram:10-0 -->
 **SQL: all data of an employee sits on one server**
 
-![Diagram](diagrams/10_SQL_vs_NoSQL_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/10_SQL_vs_NoSQL_Notes-01.png)
 <!-- /diagram:10-0 -->
 
 
@@ -78,7 +78,7 @@ SQL follows **ACID**: **A**tomicity, **C**onsistency, **I**solation, **D**urabil
 <!-- diagram:10-1 -->
 **The four NoSQL types**
 
-![Diagram](diagrams/10_SQL_vs_NoSQL_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/10_SQL_vs_NoSQL_Notes-02.png)
 <!-- /diagram:10-1 -->
 
 
@@ -124,7 +124,7 @@ Each **key** maps to a set of **column → value pairs**, and different keys can
 <!-- diagram:10-2 -->
 **Graph database example**
 
-![Diagram](diagrams/10_SQL_vs_NoSQL_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/10_SQL_vs_NoSQL_Notes-03.png)
 <!-- /diagram:10-2 -->
 
 
@@ -154,7 +154,7 @@ Data is stored as **nodes and edges (relationships)**, for example `Himanshu —
 <!-- diagram:10-3 -->
 **NoSQL: data spread across nodes**
 
-![Diagram](diagrams/10_SQL_vs_NoSQL_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/10_SQL_vs_NoSQL_Notes-04.png)
 <!-- /diagram:10-3 -->
 
 

@@ -30,7 +30,7 @@ A table like this (Emp ID, Name, Address with Row1…Row4) is **just a logical r
 
 If one table row is, say, 64 bytes, then **one data page can hold about 125 rows**.
 
-![Diagram](diagrams/21_Database_Indexing_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/21_Database_Indexing_Notes-01.png)
 
 **In simple words:** the table you imagine as a grid is really cut into 8 KB pages. A page has a small header, a big area holding the rows, and a small array at the end whose entries point to where each row sits inside the page. The rows in the data area need not be in order, because the offset array is what remembers where each one is.
 
@@ -59,7 +59,7 @@ The **DBMS maintains the mapping of data page and data block**, for example:
 
 ## 2. What types of indexing are present in RDBMS?
 
-![Diagram](diagrams/21_Database_Indexing_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/21_Database_Indexing_Notes-02.png)
 
 Before understanding clustered and non-clustered indexing, first understand **what is indexing** and **what data structure it uses and how it works.**
 
@@ -93,7 +93,7 @@ Before understanding clustered and non-clustered indexing, first understand **wh
 
 Final tree:
 
-![Diagram](diagrams/21_Database_Indexing_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/21_Database_Indexing_Notes-03.png)
 
 **In simple words:** whenever a node gets more keys than allowed, the middle key moves up to the parent and the node splits in two. Because the splits push upward, all leaves always stay at the same depth, which is why searching stays fast.
 
@@ -114,7 +114,7 @@ Final tree:
 6. Insert 1: leaf `1 6`.
 7. Insert 5: the leaf would be `1 5 6`, so it splits and the root splits too. Final: root `17`; children `5` and `25`; leaves `1`, `5 6`, `17 19`, `25 30`, **all leaves linked to each other** (double arrows).
 
-![Diagram](diagrams/21_Database_Indexing_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/21_Database_Indexing_Notes-04.png)
 
 **In simple words:** the upper nodes are only signposts. The leaves hold the real indexed values and point to the rows in the data pages. Because the leaves are chained together, the DBMS can walk through a range of values in order without going back up the tree.
 
@@ -126,7 +126,7 @@ Final tree:
 
 In the data page (Page ID 1) the rows are stored `EmpID 1, 4, 5, 2`, and the offset array (slots) is `EMP5 (3), EMP4 (2), EMP2 (1), EMP1 (0)`. The slot array is what provides the sorted order: slot 0 → EmpID 1, slot 1 → EmpID 2, slot 2 → EmpID 4, slot 3 → EmpID 5, even though the rows physically sit in a different order inside the page.
 
-![Diagram](diagrams/21_Database_Indexing_Notes-05.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/21_Database_Indexing_Notes-05.png)
 
 **So:**
 - **There can be only 1 clustered index per table**, because the ordering of pages can be done based on **one** index only.

@@ -34,7 +34,7 @@ They **differ in the direction of communication**: **Forward** and **Reverse**.
 <!-- diagram:17-0 -->
 **Forward proxy: hides the clients**
 
-![Diagram](diagrams/17_Proxy_vs_Reverse_Proxy_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/17_Proxy_vs_Reverse_Proxy_Notes-01.png)
 <!-- /diagram:17-0 -->
 
 
@@ -65,7 +65,7 @@ A forward proxy sits in front of **a group of clients in a closed network** (cli
 <!-- diagram:17-1 -->
 **Reverse proxy: hides the servers**
 
-![Diagram](diagrams/17_Proxy_vs_Reverse_Proxy_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/17_Proxy_vs_Reverse_Proxy_Notes-02.png)
 <!-- /diagram:17-1 -->
 
 
@@ -108,7 +108,7 @@ The setup is `Internet → [Reverse proxy] → Server 1 / Server 2 / … / Serve
 <!-- diagram:17-2 -->
 **Proxy versus VPN path**
 
-![Diagram](diagrams/17_Proxy_vs_Reverse_Proxy_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/17_Proxy_vs_Reverse_Proxy_Notes-03.png)
 <!-- /diagram:17-2 -->
 
 
@@ -144,7 +144,7 @@ With a **proxy** the path is `Client → Proxy → Server`, and it gives **anony
 <!-- diagram:17-3 -->
 **Firewall filters packets by rules**
 
-![Diagram](diagrams/17_Proxy_vs_Reverse_Proxy_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/17_Proxy_vs_Reverse_Proxy_Notes-04.png)
 <!-- /diagram:17-3 -->
 
 

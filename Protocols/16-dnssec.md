@@ -8,11 +8,11 @@
 
 ## Overview
 
-![DNSSEC overview](images/16-dnssec--overview.jpg)
+![DNSSEC overview](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/16-dnssec--overview.jpg)
 
 ### How the layers fit together (outer to inner)
 
-![Diagram](diagrams/16-dnssec-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/16-dnssec-01.png)
 
 ## In-depth explanation of the example (plain-language version)
 
@@ -87,31 +87,31 @@ The resolver returns `203.0.113.10` to the laptop with an **AD ("Authenticated D
 
 ### Step 1: ASK AS USUAL – The laptop’s question doesn’t change
 
-![DNSSEC step 1](images/16-dnssec--step1.jpg)
+![DNSSEC step 1](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/16-dnssec--step1.jpg)
 
 ### Step 2: SIGNED ANSWER – An RRSIG comes with the A record
 
-![DNSSEC step 2](images/16-dnssec--step2.jpg)
+![DNSSEC step 2](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/16-dnssec--step2.jpg)
 
 ### Step 3: THE ZONE’S KEYS – DNSKEY records, signed too
 
-![DNSSEC step 3](images/16-dnssec--step3.jpg)
+![DNSSEC step 3](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/16-dnssec--step3.jpg)
 
 ### Step 4: VOUCHED BY .COM – The parent’s DS record
 
-![DNSSEC step 4](images/16-dnssec--step4.jpg)
+![DNSSEC step 4](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/16-dnssec--step4.jpg)
 
 ### Step 5: UP TO THE ROOT – Where the chain ends
 
-![DNSSEC step 5](images/16-dnssec--step5.jpg)
+![DNSSEC step 5](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/16-dnssec--step5.jpg)
 
 ### Step 6: A CHECKED ANSWER – With the AD flag
 
-![DNSSEC step 6](images/16-dnssec--step6.jpg)
+![DNSSEC step 6](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/16-dnssec--step6.jpg)
 
 ### Lesson summary
 
-![DNSSEC summary](images/16-dnssec--summary.jpg)
+![DNSSEC summary](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/16-dnssec--summary.jpg)
 
 ## Packet flow (whole lesson)
 
@@ -128,11 +128,11 @@ The resolver returns `203.0.113.10` to the laptop with an **AD ("Authenticated D
 
 ### Sequence diagram
 
-![Diagram](diagrams/16-dnssec-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/16-dnssec-02.png)
 
 *The lesson's own sequence diagram:*
 
-![DNSSEC sequence](images/16-dnssec--sequence.jpg)
+![DNSSEC sequence](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/16-dnssec--sequence.jpg)
 
 ## Packet decoder screenshots
 
@@ -142,19 +142,19 @@ The lesson's decoder view for the first, middle and last packet: headers, field 
 
 *192.168.1.10 → 8.8.8.8 · 75 B · t = 0.000s*
 
-![DNSSEC packet 1 decode](images/16-dnssec--packet1.jpg)
+![DNSSEC packet 1 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/16-dnssec--packet1.jpg)
 
 ### Packet 5: DNS – Standard query response DNSKEY DNSKEY RRSIG
 
 *198.51.100.53 → 8.8.8.8 · 349 B · t = 0.074s*
 
-![DNSSEC packet 5 decode](images/16-dnssec--packet5.jpg)
+![DNSSEC packet 5 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/16-dnssec--packet5.jpg)
 
 ### Packet 8: DNS – Standard query response A 203.0.113.10
 
 *8.8.8.8 → 192.168.1.10 · 91 B · t = 0.126s*
 
-![DNSSEC packet 8 decode](images/16-dnssec--packet8.jpg)
+![DNSSEC packet 8 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/16-dnssec--packet8.jpg)
 
 ---
 

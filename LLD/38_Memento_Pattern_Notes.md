@@ -21,11 +21,11 @@ An application has settings (`theme`, `fontSize`, `notificationsEnabled`, `langu
 
 **Application configuration with undo**
 
-![Diagram](diagrams/38_Memento_Pattern_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/38_Memento_Pattern_Notes-01.png)
 
 **save, change, undo**
 
-![Diagram](diagrams/38_Memento_Pattern_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/38_Memento_Pattern_Notes-02.png)
 
 *The caretaker restores the previous snapshot*
 

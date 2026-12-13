@@ -8,11 +8,11 @@
 
 ## Overview
 
-![TCP overview](images/09-tcp--overview.jpg)
+![TCP overview](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/09-tcp--overview.jpg)
 
 ### How the layers fit together (outer to inner)
 
-![Diagram](diagrams/09-tcp-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/09-tcp-01.png)
 
 ## In-depth explanation of the example (plain-language version)
 
@@ -98,31 +98,31 @@ The side that closes first waits a while (**TIME-WAIT**, typically 60 seconds) s
 
 ### Step 1: OPEN CONNECTION – Three-way handshake
 
-![TCP step 1](images/09-tcp--step1.jpg)
+![TCP step 1](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/09-tcp--step1.jpg)
 
 ### Step 2: SEND DATA – Every byte is numbered
 
-![TCP step 2](images/09-tcp--step2.jpg)
+![TCP step 2](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/09-tcp--step2.jpg)
 
 ### Step 3: TWO SEGMENTS BACK – One of them is lost
 
-![TCP step 3](images/09-tcp--step3.jpg)
+![TCP step 3](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/09-tcp--step3.jpg)
 
 ### Step 4: A GAP IS NOTICED – Duplicate ACK with SACK
 
-![TCP step 4](images/09-tcp--step4.jpg)
+![TCP step 4](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/09-tcp--step4.jpg)
 
 ### Step 5: RESEND THE GAP – Only the missing bytes
 
-![TCP step 5](images/09-tcp--step5.jpg)
+![TCP step 5](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/09-tcp--step5.jpg)
 
 ### Step 6: CLOSE CONNECTION – Each side says goodbye
 
-![TCP step 6](images/09-tcp--step6.jpg)
+![TCP step 6](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/09-tcp--step6.jpg)
 
 ### Lesson summary
 
-![TCP summary](images/09-tcp--summary.jpg)
+![TCP summary](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/09-tcp--summary.jpg)
 
 ## Packet flow (whole lesson)
 
@@ -145,11 +145,11 @@ The side that closes first waits a while (**TIME-WAIT**, typically 60 seconds) s
 
 ### Sequence diagram
 
-![Diagram](diagrams/09-tcp-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/09-tcp-02.png)
 
 *The lesson's own sequence diagram:*
 
-![TCP sequence](images/09-tcp--sequence.jpg)
+![TCP sequence](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/09-tcp--sequence.jpg)
 
 ## Packet decoder screenshots
 
@@ -159,19 +159,19 @@ The lesson's decoder view for the first, middle and last packet: headers, field 
 
 *192.168.1.10 → 203.0.113.10 · 66 B · t = 0.000s*
 
-![TCP packet 1 decode](images/09-tcp--packet1.jpg)
+![TCP packet 1 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/09-tcp--packet1.jpg)
 
 ### Packet 8: TCP – 49152 → 80 [ACK] Seq=79 Ack=1 SLE=1461 SRE=2921
 
 *192.168.1.10 → 203.0.113.10 · 66 B · t = 0.069s*
 
-![TCP packet 8 decode](images/09-tcp--packet8.jpg)
+![TCP packet 8 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/09-tcp--packet8.jpg)
 
 ### Packet 14: TCP – 49152 → 80 [ACK] Seq=80 Ack=2922
 
 *192.168.1.10 → 203.0.113.10 · 60 B · t = 0.148s*
 
-![TCP packet 14 decode](images/09-tcp--packet14.jpg)
+![TCP packet 14 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/09-tcp--packet14.jpg)
 
 ---
 

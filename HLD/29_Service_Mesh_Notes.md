@@ -12,7 +12,7 @@ In the previous topic (API Gateway) the setup is: **Client → DNS** (like AWS R
 
 In simple form:
 
-![Diagram](diagrams/29_Service_Mesh_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/29_Service_Mesh_Notes-01.png)
 
 **In simple words:** the gateway handles traffic coming **from the client**. The follow-up question is the traffic **between services**: Microservice A wants to call Microservice B. What does A need for that? There are seven capabilities.
 
@@ -23,11 +23,11 @@ In simple form:
 
 **Scenario 1:** Service Discovery returns **all of Microservice B's instance locations**.
 
-![Diagram](diagrams/29_Service_Mesh_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/29_Service_Mesh_Notes-02.png)
 
 **Scenario 2:** Service Discovery returns the **address of Microservice B's application load balancer**.
 
-![Diagram](diagrams/29_Service_Mesh_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/29_Service_Mesh_Notes-03.png)
 
 **In simple words:** either the registry hands A the addresses of all the instances of B, or it hands over just the address of B's load balancer, and the load balancer then picks an instance.
 
@@ -35,11 +35,11 @@ In simple form:
 
 **Scenario 1:** A got the instance locations of B and now wants **load balancing capability to distribute the traffic equally** to B. Config looks like `microserviceB.url={instance-url}:{port-no}`. A needs a **client-side load balance capability** inside itself.
 
-![Diagram](diagrams/29_Service_Mesh_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/29_Service_Mesh_Notes-04.png)
 
 **Scenario 2:** A got **B's application load balancer address** and now needs to invoke that. Config looks like `microserviceB.url={application-load-balancer-url}:{port-no}`. **An extra network call is required, which might cause a latency issue** (the "extra hop").
 
-![Diagram](diagrams/29_Service_Mesh_Notes-05.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/29_Service_Mesh_Notes-05.png)
 
 **In simple words:** with scenario 1 the caller picks the instance itself (no extra hop but the caller must contain the balancing logic). With scenario 2 the caller calls a load balancer which then forwards the call: simpler for the caller but one more network hop, so more delay.
 
@@ -47,7 +47,7 @@ In simple form:
 
 Microservice2's instance must **validate: does Microservice A have permission to invoke this API?**
 
-![Diagram](diagrams/29_Service_Mesh_Notes-06.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/29_Service_Mesh_Notes-06.png)
 
 **In simple words:** the called service checks who is calling it before it does the work.
 
@@ -68,7 +68,7 @@ Microservice1 also gets a **Retry** capability, sitting together with the circui
 - There are different deployment strategies like **Canary, Red-Black, Blue-Green** etc.
 - Example: in **Canary**, I want **90% of traffic on old and 10% on new** initially, and gradually increase the amount on the new manifest.
 
-![Diagram](diagrams/29_Service_Mesh_Notes-07.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/29_Service_Mesh_Notes-07.png)
 
 - Generally the **load balancer helps to control this**, which means **"the client-side load balancer also has to handle this different deployment strategy"**. So the box becomes *Client-side load balance capability + support for deployment strategy*.
 
@@ -80,7 +80,7 @@ Microservice1 also gets a **Retry** capability, sitting together with the circui
 
 **All together:** Microservice1 now carries client-side load balancing + deployment-strategy support, circuit breaker (Hystrix) and retry; Microservice2 carries telemetry and authorization; plus the Service Discovery lookup.
 
-![Diagram](diagrams/29_Service_Mesh_Notes-08.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/29_Service_Mesh_Notes-08.png)
 
 **In simple words:** every microservice would have to carry all this extra code (discovery, balancing, authorization, circuit breaking, retry, deployment strategy, telemetry), which is a lot of repeated work inside each service.
 
@@ -88,7 +88,7 @@ Microservice1 also gets a **Retry** capability, sitting together with the circui
 
 **Service Mesh (like Istio).**
 
-![Diagram](diagrams/29_Service_Mesh_Notes-09.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/29_Service_Mesh_Notes-09.png)
 
 - **Data plane:** the pods, each with the microservice instance **and a sidecar proxy** next to it.
 - **Control plane:** **Configuration Manager, Traffic Controller, Security Manager, Telemetry**; telemetry feeds **Observability Dashboards**.

@@ -32,13 +32,13 @@ A building has **several elevators and several floors**. People press Up or Down
 
 **Elevator system**
 
-![Diagram](diagrams/08_Elevator_System_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/08_Elevator_System_Notes-01.png)
 
 ## Step 3 – The two requests
 
-![Diagram](diagrams/08_Elevator_System_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/08_Elevator_System_Notes-02.png)
 
-![Diagram](diagrams/08_Elevator_System_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/08_Elevator_System_Notes-03.png)
 
 ## Step 4 – Selection strategy
 When an external button is pressed we only know the **floor** and the **direction**. A strategy chooses a lift:
@@ -56,9 +56,9 @@ The related disk-scheduling ideas:
 - **SCAN:** go all the way to one end (the top floor) even with no request, then reverse.
 - **LOOK:** like SCAN, but **turn around as soon as there is no request further ahead**. This is the one used here.
 
-![Diagram](diagrams/08_Elevator_System_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/08_Elevator_System_Notes-04.png)
 
-![Diagram](diagrams/08_Elevator_System_Notes-05.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/08_Elevator_System_Notes-05.png)
 
 *Requests go to the right queue, and the sleeping lift is woken*
 

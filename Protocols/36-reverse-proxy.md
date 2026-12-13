@@ -8,11 +8,11 @@
 
 ## Overview
 
-![Reverse Proxy overview](images/36-reverse-proxy--overview.jpg)
+![Reverse Proxy overview](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/36-reverse-proxy--overview.jpg)
 
 ### How the layers fit together (outer to inner)
 
-![Diagram](diagrams/36-reverse-proxy-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/36-reverse-proxy-01.png)
 
 ## In-depth explanation of the example (plain-language version)
 
@@ -86,31 +86,31 @@ The proxy **re-encrypts** the answer inside its secure session with the laptop a
 
 ### Step 1: THE FRONT DOOR – The proxy holds the certificate
 
-![Reverse Proxy step 1](images/36-reverse-proxy--step1.jpg)
+![Reverse Proxy step 1](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/36-reverse-proxy--step1.jpg)
 
 ### Step 2: TLS ENDS HERE – Offloading: the proxy does the TLS work
 
-![Reverse Proxy step 2](images/36-reverse-proxy--step2.jpg)
+![Reverse Proxy step 2](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/36-reverse-proxy--step2.jpg)
 
 ### Step 3: IN THE CLEAR – Passed on to the app server
 
-![Reverse Proxy step 3](images/36-reverse-proxy--step3.jpg)
+![Reverse Proxy step 3](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/36-reverse-proxy--step3.jpg)
 
 ### Step 4: THE APP ANSWERS – In plain HTTP too
 
-![Reverse Proxy step 4](images/36-reverse-proxy--step4.jpg)
+![Reverse Proxy step 4](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/36-reverse-proxy--step4.jpg)
 
 ### Step 5: ENCRYPTED AGAIN – An ordinary HTTPS answer
 
-![Reverse Proxy step 5](images/36-reverse-proxy--step5.jpg)
+![Reverse Proxy step 5](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/36-reverse-proxy--step5.jpg)
 
 ### Step 6: THREE OPTIONS – Offload, re-encrypt or pass through
 
-![Reverse Proxy step 6](images/36-reverse-proxy--step6.jpg)
+![Reverse Proxy step 6](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/36-reverse-proxy--step6.jpg)
 
 ### Lesson summary
 
-![Reverse Proxy summary](images/36-reverse-proxy--summary.jpg)
+![Reverse Proxy summary](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/36-reverse-proxy--summary.jpg)
 
 ## Packet flow (whole lesson)
 
@@ -132,11 +132,11 @@ The proxy **re-encrypts** the answer inside its secure session with the laptop a
 
 ### Sequence diagram
 
-![Diagram](diagrams/36-reverse-proxy-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/36-reverse-proxy-02.png)
 
 *The lesson's own sequence diagram:*
 
-![Reverse Proxy sequence](images/36-reverse-proxy--sequence.jpg)
+![Reverse Proxy sequence](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/36-reverse-proxy--sequence.jpg)
 
 ## Packet decoder screenshots
 
@@ -146,19 +146,19 @@ The lesson's decoder view for the first, middle and last packet: headers, field 
 
 *192.168.1.10 → 203.0.113.10 · 66 B · t = 0.000s*
 
-![Reverse Proxy packet 1 decode](images/36-reverse-proxy--packet1.jpg)
+![Reverse Proxy packet 1 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/36-reverse-proxy--packet1.jpg)
 
 ### Packet 7: TLSv1.3 – Application Data (HTTP request)
 
 *192.168.1.10 → 203.0.113.10 · 486 B · t = 0.069s*
 
-![Reverse Proxy packet 7 decode](images/36-reverse-proxy--packet7.jpg)
+![Reverse Proxy packet 7 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/36-reverse-proxy--packet7.jpg)
 
 ### Packet 13: TLSv1.3 – Application Data (HTTP response), 9 segments
 
 *203.0.113.10 → 192.168.1.10 · 12.8 KB · t = 0.094s*
 
-![Reverse Proxy packet 13 decode](images/36-reverse-proxy--packet13.jpg)
+![Reverse Proxy packet 13 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/36-reverse-proxy--packet13.jpg)
 
 ---
 

@@ -8,11 +8,11 @@
 
 ## Overview
 
-![Captive Portal overview](images/26-captive-portal--overview.jpg)
+![Captive Portal overview](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/26-captive-portal--overview.jpg)
 
 ### How the layers fit together (outer to inner)
 
-![Diagram](diagrams/26-captive-portal-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/26-captive-portal-01.png)
 
 ## In-depth explanation of the example (plain-language version)
 
@@ -85,31 +85,31 @@ Windows repeats the test. Now the firewall lets the connection through to the **
 
 ### Step 1: JOINED, OFFLINE – An address, but no way out
 
-![Captive Portal step 1](images/26-captive-portal--step1.jpg)
+![Captive Portal step 1](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/26-captive-portal--step1.jpg)
 
 ### Step 2: INTERNET CHECK – Windows checks a test page
 
-![Captive Portal step 2](images/26-captive-portal--step2.jpg)
+![Captive Portal step 2](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/26-captive-portal--step2.jpg)
 
 ### Step 3: REDIRECTED – The wrong answer gives it away
 
-![Captive Portal step 3](images/26-captive-portal--step3.jpg)
+![Captive Portal step 3](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/26-captive-portal--step3.jpg)
 
 ### Step 4: THE LOGIN PAGE – Served by the router itself
 
-![Captive Portal step 4](images/26-captive-portal--step4.jpg)
+![Captive Portal step 4](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/26-captive-portal--step4.jpg)
 
 ### Step 5: ACCEPT THE TERMS – The router lets the laptop out
 
-![Captive Portal step 5](images/26-captive-portal--step5.jpg)
+![Captive Portal step 5](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/26-captive-portal--step5.jpg)
 
 ### Step 6: ONLINE – The same check, now real
 
-![Captive Portal step 6](images/26-captive-portal--step6.jpg)
+![Captive Portal step 6](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/26-captive-portal--step6.jpg)
 
 ### Lesson summary
 
-![Captive Portal summary](images/26-captive-portal--summary.jpg)
+![Captive Portal summary](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/26-captive-portal--summary.jpg)
 
 ## Packet flow (whole lesson)
 
@@ -137,11 +137,11 @@ Windows repeats the test. Now the firewall lets the connection through to the **
 
 ### Sequence diagram
 
-![Diagram](diagrams/26-captive-portal-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/26-captive-portal-02.png)
 
 *The lesson's own sequence diagram:*
 
-![Captive Portal sequence](images/26-captive-portal--sequence.jpg)
+![Captive Portal sequence](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/26-captive-portal--sequence.jpg)
 
 ## Packet decoder screenshots
 
@@ -151,19 +151,19 @@ The lesson's decoder view for the first, middle and last packet: headers, field 
 
 *192.168.1.10 → 192.168.1.1 · 83 B · t = 0.000s*
 
-![Captive Portal packet 1 decode](images/26-captive-portal--packet1.jpg)
+![Captive Portal packet 1 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/26-captive-portal--packet1.jpg)
 
 ### Packet 10: TCP – 52411 → 80 [ACK] Seq=1 Ack=1
 
 *192.168.1.10 → 192.168.1.1 · 60 B · t = 1.504s*
 
-![Captive Portal packet 10 decode](images/26-captive-portal--packet10.jpg)
+![Captive Portal packet 10 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/26-captive-portal--packet10.jpg)
 
 ### Packet 19: HTTP – HTTP/1.1 200 OK (text/plain)
 
 *203.0.113.30 → 192.168.1.10 · 204 B · t = 9.361s*
 
-![Captive Portal packet 19 decode](images/26-captive-portal--packet19.jpg)
+![Captive Portal packet 19 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/26-captive-portal--packet19.jpg)
 
 ---
 

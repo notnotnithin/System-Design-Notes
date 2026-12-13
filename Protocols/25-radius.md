@@ -8,11 +8,11 @@
 
 ## Overview
 
-![RADIUS overview](images/25-radius--overview.jpg)
+![RADIUS overview](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/25-radius--overview.jpg)
 
 ### How the layers fit together (outer to inner)
 
-![Diagram](diagrams/25-radius-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/25-radius-01.png)
 
 ## In-depth explanation of the example (plain-language version)
 
@@ -95,39 +95,39 @@ Both the AP and the laptop now hold the same master key, so they run **the same 
 
 ### Step 1: WHO ARE YOU? – The access point asks for an identity
 
-![RADIUS step 1](images/25-radius--step1.jpg)
+![RADIUS step 1](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/25-radius--step1.jpg)
 
 ### Step 2: ASK RADIUS – The login goes to the server
 
-![RADIUS step 2](images/25-radius--step2.jpg)
+![RADIUS step 2](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/25-radius--step2.jpg)
 
 ### Step 3: TLS INSIDE EAP – The server proves who it is
 
-![RADIUS step 3](images/25-radius--step3.jpg)
+![RADIUS step 3](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/25-radius--step3.jpg)
 
 ### Step 4: LAPTOP’S PROOF – Its own certificate
 
-![RADIUS step 4](images/25-radius--step4.jpg)
+![RADIUS step 4](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/25-radius--step4.jpg)
 
 ### Step 5: HANDSHAKE DONE – Nothing more to send
 
-![RADIUS step 5](images/25-radius--step5.jpg)
+![RADIUS step 5](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/25-radius--step5.jpg)
 
 ### Step 6: ACCESS-ACCEPT – And a key for the access point
 
-![RADIUS step 6](images/25-radius--step6.jpg)
+![RADIUS step 6](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/25-radius--step6.jpg)
 
 ### Step 7: 4-WAY HANDSHAKE – As at home, from a different key
 
-![RADIUS step 7](images/25-radius--step7.jpg)
+![RADIUS step 7](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/25-radius--step7.jpg)
 
 ### Step 8: WHY ENTERPRISE – One account per person
 
-![RADIUS step 8](images/25-radius--step8.jpg)
+![RADIUS step 8](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/25-radius--step8.jpg)
 
 ### Lesson summary
 
-![RADIUS summary](images/25-radius--summary.jpg)
+![RADIUS summary](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/25-radius--summary.jpg)
 
 ## Packet flow (whole lesson)
 
@@ -157,11 +157,11 @@ Both the AP and the laptop now hold the same master key, so they run **the same 
 
 ### Sequence diagram
 
-![Diagram](diagrams/25-radius-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/25-radius-02.png)
 
 *The lesson's own sequence diagram:*
 
-![RADIUS sequence](images/25-radius--sequence.jpg)
+![RADIUS sequence](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/25-radius--sequence.jpg)
 
 ## Packet decoder screenshots
 
@@ -171,19 +171,19 @@ The lesson's decoder view for the first, middle and last packet: headers, field 
 
 *00:00:5e:00:53:01 → 00:00:5e:00:53:10 · 43 B · t = 0.000s*
 
-![RADIUS packet 1 decode](images/25-radius--packet1.jpg)
+![RADIUS packet 1 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/25-radius--packet1.jpg)
 
 ### Packet 11: RADIUS – Access-Request id=83: encrypted handshake
 
 *192.168.1.2 → 192.168.1.20 · 1015 B · t = 0.050s*
 
-![RADIUS packet 11 decode](images/25-radius--packet11.jpg)
+![RADIUS packet 11 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/25-radius--packet11.jpg)
 
 ### Packet 21: EAPOL – Key (Message 4 of 4)
 
 *00:00:5e:00:53:10 → 00:00:5e:00:53:01 · 133 B · t = 0.075s*
 
-![RADIUS packet 21 decode](images/25-radius--packet21.jpg)
+![RADIUS packet 21 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/25-radius--packet21.jpg)
 
 ---
 

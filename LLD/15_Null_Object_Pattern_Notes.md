@@ -23,11 +23,11 @@ Return a special `NullVehicle` that **extends the same `Vehicle` class** and imp
 
 **Vehicles and the null vehicle**
 
-![Diagram](diagrams/15_Null_Object_Pattern_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/15_Null_Object_Pattern_Notes-01.png)
 
 **asking for an unknown vehicle**
 
-![Diagram](diagrams/15_Null_Object_Pattern_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/15_Null_Object_Pattern_Notes-02.png)
 
 *The factory never returns null*
 

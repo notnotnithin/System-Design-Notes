@@ -8,11 +8,11 @@
 
 ## Overview
 
-![IMAP overview](images/29-imap--overview.jpg)
+![IMAP overview](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/29-imap--overview.jpg)
 
 ### How the layers fit together (outer to inner)
 
-![Diagram](diagrams/29-imap-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/29-imap-01.png)
 
 ## In-depth explanation of the example (plain-language version)
 
@@ -84,27 +84,27 @@ IMAP normally answers only when asked, so an app would have to keep checking. **
 
 ### Step 1: CONNECT SECURELY – Port 993, TLS from the start
 
-![IMAP step 1](images/29-imap--step1.jpg)
+![IMAP step 1](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/29-imap--step1.jpg)
 
 ### Step 2: LOG IN – Commands carry tags
 
-![IMAP step 2](images/29-imap--step2.jpg)
+![IMAP step 2](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/29-imap--step2.jpg)
 
 ### Step 3: OPEN THE INBOX – SELECT a folder
 
-![IMAP step 3](images/29-imap--step3.jpg)
+![IMAP step 3](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/29-imap--step3.jpg)
 
 ### Step 4: READ A MESSAGE – FETCH, and the \Seen flag
 
-![IMAP step 4](images/29-imap--step4.jpg)
+![IMAP step 4](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/29-imap--step4.jpg)
 
 ### Step 5: WAIT FOR NEW MAIL – IDLE: the server pushes
 
-![IMAP step 5](images/29-imap--step5.jpg)
+![IMAP step 5](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/29-imap--step5.jpg)
 
 ### Lesson summary
 
-![IMAP summary](images/29-imap--summary.jpg)
+![IMAP summary](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/29-imap--summary.jpg)
 
 ## Packet flow (whole lesson)
 
@@ -131,11 +131,11 @@ IMAP normally answers only when asked, so an app would have to keep checking. **
 
 ### Sequence diagram
 
-![Diagram](diagrams/29-imap-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/29-imap-02.png)
 
 *The lesson's own sequence diagram:*
 
-![IMAP sequence](images/29-imap--sequence.jpg)
+![IMAP sequence](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/29-imap--sequence.jpg)
 
 ## Packet decoder screenshots
 
@@ -145,19 +145,19 @@ The lesson's decoder view for the first, middle and last packet: headers, field 
 
 *192.168.1.10 → 198.51.100.143 · 66 B · t = 0.000s*
 
-![IMAP packet 1 decode](images/29-imap--packet1.jpg)
+![IMAP packet 1 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/29-imap--packet1.jpg)
 
 ### Packet 10: IMAP (TLS) – a2 SELECT INBOX
 
 *192.168.1.10 → 198.51.100.143 · 93 B · t = 0.122s*
 
-![IMAP packet 10 decode](images/29-imap--packet10.jpg)
+![IMAP packet 10 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/29-imap--packet10.jpg)
 
 ### Packet 18: IMAP (TLS) – a4 OK IDLE terminated
 
 *198.51.100.143 → 192.168.1.10 · 99 B · t = 42.545s*
 
-![IMAP packet 18 decode](images/29-imap--packet18.jpg)
+![IMAP packet 18 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/29-imap--packet18.jpg)
 
 ---
 

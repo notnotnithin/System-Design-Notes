@@ -8,11 +8,11 @@
 
 ## Overview
 
-![SMTP overview](images/27-smtp--overview.jpg)
+![SMTP overview](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/27-smtp--overview.jpg)
 
 ### How the layers fit together (outer to inner)
 
-![Diagram](diagrams/27-smtp-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/27-smtp-01.png)
 
 ## In-depth explanation of the example (plain-language version)
 
@@ -96,31 +96,31 @@ Then it answers **`250 Ok: queued as 7B3E9F01A2`**. Bob's mail is stored, and he
 
 ### Step 1: CONNECT SECURELY – Port 465, TLS from the start
 
-![SMTP step 1](images/27-smtp--step1.jpg)
+![SMTP step 1](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/27-smtp--step1.jpg)
 
 ### Step 2: GREETING & LOGIN – EHLO, then AUTH
 
-![SMTP step 2](images/27-smtp--step2.jpg)
+![SMTP step 2](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/27-smtp--step2.jpg)
 
 ### Step 3: SEND THE MESSAGE – Envelope, then content
 
-![SMTP step 3](images/27-smtp--step3.jpg)
+![SMTP step 3](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/27-smtp--step3.jpg)
 
 ### Step 4: FIND BOB’S SERVER – An MX lookup in DNS
 
-![SMTP step 4](images/27-smtp--step4.jpg)
+![SMTP step 4](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/27-smtp--step4.jpg)
 
 ### Step 5: SERVER TO SERVER – Port 25, upgraded with STARTTLS
 
-![SMTP step 5](images/27-smtp--step5.jpg)
+![SMTP step 5](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/27-smtp--step5.jpg)
 
 ### Step 6: DELIVER – The same transaction again
 
-![SMTP step 6](images/27-smtp--step6.jpg)
+![SMTP step 6](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/27-smtp--step6.jpg)
 
 ### Lesson summary
 
-![SMTP summary](images/27-smtp--summary.jpg)
+![SMTP summary](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/27-smtp--summary.jpg)
 
 ## Packet flow (whole lesson)
 
@@ -165,11 +165,11 @@ Then it answers **`250 Ok: queued as 7B3E9F01A2`**. Bob's mail is stored, and he
 
 ### Sequence diagram
 
-![Diagram](diagrams/27-smtp-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/27-smtp-02.png)
 
 *The lesson's own sequence diagram:*
 
-![SMTP sequence](images/27-smtp--sequence.jpg)
+![SMTP sequence](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/27-smtp--sequence.jpg)
 
 ## Packet decoder screenshots
 
@@ -179,19 +179,19 @@ The lesson's decoder view for the first, middle and last packet: headers, field 
 
 *192.168.1.10 → 203.0.113.25 · 66 B · t = 0.000s*
 
-![SMTP packet 1 decode](images/27-smtp--packet1.jpg)
+![SMTP packet 1 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/27-smtp--packet1.jpg)
 
 ### Packet 19: DNS – Standard query response A 198.51.100.25
 
 *8.8.8.8 → 203.0.113.25 · 101 B · t = 0.220s*
 
-![SMTP packet 19 decode](images/27-smtp--packet19.jpg)
+![SMTP packet 19 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/27-smtp--packet19.jpg)
 
 ### Packet 36: SMTP (TLS) – 250 2.0.0 Ok: queued as 7B3E9F01A2
 
 *198.51.100.25 → 203.0.113.25 · 124 B · t = 0.538s*
 
-![SMTP packet 36 decode](images/27-smtp--packet36.jpg)
+![SMTP packet 36 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/27-smtp--packet36.jpg)
 
 ---
 

@@ -22,11 +22,11 @@ A `Library` stores `Book`s in a list. If the client loops over the internal list
 
 **Library and iterators**
 
-![Diagram](diagrams/33_Iterator_Pattern_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/33_Iterator_Pattern_Notes-01.png)
 
 **walking the library**
 
-![Diagram](diagrams/33_Iterator_Pattern_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/33_Iterator_Pattern_Notes-02.png)
 
 *The iterator remembers where it is*
 

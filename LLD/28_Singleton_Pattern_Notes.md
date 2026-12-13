@@ -18,7 +18,7 @@ Typical uses: a database connection manager, configuration, a logger, a cache.
 
 The five versions below differ only in *when* the instance is created and *how thread-safe* it is.
 
-![Diagram](diagrams/28_Singleton_Pattern_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/28_Singleton_Pattern_Notes-01.png)
 
 *Both clients receive the same object.*
 
@@ -136,7 +136,7 @@ public void displayMessage() {
 }
 ```
 
-![Diagram](diagrams/28_Singleton_Pattern_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/28_Singleton_Pattern_Notes-02.png)
 
 ## Other ways (good to know)
 - **Enum singleton** (`enum Config { INSTANCE }`): thread-safe and safe against reflection and serialization tricks. Often the simplest best choice in Java.

@@ -32,7 +32,7 @@ A good protocol gives you five things: **interoperability** (a way for different
 <!-- diagram:01-0 -->
 **OSI layers and where the protocols live**
 
-![Diagram](diagrams/01_Network_Protocols_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/01_Network_Protocols_Notes-01.png)
 <!-- /diagram:01-0 -->
 
 
@@ -54,7 +54,7 @@ At the transport layer there are two choices. **TCP** is **connection-oriented a
 <!-- diagram:01-1 -->
 **Three communication models**
 
-![Diagram](diagrams/01_Network_Protocols_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/01_Network_Protocols_Notes-02.png)
 <!-- /diagram:01-1 -->
 
 
@@ -88,7 +88,7 @@ At the application layer there are two models:
 <!-- diagram:01-2 -->
 **TCP three-way handshake**
 
-![Diagram](diagrams/01_Network_Protocols_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/01_Network_Protocols_Notes-03.png)
 <!-- /diagram:01-2 -->
 
 
@@ -154,7 +154,7 @@ UDP belongs to the same family as TCP but is **not reliable and connectionless.*
 <!-- diagram:01-3 -->
 **A proxy sits between clients and servers**
 
-![Diagram](diagrams/01_Network_Protocols_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/01_Network_Protocols_Notes-04.png)
 <!-- /diagram:01-3 -->
 
 

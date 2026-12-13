@@ -60,14 +60,14 @@ In the CSRF demo authentication is mandatory for all endpoints and the app uses 
 <!-- diagram:32-1 -->
 **XSS attack and cookie theft**
 
-![Diagram](diagrams/32_Common_Attacks_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/32_Common_Attacks_Notes-01.png)
 <!-- /diagram:32-1 -->
 
 
 <!-- diagram:32-0 -->
 **CSRF attack**
 
-![Diagram](diagrams/32_Common_Attacks_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/32_Common_Attacks_Notes-02.png)
 <!-- /diagram:32-0 -->
 
 
@@ -223,7 +223,7 @@ XSS lets an attacker **inject a malicious script into a web page viewed by other
 <!-- diagram:32-2 -->
 **CORS: same origin versus different origin**
 
-![Diagram](diagrams/32_Common_Attacks_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/32_Common_Attacks_Notes-03.png)
 <!-- /diagram:32-2 -->
 
 
@@ -279,7 +279,7 @@ By default, a client calling a server on a different origin is **blocked by CORS
 <!-- diagram:32-3 -->
 **SQL injection**
 
-![Diagram](diagrams/32_Common_Attacks_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/32_Common_Attacks_Notes-04.png)
 <!-- /diagram:32-3 -->
 
 

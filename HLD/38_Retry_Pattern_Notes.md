@@ -13,7 +13,7 @@ Source: https://drive.google.com/file/d/1F4e2EwjCfi11-q7RdujOqiPgt7oCbO7B/view?u
 <!-- diagram:38-0 -->
 **Retry only the failed downstream call**
 
-![Diagram](diagrams/38_Retry_Pattern_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/38_Retry_Pattern_Notes-01.png)
 <!-- /diagram:38-0 -->
 
 
@@ -50,7 +50,7 @@ In a distributed system a call to a downstream service can fail because of **tra
 <!-- diagram:38-1 -->
 **Should I retry?**
 
-![Diagram](diagrams/38_Retry_Pattern_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/38_Retry_Pattern_Notes-02.png)
 <!-- /diagram:38-1 -->
 
 
@@ -94,7 +94,7 @@ The table: **200** success → no; **400** client error → no; **401** authenti
 <!-- diagram:38-2 -->
 **Fixed interval: 2 s every time**
 
-![Diagram](diagrams/38_Retry_Pattern_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/38_Retry_Pattern_Notes-03.png)
 <!-- /diagram:38-2 -->
 
 
@@ -181,7 +181,7 @@ Retry after a **constant delay.** Example: total attempts = 4 (the original + 3 
 <!-- diagram:38-3 -->
 **Exponential backoff: base x 2^n**
 
-![Diagram](diagrams/38_Retry_Pattern_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/38_Retry_Pattern_Notes-04.png)
 <!-- /diagram:38-3 -->
 
 
@@ -232,7 +232,7 @@ The code is the same, only the config changes: `maxAttempts=4`, `waitDuration=1s
 <!-- diagram:38-4 -->
 **Backoff with jitter: random wait up to the limit**
 
-![Diagram](diagrams/38_Retry_Pattern_Notes-05.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/38_Retry_Pattern_Notes-05.png)
 <!-- /diagram:38-4 -->
 
 

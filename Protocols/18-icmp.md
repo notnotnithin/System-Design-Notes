@@ -8,11 +8,11 @@
 
 ## Overview
 
-![ICMP overview](images/18-icmp--overview.jpg)
+![ICMP overview](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/18-icmp--overview.jpg)
 
 ### How the layers fit together (outer to inner)
 
-![Diagram](diagrams/18-icmp-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/18-icmp-01.png)
 
 ## In-depth explanation of the example (plain-language version)
 
@@ -89,31 +89,31 @@ A program sends a UDP packet to port 9999 where **nothing is listening** (packet
 
 ### Step 1: PING – Echo request
 
-![ICMP step 1](images/18-icmp--step1.jpg)
+![ICMP step 1](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/18-icmp--step1.jpg)
 
 ### Step 2: ECHO REPLY – Round-trip time
 
-![ICMP step 2](images/18-icmp--step2.jpg)
+![ICMP step 2](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/18-icmp--step2.jpg)
 
 ### Step 3: TTL 1 – The first router answers
 
-![ICMP step 3](images/18-icmp--step3.jpg)
+![ICMP step 3](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/18-icmp--step3.jpg)
 
 ### Step 4: TTL 2 – The next router answers
 
-![ICMP step 4](images/18-icmp--step4.jpg)
+![ICMP step 4](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/18-icmp--step4.jpg)
 
 ### Step 5: THAT’S TRACEROUTE – TTL 1, 2, 3 … until it arrives
 
-![ICMP step 5](images/18-icmp--step5.jpg)
+![ICMP step 5](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/18-icmp--step5.jpg)
 
 ### Step 6: UNREACHABLE – Nothing listening on that port
 
-![ICMP step 6](images/18-icmp--step6.jpg)
+![ICMP step 6](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/18-icmp--step6.jpg)
 
 ### Lesson summary
 
-![ICMP summary](images/18-icmp--summary.jpg)
+![ICMP summary](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/18-icmp--summary.jpg)
 
 ## Packet flow (whole lesson)
 
@@ -132,11 +132,11 @@ A program sends a UDP packet to port 9999 where **nothing is listening** (packet
 
 ### Sequence diagram
 
-![Diagram](diagrams/18-icmp-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/18-icmp-02.png)
 
 *The lesson's own sequence diagram:*
 
-![ICMP sequence](images/18-icmp--sequence.jpg)
+![ICMP sequence](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/18-icmp--sequence.jpg)
 
 ## Packet decoder screenshots
 
@@ -146,19 +146,19 @@ The lesson's decoder view for the first, middle and last packet: headers, field 
 
 *192.168.1.10 → 203.0.113.10 · 74 B · t = 0.000s*
 
-![ICMP packet 1 decode](images/18-icmp--packet1.jpg)
+![ICMP packet 1 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/18-icmp--packet1.jpg)
 
 ### Packet 6: ICMP – Time-to-live exceeded (in transit)
 
 *198.51.100.1 → 192.168.1.10 · 70 B · t = 2.005s*
 
-![ICMP packet 6 decode](images/18-icmp--packet6.jpg)
+![ICMP packet 6 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/18-icmp--packet6.jpg)
 
 ### Packet 10: ICMP – Destination unreachable (Port unreachable)
 
 *203.0.113.10 → 192.168.1.10 · 88 B · t = 4.017s*
 
-![ICMP packet 10 decode](images/18-icmp--packet10.jpg)
+![ICMP packet 10 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/18-icmp--packet10.jpg)
 
 ---
 

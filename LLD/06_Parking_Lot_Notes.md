@@ -36,16 +36,16 @@ Design a multi-level parking lot. Vehicles enter at a gate, get a spot and a tic
 
 **Parking lot**
 
-![Diagram](diagrams/06_Parking_Lot_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/06_Parking_Lot_Notes-01.png)
 
 ## Step 3 – Flows
 **Entering**
 
-![Diagram](diagrams/06_Parking_Lot_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/06_Parking_Lot_Notes-02.png)
 
 **Exiting**
 
-![Diagram](diagrams/06_Parking_Lot_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/06_Parking_Lot_Notes-03.png)
 
 ## Design decisions worth explaining
 - **Spot = dumb data, Manager = smart.** A `ParkingSpot` is just a POJO. A `ParkingSpotManager` holds the logic to search, reserve and release spots of **one type**, so each type can have its own strategy and its own lock.

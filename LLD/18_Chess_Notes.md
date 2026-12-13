@@ -33,13 +33,13 @@ Design a two-player chess game: an 8×8 board, six kinds of pieces with differen
 
 **Chess**
 
-![Diagram](diagrams/18_Chess_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/18_Chess_Notes-01.png)
 
 ## Step 3 – Playing a move
 
-![Diagram](diagrams/18_Chess_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/18_Chess_Notes-02.png)
 
-![Diagram](diagrams/18_Chess_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/18_Chess_Notes-03.png)
 
 *Validate with the piece, then move*
 

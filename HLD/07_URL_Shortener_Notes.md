@@ -70,7 +70,7 @@ The flow is: the **user** reaches a **load balancer**, which sends the request t
 <!-- diagram:07-0 -->
 **URL shortener architecture**
 
-![Diagram](diagrams/07_URL_Shortener_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/07_URL_Shortener_Notes-01.png)
 <!-- /diagram:07-0 -->
 
 

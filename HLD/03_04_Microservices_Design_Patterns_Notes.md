@@ -25,7 +25,7 @@ Source: https://drive.google.com/file/d/1d8R5wkQo9gnCcB_e2DFKCn-TgxWoJMsd/view?u
 
 ### Why microservices?
 
-![Diagram](diagrams/03_04_Microservices_Design_Patterns_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/03_04_Microservices_Design_Patterns_Notes-01.png)
 
 - The big box is broken into many small services: **Product, Order, Billing, Login, Account, Payment, …**
 - Advantages: **1. Managing is very easy for the developer. 2. We can scale independently.**
@@ -39,7 +39,7 @@ Source: https://drive.google.com/file/d/1d8R5wkQo9gnCcB_e2DFKCn-TgxWoJMsd/view?u
 
 **1. Loosely coupled, but a latency issue**
 
-![Diagram](diagrams/03_04_Microservices_Design_Patterns_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/03_04_Microservices_Design_Patterns_Notes-02.png)
 
 - *"We can properly break the microservices. All components are loosely coupled… we give more communication. It is a latency issue."*
 
@@ -47,7 +47,7 @@ Source: https://drive.google.com/file/d/1d8R5wkQo9gnCcB_e2DFKCn-TgxWoJMsd/view?u
 
 **2. Debugging is too hard**
 
-![Diagram](diagrams/03_04_Microservices_Design_Patterns_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/03_04_Microservices_Design_Patterns_Notes-03.png)
 
 - *"Debugging is too hard. If the change is on S3, finding who is the culprit is hard."*
 - *"Monitoring is difficult."*
@@ -56,7 +56,7 @@ Source: https://drive.google.com/file/d/1d8R5wkQo9gnCcB_e2DFKCn-TgxWoJMsd/view?u
 
 **3. Transaction management**
 
-![Diagram](diagrams/03_04_Microservices_Design_Patterns_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/03_04_Microservices_Design_Patterns_Notes-04.png)
 
 - In the monolith a request works against **one DB with ACID**, from start to stop.
 - In microservices a request R1 goes to **S1 (its own DB)** and **S2 (its own DB)**, each with its own transaction start and stop.
@@ -97,7 +97,7 @@ Source: https://drive.google.com/file/d/1d8R5wkQo9gnCcB_e2DFKCn-TgxWoJMsd/view?u
 
 ### 3.1 By business capability
 
-![Diagram](diagrams/03_04_Microservices_Design_Patterns_Notes-05.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/03_04_Microservices_Design_Patterns_Notes-05.png)
 
 - Example – **Online Order Application:** Order management, Product management, Account management, Login.
 - **Challenge:** you need **knowledge of which functions exist in your business.**
@@ -107,7 +107,7 @@ Source: https://drive.google.com/file/d/1d8R5wkQo9gnCcB_e2DFKCn-TgxWoJMsd/view?u
 
 ### 3.2 By subdomain (DDD)
 
-![Diagram](diagrams/03_04_Microservices_Design_Patterns_Notes-06.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/03_04_Microservices_Design_Patterns_Notes-06.png)
 
 - **Domain Driven Design:** a **domain** is split into several services. For example the **Order Management** domain becomes **3** services and the **Payment** domain becomes **2**.
 
@@ -121,13 +121,13 @@ Source: https://drive.google.com/file/d/1d8R5wkQo9gnCcB_e2DFKCn-TgxWoJMsd/view?u
 - On one side is the **monolith** (with its APIs, about 1000 of them), on the other side the **new microservices** (S1 …). A **controller** sits between them and the incoming API traffic.
 - The controller sends traffic either to the monolith or to the microservices. The share of traffic going to the microservices grows **0 → 20 → 60 → 100 %**, while the traffic to the monolith **goes down**.
 
-![Diagram](diagrams/03_04_Microservices_Design_Patterns_Notes-07.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/03_04_Microservices_Design_Patterns_Notes-07.png)
 
 **In simple words:** this pattern is for **moving an existing monolith to microservices step by step**. A **controller** is put in front of both. At the beginning all the traffic goes to the monolith. As each feature is rebuilt as a microservice, the controller sends a bit more traffic to the new services (20 %, then 60 %, then 100 %) and the monolith gets less and less. When the microservices get all the traffic (100 %), the monolith is no longer needed. Nothing is switched off at once, so the move is gradual.
 
 The name comes from a vine that slowly strangles a tree. The migration has three stages: **Transform → Co-exist → Eliminate**, with a router sending traffic to the legacy app, then to both, then to the modern one only. Its features are gradual migration, co-existence and the "strangling" behaviour.
 
-![Diagram](diagrams/03_04_Microservices_Design_Patterns_Notes-12.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/03_04_Microservices_Design_Patterns_Notes-12.png)
 
 ---
 
@@ -159,7 +159,7 @@ Two options: **database for each individual service** and **shared database.**
 
 **The easy task becomes difficult in a distributed database**
 
-![Diagram](diagrams/03_04_Microservices_Design_Patterns_Notes-08.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/03_04_Microservices_Design_Patterns_Notes-08.png)
 
 - *"Now my transaction is spanning over the distributed database. Challenge."*
 - **This challenge is solved by the SAGA design pattern.**
@@ -168,7 +168,7 @@ Two options: **database for each individual service** and **shared database.**
 
 ### 5.2 Database per service
 
-![Diagram](diagrams/03_04_Microservices_Design_Patterns_Notes-09.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/03_04_Microservices_Design_Patterns_Notes-09.png)
 
 - **S1 → D1** (relational DB, SQL), **S2 → D2** (NoSQL, MongoDB), **S3 → D3** (Postgres).
 - *"S2 will not query DB3. If S2 wants DB3 data, S2 will first request S3 through an API. S3 has to give the data."*
@@ -193,7 +193,7 @@ Two options: **database for each individual service** and **shared database.**
 - **Saga means a sequence of local transactions.**
 - *"Suppose one Order request comes. Order updates its DB and publishes an event. Inventory listens to the Order event, and on that basis updates its own DB and generates an event. Payment listens to the event. Suppose Payment has failed…"* – then **failure events travel back** and the databases that already changed are **rolled back**.
 
-![Diagram](diagrams/03_04_Microservices_Design_Patterns_Notes-10.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/03_04_Microservices_Design_Patterns_Notes-10.png)
 
 **In simple words:** a Saga breaks the big business transaction into **small local transactions, one per service**. Each service does its own work in its own database and then publishes an **event** to tell the next service. The next service listens, does its part and announces its own event. If one service fails (payment), it sends a **failure event backwards** and each earlier service **rolls back** (undoes) what it did. So instead of one big transaction there is a chain of small ones that can undo each other.
 
@@ -213,7 +213,7 @@ Two options: **database for each individual service** and **shared database.**
 
 **② Orchestrator**
 
-![Diagram](diagrams/03_04_Microservices_Design_Patterns_Notes-11.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/03_04_Microservices_Design_Patterns_Notes-11.png)
 
 - *"The orchestrator is the one who calls S1. Based on the reply from S1 the orchestrator calls S2. The orchestrator again calls S3 based on S2. Suppose S3 fails, the orchestrator has to make sure that the rollback of S2 and S1 is done."*
 - The orchestrator (an object) tells the participants which local transactions to execute (through a **command channel**, and the **saga reply channel** through a message broker). The order stays in a **pending** state until the customer service replies, then it is approved or rejected.
@@ -226,7 +226,7 @@ Two options: **database for each individual service** and **shared database.**
 
 *Segregate commands (create / update / delete) from queries (select / read).* Writes go to DB1 / DB2; events update a separate **read VIEW DB**: *"no need for joining; it behaves like it's joined but is independent."*
 
-![Diagram](diagrams/03_04_Microservices_Design_Patterns_Notes-13.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/03_04_Microservices_Design_Patterns_Notes-13.png)
 
 **In simple words:** this pattern **splits writing from reading**. Create, update and delete requests (commands) go to the normal databases. Each change also sends an **event** that updates a separate **read database (a view)**, which already holds the joined data. Reading then needs no joins across services, and the read side can be scaled separately. It fixes the "easy join" problem of the shared database.
 

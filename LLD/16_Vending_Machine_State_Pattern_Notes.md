@@ -21,15 +21,15 @@ If `VendingMachine` handles every action with `if / else` on a `state` flag (ins
 
 **Vending machine with states**
 
-![Diagram](diagrams/16_Vending_Machine_State_Pattern_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/16_Vending_Machine_State_Pattern_Notes-01.png)
 
 **the state machine**
 
-![Diagram](diagrams/16_Vending_Machine_State_Pattern_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/16_Vending_Machine_State_Pattern_Notes-02.png)
 
 **buying a drink**
 
-![Diagram](diagrams/16_Vending_Machine_State_Pattern_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/16_Vending_Machine_State_Pattern_Notes-03.png)
 
 *A state decides the next state*
 

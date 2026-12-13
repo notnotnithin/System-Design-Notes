@@ -8,11 +8,11 @@
 
 ## Overview
 
-![NTP overview](images/20-ntp--overview.jpg)
+![NTP overview](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/20-ntp--overview.jpg)
 
 ### How the layers fit together (outer to inner)
 
-![Diagram](diagrams/20-ntp-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/20-ntp-01.png)
 
 ## In-depth explanation of the example (plain-language version)
 
@@ -82,27 +82,27 @@ A small error is fixed by **slewing**: running the clock slightly faster or slow
 
 ### Step 1: CLOCKS DRIFT – The laptop’s clock is a little slow
 
-![NTP step 1](images/20-ntp--step1.jpg)
+![NTP step 1](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/20-ntp--step1.jpg)
 
 ### Step 2: ASK FOR THE TIME – T1: when the request leaves
 
-![NTP step 2](images/20-ntp--step2.jpg)
+![NTP step 2](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/20-ntp--step2.jpg)
 
 ### Step 3: THE ANSWER – T2 and T3 from the server, T4 on arrival
 
-![NTP step 3](images/20-ntp--step3.jpg)
+![NTP step 3](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/20-ntp--step3.jpg)
 
 ### Step 4: THE OFFSET – Four times, two answers
 
-![NTP step 4](images/20-ntp--step4.jpg)
+![NTP step 4](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/20-ntp--step4.jpg)
 
 ### Step 5: EASE IT IN – No jumps backwards
 
-![NTP step 5](images/20-ntp--step5.jpg)
+![NTP step 5](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/20-ntp--step5.jpg)
 
 ### Lesson summary
 
-![NTP summary](images/20-ntp--summary.jpg)
+![NTP summary](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/20-ntp--summary.jpg)
 
 ## Packet flow (whole lesson)
 
@@ -113,11 +113,11 @@ A small error is fixed by **slewing**: running the clock slightly faster or slow
 
 ### Sequence diagram
 
-![Diagram](diagrams/20-ntp-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/20-ntp-02.png)
 
 *The lesson's own sequence diagram:*
 
-![NTP sequence](images/20-ntp--sequence.jpg)
+![NTP sequence](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/20-ntp--sequence.jpg)
 
 ## Packet decoder screenshots
 
@@ -127,13 +127,13 @@ The lesson's decoder view for the first, middle and last packet: headers, field 
 
 *192.168.1.10 → 203.0.113.123 · 90 B · t = 0.000s*
 
-![NTP packet 1 decode](images/20-ntp--packet1.jpg)
+![NTP packet 1 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/20-ntp--packet1.jpg)
 
 ### Packet 2: NTP – NTP Version 3, server
 
 *203.0.113.123 → 192.168.1.10 · 90 B · t = 0.012s*
 
-![NTP packet 2 decode](images/20-ntp--packet2.jpg)
+![NTP packet 2 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/20-ntp--packet2.jpg)
 
 ---
 

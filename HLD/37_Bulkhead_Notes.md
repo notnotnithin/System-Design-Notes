@@ -15,7 +15,7 @@ Resilience4j provides these mechanisms to build fault-tolerant microservices: **
 <!-- diagram:37-0 -->
 **Rate limiter protects from clients, bulkhead from downstream**
 
-![Diagram](diagrams/37_Bulkhead_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/37_Bulkhead_Notes-01.png)
 <!-- /diagram:37-0 -->
 
 
@@ -50,7 +50,7 @@ Examples: **rate limiter** (app = Order): the limit is 4 requests in 5 s; reques
 <!-- diagram:37-1 -->
 **Semaphore bulkhead: maxConcurrentCalls = 2**
 
-![Diagram](diagrams/37_Bulkhead_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/37_Bulkhead_Notes-02.png)
 <!-- /diagram:37-1 -->
 
 
@@ -144,7 +144,7 @@ It limits the **number of concurrent calls using a counter** (a Semaphore lock).
 <!-- diagram:37-2 -->
 **Thread-pool bulkhead: 3 threads + queue of 2**
 
-![Diagram](diagrams/37_Bulkhead_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/37_Bulkhead_Notes-03.png)
 <!-- /diagram:37-2 -->
 
 

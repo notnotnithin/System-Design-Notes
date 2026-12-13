@@ -10,7 +10,7 @@ hovernotes-id: doc_bb965ebb-605e-400d-9a62-1048d3bc5385
 
 ## Network Protocols
 
-![High-level design curriculum overview](hover-notes-images/screenshot-01M7HWN1DYX81WHY7MWPWTFVB4.png)
+![High-level design curriculum overview](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/hover-notes-images/screenshot-01M7HWN1DYX81WHY7MWPWTFVB4.png)
 [00:00:11](https://www.youtube.com/watch?v=JwTiZ9ENquI&list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=2&t=11s)
 
 - Overview of the high-level design (HLD) topics to be covered:
@@ -29,7 +29,7 @@ hovernotes-id: doc_bb965ebb-605e-400d-9a62-1048d3bc5385
     - Without these rules, systems would not be able to understand each other
     - It acts as a common "language" that both systems must know to exchange information
 
-![Diagram showing two systems communicating via a cloud](hover-notes-images/screenshot-01M7HWP6TWEWX3W7DV63AS85JR.png)
+![Diagram showing two systems communicating via a cloud](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/hover-notes-images/screenshot-01M7HWP6TWEWX3W7DV63AS85JR.png)
 [00:01:17](https://www.youtube.com/watch?v=JwTiZ9ENquI&list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=2&t=77s)
 
 ### Network Layers
@@ -50,7 +50,7 @@ hovernotes-id: doc_bb965ebb-605e-400d-9a62-1048d3bc5385
     - Application layer
     - Transport layer
 
-![The seven layers of the network model](hover-notes-images/screenshot-01M7HWPTAD48YC822QVZC56KGK.png)
+![The seven layers of the network model](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/hover-notes-images/screenshot-01M7HWPTAD48YC822QVZC56KGK.png)
 [00:01:42](https://www.youtube.com/watch?v=JwTiZ9ENquI&list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=2&t=102s)
 
 ### Application Layer
@@ -61,7 +61,7 @@ hovernotes-id: doc_bb965ebb-605e-400d-9a62-1048d3bc5385
 
 ### Application Layer Protocol Categories
 
-![Classification of Application Layer protocols](hover-notes-images/screenshot-01M7HWQQGMKHZCT3W62M0892EH.png)
+![Classification of Application Layer protocols](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/hover-notes-images/screenshot-01M7HWQQGMKHZCT3W62M0892EH.png)
 [00:02:38](https://www.youtube.com/watch?v=JwTiZ9ENquI&list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=2&t=158s)
 
 - **Client-Server Protocols**
@@ -78,7 +78,7 @@ hovernotes-id: doc_bb965ebb-605e-400d-9a62-1048d3bc5385
 
 ### Client-Server Model
 
-![Client-Server request-response interaction diagram](hover-notes-images/screenshot-01M7HWRYRY4T20YTTG2N04EAX9.png)
+![Client-Server request-response interaction diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/hover-notes-images/screenshot-01M7HWRYRY4T20YTTG2N04EAX9.png)
 [00:03:32](https://www.youtube.com/watch?v=JwTiZ9ENquI&list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=2&t=212s)
 
 - The model consists of two primary entities:
@@ -89,7 +89,7 @@ hovernotes-id: doc_bb965ebb-605e-400d-9a62-1048d3bc5385
     - The server sends a **response** back to the client
 - Communication is initiated by the client, making it a one-way initiation process (client $\rightarrow$ server for the request)
 
-![Diagram](diagrams/Network-Protocols-AI-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/Network-Protocols-AI-01.png)
 
 ### WebSockets vs. Standard Client-Server Protocols
 
@@ -98,13 +98,13 @@ hovernotes-id: doc_bb965ebb-605e-400d-9a62-1048d3bc5385
     - The client can talk to the server
     - The server can also talk to the client
 
-![Diagram](diagrams/Network-Protocols-AI-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/Network-Protocols-AI-02.png)
 
 ### Peer-to-Peer (P2P) Concept
 
 - The speaker begins to differentiate between models by introducing multiple clients interacting with each other
 
-![Transition from Client-Server to P2P interaction](hover-notes-images/screenshot-01M7HWSJGB7ZGT8VFJPCDVVWFA.png)
+![Transition from Client-Server to P2P interaction](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/hover-notes-images/screenshot-01M7HWSJGB7ZGT8VFJPCDVVWFA.png)
 [00:04:25](https://www.youtube.com/watch?v=JwTiZ9ENquI&list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=2&t=265s)
 
 ### WebSockets vs. Peer-to-Peer (P2P)
@@ -114,7 +114,7 @@ hovernotes-id: doc_bb965ebb-605e-400d-9a62-1048d3bc5385
     - The server can send data to Client 1, and the server can send data to Client 2
     - Because the server is still the central hub facilitating the exchange, this remains a client-server model, not P2P
 
-![Distinction between bi-directional WebSockets and P2P models](hover-notes-images/screenshot-01M7HWTFVP8JVVQDQQHX1AC9RJ.png)
+![Distinction between bi-directional WebSockets and P2P models](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/hover-notes-images/screenshot-01M7HWTFVP8JVVQDQQHX1AC9RJ.png)
 [00:05:01](https://www.youtube.com/watch?v=JwTiZ9ENquI&list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=2&t=301s)
 
 - **[Use Case] Messaging Applications**
@@ -131,7 +131,7 @@ hovernotes-id: doc_bb965ebb-605e-400d-9a62-1048d3bc5385
         - **Control Connection**: Used for managing the session/commands
         - **Data Connection**: Used for the actual transfer of files
 
-![Comparison of Client-Server Protocols](hover-notes-images/screenshot-01M7HWVDJA03245FNAYZ33F5D1.png)
+![Comparison of Client-Server Protocols](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/hover-notes-images/screenshot-01M7HWVDJA03245FNAYZ33F5D1.png)
 [00:05:18](https://www.youtube.com/watch?v=JwTiZ9ENquI&list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=2&t=318s)
 
 ### Email Protocols
@@ -145,7 +145,7 @@ hovernotes-id: doc_bb965ebb-605e-400d-9a62-1048d3bc5385
         - Used for reading and downloading emails
         - **[Key Characteristic]** Once an email is downloaded via POP3, it is typically deleted from the server
 
-![Diagram](diagrams/Network-Protocols-AI-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/Network-Protocols-AI-03.png)
 
 ### Email Delivery Architecture
 
@@ -156,10 +156,10 @@ hovernotes-id: doc_bb965ebb-605e-400d-9a62-1048d3bc5385
 - **User Agent (UA)**
     - The interface used by the end-user to send and receive messages
 
-![Email delivery flow between User Agent and MTA](hover-notes-images/screenshot-01M7HWX7A61G50HM5SKEEMPA5A.png)
+![Email delivery flow between User Agent and MTA](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/hover-notes-images/screenshot-01M7HWX7A61G50HM5SKEEMPA5A.png)
 [00:07:12](https://www.youtube.com/watch?v=JwTiZ9ENquI&list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=2&t=432s)
 
-![Diagram](diagrams/Network-Protocols-AI-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/Network-Protocols-AI-04.png)
 
 - **The Process Flow**
     - The User Agent sends a message to the MTA Client
@@ -173,7 +173,7 @@ hovernotes-id: doc_bb965ebb-605e-400d-9a62-1048d3bc5385
     - This allows all participants to talk directly with each other
 - **[Example Protocol]** WebRTC is a Peer-to-Peer protocol
 
-![Diagram](diagrams/Network-Protocols-AI-05.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/Network-Protocols-AI-05.png)
 
 ### Comparison of Network Models
 
@@ -190,7 +190,7 @@ hovernotes-id: doc_bb965ebb-605e-400d-9a62-1048d3bc5385
         - Maintains a virtual connection between systems
     - **UDP/IP**
 
-![Diagram](diagrams/Network-Protocols-AI-06.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/Network-Protocols-AI-06.png)
 
 ### TCP/IP Reliability Mechanisms
 
@@ -201,10 +201,10 @@ hovernotes-id: doc_bb965ebb-605e-400d-9a62-1048d3bc5385
     - Every sent packet must be acknowledged by the receiver
     - **[Error Recovery]** If a packet (e.g., packet 2) is not acknowledged, the sender will transmit it again to ensure delivery
 
-![TCP/IP sequencing and acknowledgement process](hover-notes-images/screenshot-01M7HWZZPS5AZB2EBJ4W7RZZ9Z.png)
+![TCP/IP sequencing and acknowledgement process](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/hover-notes-images/screenshot-01M7HWZZPS5AZB2EBJ4W7RZZ9Z.png)
 [00:09:32](https://www.youtube.com/watch?v=JwTiZ9ENquI&list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=2&t=572s)
 
-![Diagram](diagrams/Network-Protocols-AI-07.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/Network-Protocols-AI-07.png)
 
 ### UDP/IP Protocol
 
@@ -213,7 +213,7 @@ hovernotes-id: doc_bb965ebb-605e-400d-9a62-1048d3bc5385
     - These datagrams are sent in parallel across multiple virtual connections
 - **[Consequence]** Because there is no established connection or sequencing mechanism, the original order of the packets may not be maintained upon arrival
 
-![Diagram](diagrams/Network-Protocols-AI-08.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/Network-Protocols-AI-08.png)
 
 ### UDP/IP Performance and Use Cases
 
@@ -226,7 +226,7 @@ hovernotes-id: doc_bb965ebb-605e-400d-9a62-1048d3bc5385
     - Ideal for live streaming and video calling
     - **[Trade-off]** In these scenarios, it is better to lose a small packet (causing a momentary glitch) than to delay the entire stream waiting for a retransmission
 
-![Comparison of TCP/IP and UDP/IP characteristics](hover-notes-images/screenshot-01M7HX1TTVBQ50NJ7WE0M1JEWP.png)
+![Comparison of TCP/IP and UDP/IP characteristics](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/hover-notes-images/screenshot-01M7HX1TTVBQ50NJ7WE0M1JEWP.png)
 [00:10:53](https://www.youtube.com/watch?v=JwTiZ9ENquI&list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=2&t=653s)
 
 | Feature | TCP/IP | UDP/IP |
@@ -251,7 +251,7 @@ hovernotes-id: doc_bb965ebb-605e-400d-9a62-1048d3bc5385
     - In a messaging app, if User 2 sends a message to User 1, the server must be able to push that message to Client 1
     - WebSockets allow the server to talk to the client just as easily as the client talks to the server
 
-![Diagram](diagrams/Network-Protocols-AI-09.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/Network-Protocols-AI-09.png)
 
 ### Protocol Selection: HTTP vs. FTP
 
@@ -274,4 +274,4 @@ hovernotes-id: doc_bb965ebb-605e-400d-9a62-1048d3bc5385
 | Live Streaming / Video Calling | WebRTC / UDP |
 | Reliable Data Transfer | TCP |
 
-![Diagram](diagrams/Network-Protocols-AI-10.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/Network-Protocols-AI-10.png)

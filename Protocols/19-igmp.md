@@ -8,11 +8,11 @@
 
 ## Overview
 
-![IGMP overview](images/19-igmp--overview.jpg)
+![IGMP overview](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/19-igmp--overview.jpg)
 
 ### How the layers fit together (outer to inner)
 
-![Diagram](diagrams/19-igmp-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/19-igmp-01.png)
 
 ## In-depth explanation of the example (plain-language version)
 
@@ -87,31 +87,31 @@ The laptop closes VLC and sends **Leave Group**. Others might still be watching,
 
 ### Step 1: PICK A CHANNEL – The TV box joins a group
 
-![IGMP step 1](images/19-igmp--step1.jpg)
+![IGMP step 1](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/19-igmp--step1.jpg)
 
 ### Step 2: ASK THE PROVIDER – The router joins for the home
 
-![IGMP step 2](images/19-igmp--step2.jpg)
+![IGMP step 2](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/19-igmp--step2.jpg)
 
 ### Step 3: THE CHANNEL FLOWS – Sent only where it was asked for
 
-![IGMP step 3](images/19-igmp--step3.jpg)
+![IGMP step 3](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/19-igmp--step3.jpg)
 
 ### Step 4: A SECOND SCREEN – The laptop tunes in too
 
-![IGMP step 4](images/19-igmp--step4.jpg)
+![IGMP step 4](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/19-igmp--step4.jpg)
 
 ### Step 5: STILL WATCHING? – The router checks regularly
 
-![IGMP step 5](images/19-igmp--step5.jpg)
+![IGMP step 5](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/19-igmp--step5.jpg)
 
 ### Step 6: LEAVE – The laptop stops watching
 
-![IGMP step 6](images/19-igmp--step6.jpg)
+![IGMP step 6](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/19-igmp--step6.jpg)
 
 ### Lesson summary
 
-![IGMP summary](images/19-igmp--summary.jpg)
+![IGMP summary](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/19-igmp--summary.jpg)
 
 ## Packet flow (whole lesson)
 
@@ -146,11 +146,11 @@ The laptop closes VLC and sends **Leave Group**. Others might still be watching,
 
 ### Sequence diagram
 
-![Diagram](diagrams/19-igmp-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/19-igmp-02.png)
 
 *The lesson's own sequence diagram:*
 
-![IGMP sequence](images/19-igmp--sequence.jpg)
+![IGMP sequence](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/19-igmp--sequence.jpg)
 
 ## Packet decoder screenshots
 
@@ -160,19 +160,19 @@ The lesson's decoder view for the first, middle and last packet: headers, field 
 
 *192.168.1.30 → 233.252.0.1 · 60 B · t = 0.000000s*
 
-![IGMP packet 1 decode](images/19-igmp--packet1.jpg)
+![IGMP packet 1 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/19-igmp--packet1.jpg)
 
 ### Packet 14: IGMPv2 – Membership Query, general
 
 *192.168.1.1 → 224.0.0.1 · 60 B · t = 125.600006s*
 
-![IGMP packet 14 decode](images/19-igmp--packet14.jpg)
+![IGMP packet 14 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/19-igmp--packet14.jpg)
 
 ### Packet 26: IGMPv2 – Membership Report group 233.252.0.1
 
 *192.168.1.30 → 233.252.0.1 · 60 B · t = 300.830006s*
 
-![IGMP packet 26 decode](images/19-igmp--packet26.jpg)
+![IGMP packet 26 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/19-igmp--packet26.jpg)
 
 ---
 

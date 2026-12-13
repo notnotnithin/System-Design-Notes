@@ -8,11 +8,11 @@
 
 ## Overview
 
-![BGP overview](images/12-bgp--overview.jpg)
+![BGP overview](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/12-bgp--overview.jpg)
 
 ### How the layers fit together (outer to inner)
 
-![Diagram](diagrams/12-bgp-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/12-bgp-01.png)
 
 ## In-depth explanation of the example (plain-language version)
 
@@ -89,39 +89,39 @@ Later the hosting company takes the prefix away (a link failed, or maintenance).
 
 ### Step 1: MANY NETWORKS – Each with its own number
 
-![BGP step 1](images/12-bgp--step1.jpg)
+![BGP step 1](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/12-bgp--step1.jpg)
 
 ### Step 2: OPEN A SESSION – TCP to port 179
 
-![BGP step 2](images/12-bgp--step2.jpg)
+![BGP step 2](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/12-bgp--step2.jpg)
 
 ### Step 3: SAY HELLO – OPEN, then KEEPALIVE
 
-![BGP step 3](images/12-bgp--step3.jpg)
+![BGP step 3](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/12-bgp--step3.jpg)
 
 ### Step 4: ANNOUNCE A ROUTE – The hosting network: “I have these”
 
-![BGP step 4](images/12-bgp--step4.jpg)
+![BGP step 4](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/12-bgp--step4.jpg)
 
 ### Step 5: PASSED ON – Each network adds its number
 
-![BGP step 5](images/12-bgp--step5.jpg)
+![BGP step 5](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/12-bgp--step5.jpg)
 
 ### Step 6: FOLLOW THE ROUTE – Packets go where BGP said
 
-![BGP step 6](images/12-bgp--step6.jpg)
+![BGP step 6](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/12-bgp--step6.jpg)
 
 ### Step 7: WITHDRAWN – Routes can be taken back
 
-![BGP step 7](images/12-bgp--step7.jpg)
+![BGP step 7](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/12-bgp--step7.jpg)
 
 ### Step 8: TRUST PROBLEMS – BGP believes its neighbours
 
-![BGP step 8](images/12-bgp--step8.jpg)
+![BGP step 8](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/12-bgp--step8.jpg)
 
 ### Lesson summary
 
-![BGP summary](images/12-bgp--summary.jpg)
+![BGP summary](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/12-bgp--summary.jpg)
 
 ## Packet flow (whole lesson)
 
@@ -143,11 +143,11 @@ Later the hosting company takes the prefix away (a link failed, or maintenance).
 
 ### Sequence diagram
 
-![Diagram](diagrams/12-bgp-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/12-bgp-02.png)
 
 *The lesson's own sequence diagram:*
 
-![BGP sequence](images/12-bgp--sequence.jpg)
+![BGP sequence](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/12-bgp--sequence.jpg)
 
 ## Packet decoder screenshots
 
@@ -157,19 +157,19 @@ The lesson's decoder view for the first, middle and last packet: headers, field 
 
 *192.0.2.5 → 192.0.2.4 · 74 B · t = 0.000s*
 
-![BGP packet 1 decode](images/12-bgp--packet1.jpg)
+![BGP packet 1 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/12-bgp--packet1.jpg)
 
 ### Packet 7: BGP – KEEPALIVE Message
 
 *192.0.2.5 → 192.0.2.4 · 85 B · t = 0.016s*
 
-![BGP packet 7 decode](images/12-bgp--packet7.jpg)
+![BGP packet 7 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/12-bgp--packet7.jpg)
 
 ### Packet 13: BGP – UPDATE Message: withdrawn 203.0.113.0/24
 
 *192.0.2.4 → 192.0.2.5 · 93 B · t = 5.007s*
 
-![BGP packet 13 decode](images/12-bgp--packet13.jpg)
+![BGP packet 13 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/12-bgp--packet13.jpg)
 
 ---
 

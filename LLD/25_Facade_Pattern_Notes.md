@@ -19,11 +19,11 @@ To place an order, an e-commerce app has to call four services in the right orde
 
 **Order facade**
 
-![Diagram](diagrams/25_Facade_Pattern_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/25_Facade_Pattern_Notes-01.png)
 
 **one call, four services**
 
-![Diagram](diagrams/25_Facade_Pattern_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/25_Facade_Pattern_Notes-02.png)
 
 *The facade runs the workflow*
 

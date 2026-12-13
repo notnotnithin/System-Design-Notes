@@ -13,7 +13,7 @@ Source: https://drive.google.com/file/d/11DAZgXFoArZ17xVLhkIxTYQtUYAJNnr-/view?u
 <!-- diagram:34-0 -->
 **Hardcoded URL versus service discovery**
 
-![Diagram](diagrams/34_Service_Discovery_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/34_Service_Discovery_Notes-01.png)
 <!-- /diagram:34-0 -->
 
 
@@ -235,7 +235,7 @@ Order now calls Product in two possible ways, shown below.
 <!-- diagram:34-1 -->
 **Registration, heartbeat and eviction**
 
-![Diagram](diagrams/34_Service_Discovery_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/34_Service_Discovery_Notes-02.png)
 <!-- /diagram:34-1 -->
 
 
@@ -302,7 +302,7 @@ The client properties: **`lease-renewal-interval-in-seconds`** (after this many 
 <!-- diagram:34-2 -->
 **Three-node Eureka cluster**
 
-![Diagram](diagrams/34_Service_Discovery_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/34_Service_Discovery_Notes-03.png)
 <!-- /diagram:34-2 -->
 
 
@@ -340,7 +340,7 @@ Yes, a **single Eureka server is a single point of failure.** Usually a **3-node
 <!-- diagram:34-3 -->
 **The client caches the registry locally**
 
-![Diagram](diagrams/34_Service_Discovery_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/34_Service_Discovery_Notes-04.png)
 <!-- /diagram:34-3 -->
 
 

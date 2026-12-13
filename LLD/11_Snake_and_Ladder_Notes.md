@@ -30,7 +30,7 @@ Design the Snake and Ladder board game. Players take turns, roll a dice and move
 
 **Snake and Ladder**
 
-![Diagram](diagrams/11_Snake_and_Ladder_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/11_Snake_and_Ladder_Notes-01.png)
 
 ## Step 3 – Game flow
 1. `initializeGame()`: build the board, dice and players.
@@ -39,9 +39,9 @@ Design the Snake and Ladder board game. Players take turns, roll a dice and move
 4. `jumpCheck()`: if the new cell has a snake or ladder that **starts** there, move to its **end**.
 5. Save the position. If it reaches the last cell, this player wins.
 
-![Diagram](diagrams/11_Snake_and_Ladder_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/11_Snake_and_Ladder_Notes-02.png)
 
-![Diagram](diagrams/11_Snake_and_Ladder_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/11_Snake_and_Ladder_Notes-03.png)
 
 *The game loop*
 

@@ -51,7 +51,7 @@ Example operation: **adding an item into a cart** – `POST` followed by a dupli
 <!-- diagram:14-0 -->
 **Sequential and parallel duplicates**
 
-![Diagram](diagrams/14_Idempotent_POST_API_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/14_Idempotent_POST_API_Notes-01.png)
 <!-- /diagram:14-0 -->
 
 
@@ -83,7 +83,7 @@ Use an **Idempotency Key** – a **unique UUID**, appended/associated with the o
 <!-- diagram:14-1 -->
 **Idempotency key flow**
 
-![Diagram](diagrams/14_Idempotent_POST_API_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/14_Idempotent_POST_API_Notes-02.png)
 <!-- /diagram:14-1 -->
 
 
@@ -122,7 +122,7 @@ The DB table is `| Key | Status |`, for example `IK1 | Created → Consumed`.
 <!-- diagram:14-2 -->
 **Parallel duplicates: only one request wins**
 
-![Diagram](diagrams/14_Idempotent_POST_API_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/14_Idempotent_POST_API_Notes-03.png)
 <!-- /diagram:14-2 -->
 
 

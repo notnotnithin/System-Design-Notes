@@ -8,11 +8,11 @@
 
 ## Overview
 
-![HTTP Proxy overview](images/34-http-proxy--overview.jpg)
+![HTTP Proxy overview](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/34-http-proxy--overview.jpg)
 
 ### How the layers fit together (outer to inner)
 
-![Diagram](diagrams/34-http-proxy-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/34-http-proxy-01.png)
 
 ## In-depth explanation of the example (plain-language version)
 
@@ -90,35 +90,35 @@ The proxy copies bytes both ways until one side closes. (Some company proxies do
 
 ### Step 1: PROXY SETTINGS – The browser sends everything there
 
-![HTTP Proxy step 1](images/34-http-proxy--step1.jpg)
+![HTTP Proxy step 1](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/34-http-proxy--step1.jpg)
 
 ### Step 2: TO THE PROXY – TCP to port 8080
 
-![HTTP Proxy step 2](images/34-http-proxy--step2.jpg)
+![HTTP Proxy step 2](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/34-http-proxy--step2.jpg)
 
 ### Step 3: THE WHOLE URL – GET http://www.example.com/
 
-![HTTP Proxy step 3](images/34-http-proxy--step3.jpg)
+![HTTP Proxy step 3](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/34-http-proxy--step3.jpg)
 
 ### Step 4: PROXY FETCHES IT – Its own connection to the server
 
-![HTTP Proxy step 4](images/34-http-proxy--step4.jpg)
+![HTTP Proxy step 4](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/34-http-proxy--step4.jpg)
 
 ### Step 5: PAGE PASSED ON – The page, passed on
 
-![HTTP Proxy step 5](images/34-http-proxy--step5.jpg)
+![HTTP Proxy step 5](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/34-http-proxy--step5.jpg)
 
 ### Step 6: HTTPS: CONNECT – CONNECT www.example.com:443
 
-![HTTP Proxy step 6](images/34-http-proxy--step6.jpg)
+![HTTP Proxy step 6](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/34-http-proxy--step6.jpg)
 
 ### Step 7: IN THE TUNNEL – The proxy copies, unread
 
-![HTTP Proxy step 7](images/34-http-proxy--step7.jpg)
+![HTTP Proxy step 7](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/34-http-proxy--step7.jpg)
 
 ### Lesson summary
 
-![HTTP Proxy summary](images/34-http-proxy--summary.jpg)
+![HTTP Proxy summary](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/34-http-proxy--summary.jpg)
 
 ## Packet flow (whole lesson)
 
@@ -144,11 +144,11 @@ The proxy copies bytes both ways until one side closes. (Some company proxies do
 
 ### Sequence diagram
 
-![Diagram](diagrams/34-http-proxy-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/34-http-proxy-02.png)
 
 *The lesson's own sequence diagram:*
 
-![HTTP Proxy sequence](images/34-http-proxy--sequence.jpg)
+![HTTP Proxy sequence](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/34-http-proxy--sequence.jpg)
 
 ## Packet decoder screenshots
 
@@ -158,19 +158,19 @@ The lesson's decoder view for the first, middle and last packet: headers, field 
 
 *192.168.1.10 → 192.0.2.80 · 66 B · t = 0.000s*
 
-![HTTP Proxy packet 1 decode](images/34-http-proxy--packet1.jpg)
+![HTTP Proxy packet 1 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/34-http-proxy--packet1.jpg)
 
 ### Packet 9: HTTP – HTTP/1.1 200 OK (text/html), 9 segments
 
 *203.0.113.10 → 192.0.2.80 · 12.9 KB · t = 0.061s*
 
-![HTTP Proxy packet 9 decode](images/34-http-proxy--packet9.jpg)
+![HTTP Proxy packet 9 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/34-http-proxy--packet9.jpg)
 
 ### Packet 17: TLSv1.3 – Client Hello (SNI=www.example.com)
 
 *192.0.2.80 → 203.0.113.10 · 583 B · t = 3.047s*
 
-![HTTP Proxy packet 17 decode](images/34-http-proxy--packet17.jpg)
+![HTTP Proxy packet 17 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/34-http-proxy--packet17.jpg)
 
 ---
 

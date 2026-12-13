@@ -34,7 +34,7 @@ Encryption is **a process of converting readable data into text that is difficul
 <!-- diagram:25-0 -->
 **Symmetric encryption: one shared key**
 
-![Diagram](diagrams/25_Symmetric_and_Asymmetric_Encryption_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/25_Symmetric_and_Asymmetric_Encryption_Notes-01.png)
 <!-- /diagram:25-0 -->
 
 
@@ -79,7 +79,7 @@ In symmetric encryption **the same key is used for both encryption and decryptio
 <!-- diagram:25-1 -->
 **Asymmetric encryption: public key locks, private key unlocks**
 
-![Diagram](diagrams/25_Symmetric_and_Asymmetric_Encryption_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/25_Symmetric_and_Asymmetric_Encryption_Notes-02.png)
 <!-- /diagram:25-1 -->
 
 
@@ -157,7 +157,7 @@ The original 128-bit key is the words **W0, W1, W2, W3.** The next words are bui
 <!-- diagram:25-2 -->
 **AES-128 encryption flow**
 
-![Diagram](diagrams/25_Symmetric_and_Asymmetric_Encryption_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/25_Symmetric_and_Asymmetric_Encryption_Notes-03.png)
 <!-- /diagram:25-2 -->
 
 
@@ -215,7 +215,7 @@ Decryption does **the opposite:** the 128-bit cipher block goes through Add Roun
 <!-- diagram:25-3 -->
 **Diffie-Hellman with the example numbers**
 
-![Diagram](diagrams/25_Symmetric_and_Asymmetric_Encryption_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/25_Symmetric_and_Asymmetric_Encryption_Notes-04.png)
 <!-- /diagram:25-3 -->
 
 
@@ -260,7 +260,7 @@ Decryption does **the opposite:** the 128-bit cipher block goes through Add Roun
 <!-- diagram:25-4 -->
 **Digital signature: sign and verify**
 
-![Diagram](diagrams/25_Symmetric_and_Asymmetric_Encryption_Notes-05.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/25_Symmetric_and_Asymmetric_Encryption_Notes-05.png)
 <!-- /diagram:25-4 -->
 
 

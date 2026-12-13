@@ -51,7 +51,7 @@ JWT gives **a secure way of transmitting information between parties as a JSON o
 <!-- diagram:26-0 -->
 **JWT login and request flow**
 
-![Diagram](diagrams/26_JWT_Explained_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/26_JWT_Explained_Notes-01.png)
 <!-- /diagram:26-0 -->
 
 
@@ -86,7 +86,7 @@ Three uses: **(1) authenticating** (confirming the user's identity), **(2) autho
 <!-- diagram:26-1 -->
 **Session ID flow (stateful)**
 
-![Diagram](diagrams/26_JWT_Explained_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/26_JWT_Explained_Notes-02.png)
 <!-- /diagram:26-1 -->
 
 
@@ -123,7 +123,7 @@ Before JWT there was the **session ID (JSESSIONID):** the authorization server g
 <!-- diagram:26-2 -->
 **JWT = header . payload . signature**
 
-![Diagram](diagrams/26_JWT_Explained_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/26_JWT_Explained_Notes-03.png)
 <!-- /diagram:26-2 -->
 
 
@@ -229,7 +229,7 @@ The client sends the token in the header: `Authorization: Bearer <JWT>` (the sam
 <!-- diagram:26-3 -->
 **Single sign-on**
 
-![Diagram](diagrams/26_JWT_Explained_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/26_JWT_Explained_Notes-04.png)
 <!-- /diagram:26-3 -->
 
 

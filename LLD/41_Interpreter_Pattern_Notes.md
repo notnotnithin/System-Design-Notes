@@ -22,13 +22,13 @@ You must evaluate expressions such as `a + b` or `(a + b) * c` where the values 
 
 **Expression tree**
 
-![Diagram](diagrams/41_Interpreter_Pattern_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/41_Interpreter_Pattern_Notes-01.png)
 
 **the tree for (a + b) * c**
 
-![Diagram](diagrams/41_Interpreter_Pattern_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/41_Interpreter_Pattern_Notes-02.png)
 
-![Diagram](diagrams/41_Interpreter_Pattern_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/41_Interpreter_Pattern_Notes-03.png)
 
 *A non-terminal combines its children*
 

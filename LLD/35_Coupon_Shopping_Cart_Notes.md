@@ -32,14 +32,14 @@ Instead of a big `if (couponA) ... if (couponB) ...` in the cart, each coupon **
 
 **Coupon application**
 
-![Diagram](diagrams/35_Coupon_Shopping_Cart_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/35_Coupon_Shopping_Cart_Notes-01.png)
 
 ## Step 4 – How prices are calculated
 Each decorator asks the product it wraps for its price, then applies its own discount. Wrapping several decorators stacks the discounts.
 
-![Diagram](diagrams/35_Coupon_Shopping_Cart_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/35_Coupon_Shopping_Cart_Notes-02.png)
 
-![Diagram](diagrams/35_Coupon_Shopping_Cart_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/35_Coupon_Shopping_Cart_Notes-03.png)
 
 *Discount only for eligible product types*
 

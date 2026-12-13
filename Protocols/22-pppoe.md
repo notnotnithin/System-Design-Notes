@@ -8,11 +8,11 @@
 
 ## Overview
 
-![PPPoE overview](images/22-pppoe--overview.jpg)
+![PPPoE overview](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/22-pppoe--overview.jpg)
 
 ### How the layers fit together (outer to inner)
 
-![Diagram](diagrams/22-pppoe-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/22-pppoe-01.png)
 
 ## In-depth explanation of the example (plain-language version)
 
@@ -92,31 +92,31 @@ The laptop opens a website. The router **translates** the private address to its
 
 ### Step 1: ANYONE THERE? – The router looks for an access server
 
-![PPPoE step 1](images/22-pppoe--step1.jpg)
+![PPPoE step 1](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/22-pppoe--step1.jpg)
 
 ### Step 2: PICK A SERVER – A session number for the line
 
-![PPPoE step 2](images/22-pppoe--step2.jpg)
+![PPPoE step 2](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/22-pppoe--step2.jpg)
 
 ### Step 3: LINK SETTINGS – LCP agrees on size and login
 
-![PPPoE step 3](images/22-pppoe--step3.jpg)
+![PPPoE step 3](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/22-pppoe--step3.jpg)
 
 ### Step 4: LOG IN – A password check without the password
 
-![PPPoE step 4](images/22-pppoe--step4.jpg)
+![PPPoE step 4](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/22-pppoe--step4.jpg)
 
 ### Step 5: GET AN ADDRESS – IPCP hands out the public IP
 
-![PPPoE step 5](images/22-pppoe--step5.jpg)
+![PPPoE step 5](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/22-pppoe--step5.jpg)
 
 ### Step 6: ONLINE – Every packet in an 8-byte wrapper
 
-![PPPoE step 6](images/22-pppoe--step6.jpg)
+![PPPoE step 6](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/22-pppoe--step6.jpg)
 
 ### Lesson summary
 
-![PPPoE summary](images/22-pppoe--summary.jpg)
+![PPPoE summary](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/22-pppoe--summary.jpg)
 
 ## Packet flow (whole lesson)
 
@@ -144,11 +144,11 @@ The laptop opens a website. The router **translates** the private address to its
 
 ### Sequence diagram
 
-![Diagram](diagrams/22-pppoe-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/22-pppoe-02.png)
 
 *The lesson's own sequence diagram:*
 
-![PPPoE sequence](images/22-pppoe--sequence.jpg)
+![PPPoE sequence](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/22-pppoe--sequence.jpg)
 
 ## Packet decoder screenshots
 
@@ -158,19 +158,19 @@ The lesson's decoder view for the first, middle and last packet: headers, field 
 
 *00:00:5e:00:53:02 → Broadcast · 60 B · t = 0.000s*
 
-![PPPoE packet 1 decode](images/22-pppoe--packet1.jpg)
+![PPPoE packet 1 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/22-pppoe--packet1.jpg)
 
 ### Packet 10: PPP CHAP – Response (NAME='alex@fibre.example')
 
 *00:00:5e:00:53:02 → 00:00:5e:00:53:fe · 61 B · t = 0.042s*
 
-![PPPoE packet 10 decode](images/22-pppoe--packet10.jpg)
+![PPPoE packet 10 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/22-pppoe--packet10.jpg)
 
 ### Packet 19: TCP – PPPoE 0x2f1c · 40112 → 443 [SYN] MSS=1452
 
 *198.51.100.7 → 203.0.113.10 · 74 B · t = 1.205s*
 
-![PPPoE packet 19 decode](images/22-pppoe--packet19.jpg)
+![PPPoE packet 19 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/22-pppoe--packet19.jpg)
 
 ---
 

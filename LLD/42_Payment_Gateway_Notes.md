@@ -41,7 +41,7 @@ From the **App**, the following should be possible:
 
 ### 3. Sequence diagram of one happy flow
 
-![Diagram](diagrams/42_Payment_Gateway_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/42_Payment_Gateway_Notes-01.png)
 
 **In simple words:** first the two users and their banks are created. Then, to pay, the app looks up the receiver, lists the sender's instruments to pick the debit one, and calls `/makePayment`. The transaction service fetches both instruments, hands the work to the processor, notifies, and returns a transaction id.
 
@@ -52,7 +52,7 @@ From the **App**, the following should be possible:
    - Invoke the processing **in async** and complete the transaction while it is in PENDING state.
    - Once the process finishes, it invokes our **Txn Service** and we **update the transaction to either SUCCESS or FAILURE.**
 
-![Diagram](diagrams/42_Payment_Gateway_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/42_Payment_Gateway_Notes-02.png)
 
 (The status enum has `SUCCESS, PENDING, DENIED`.)
 
@@ -82,12 +82,12 @@ The code follows a layered pattern: **Controller → Service → entity**, and u
 
 **Payment gateway**
 
-![Diagram](diagrams/42_Payment_Gateway_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/42_Payment_Gateway_Notes-03.png)
 
 ## Step 3 – Adding an instrument (Factory pattern)
 Banks and cards store different details and need different handling, so each has its own service. The controller asks a **factory** for the right service for the instrument type ([Factory](05_Factory_Method_Notes.md)).
 
-![Diagram](diagrams/42_Payment_Gateway_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/42_Payment_Gateway_Notes-04.png)
 
 *The factory picks the service*
 
@@ -103,9 +103,9 @@ public InstrumentService getInstrumentService(InstrumentType instrumentType) {
 
 ## Step 4 – Making a payment
 
-![Diagram](diagrams/42_Payment_Gateway_Notes-05.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/42_Payment_Gateway_Notes-05.png)
 
-![Diagram](diagrams/42_Payment_Gateway_Notes-06.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/42_Payment_Gateway_Notes-06.png)
 
 *Load both instruments, process, record the transaction*
 

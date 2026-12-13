@@ -8,11 +8,11 @@
 
 ## Overview
 
-![FTP overview](images/30-ftp--overview.jpg)
+![FTP overview](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/30-ftp--overview.jpg)
 
 ### How the layers fit together (outer to inner)
 
-![Diagram](diagrams/30-ftp-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/30-ftp-01.png)
 
 ## In-depth explanation of the example (plain-language version)
 
@@ -87,31 +87,31 @@ The 4,000 bytes arrive as **three TCP segments** (1,460 + 1,460 + 1,080). **FTP 
 
 ### Step 1: CONTROL CONNECTION – Port 21, plain text
 
-![FTP step 1](images/30-ftp--step1.jpg)
+![FTP step 1](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/30-ftp--step1.jpg)
 
 ### Step 2: LOG IN – USER and PASS, readable by anyone
 
-![FTP step 2](images/30-ftp--step2.jpg)
+![FTP step 2](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/30-ftp--step2.jpg)
 
 ### Step 3: PASSIVE MODE – The server names a data port
 
-![FTP step 3](images/30-ftp--step3.jpg)
+![FTP step 3](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/30-ftp--step3.jpg)
 
 ### Step 4: DATA CONNECTION – A second TCP connection
 
-![FTP step 4](images/30-ftp--step4.jpg)
+![FTP step 4](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/30-ftp--step4.jpg)
 
 ### Step 5: THE FILE ARRIVES – Closing the connection ends it
 
-![FTP step 5](images/30-ftp--step5.jpg)
+![FTP step 5](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/30-ftp--step5.jpg)
 
 ### Step 6: QUIT – Close the control connection
 
-![FTP step 6](images/30-ftp--step6.jpg)
+![FTP step 6](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/30-ftp--step6.jpg)
 
 ### Lesson summary
 
-![FTP summary](images/30-ftp--summary.jpg)
+![FTP summary](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/30-ftp--summary.jpg)
 
 ## Packet flow (whole lesson)
 
@@ -144,11 +144,11 @@ The 4,000 bytes arrive as **three TCP segments** (1,460 + 1,460 + 1,080). **FTP 
 
 ### Sequence diagram
 
-![Diagram](diagrams/30-ftp-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/30-ftp-02.png)
 
 *The lesson's own sequence diagram:*
 
-![FTP sequence](images/30-ftp--sequence.jpg)
+![FTP sequence](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/30-ftp--sequence.jpg)
 
 ## Packet decoder screenshots
 
@@ -158,19 +158,19 @@ The lesson's decoder view for the first, middle and last packet: headers, field 
 
 *192.168.1.10 → 203.0.113.21 · 66 B · t = 0.000s*
 
-![FTP packet 1 decode](images/30-ftp--packet1.jpg)
+![FTP packet 1 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/30-ftp--packet1.jpg)
 
 ### Packet 13: TCP – 52801 → 50069 [SYN] Seq=0
 
 *192.168.1.10 → 203.0.113.21 · 66 B · t = 0.180s*
 
-![FTP packet 13 decode](images/30-ftp--packet13.jpg)
+![FTP packet 13 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/30-ftp--packet13.jpg)
 
 ### Packet 24: FTP – 221 Goodbye.
 
 *203.0.113.21 → 192.168.1.10 · 68 B · t = 0.285s*
 
-![FTP packet 24 decode](images/30-ftp--packet24.jpg)
+![FTP packet 24 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/30-ftp--packet24.jpg)
 
 ---
 

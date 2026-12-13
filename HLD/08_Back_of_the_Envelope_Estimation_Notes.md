@@ -77,7 +77,7 @@ After you come up with the data, you estimate the **number of servers, the RAM a
 <!-- diagram:08-0 -->
 **Estimation flow for the Facebook example**
 
-![Diagram](diagrams/08_Back_of_the_Envelope_Estimation_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/08_Back_of_the_Envelope_Estimation_Notes-01.png)
 <!-- /diagram:08-0 -->
 
 

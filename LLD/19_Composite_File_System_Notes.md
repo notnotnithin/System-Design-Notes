@@ -23,13 +23,13 @@ Because a `Directory` is itself a `FileSystemComponent`, directories can contain
 
 **File system**
 
-![Diagram](diagrams/19_Composite_File_System_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/19_Composite_File_System_Notes-01.png)
 
 **a sample tree**
 
-![Diagram](diagrams/19_Composite_File_System_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/19_Composite_File_System_Notes-02.png)
 
-![Diagram](diagrams/19_Composite_File_System_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/19_Composite_File_System_Notes-03.png)
 
 *The composite loops over its children*
 
@@ -48,7 +48,7 @@ Because a `Directory` is itself a `FileSystemComponent`, directories can contain
 
 **Math expression tree**
 
-![Diagram](diagrams/19_Composite_File_System_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/19_Composite_File_System_Notes-04.png)
 
 ## When to use
 - Data is naturally a tree (folders, menus, organisation charts, UI components, expressions).

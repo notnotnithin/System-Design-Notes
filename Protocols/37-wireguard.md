@@ -8,11 +8,11 @@
 
 ## Overview
 
-![WireGuard overview](images/37-wireguard--overview.jpg)
+![WireGuard overview](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/37-wireguard--overview.jpg)
 
 ### How the layers fit together (outer to inner)
 
-![Diagram](diagrams/37-wireguard-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/37-wireguard-01.png)
 
 ## In-depth explanation of the example (plain-language version)
 
@@ -91,31 +91,31 @@ With nothing to send, a WireGuard tunnel is **completely silent.** Because the l
 
 ### Step 1: SET UP ONCE – Keys, not passwords
 
-![WireGuard step 1](images/37-wireguard--step1.jpg)
+![WireGuard step 1](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/37-wireguard--step1.jpg)
 
 ### Step 2: HANDSHAKE – Two messages, one round trip
 
-![WireGuard step 2](images/37-wireguard--step2.jpg)
+![WireGuard step 2](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/37-wireguard--step2.jpg)
 
 ### Step 3: INTO THE TUNNEL – A packet inside a packet
 
-![WireGuard step 3](images/37-wireguard--step3.jpg)
+![WireGuard step 3](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/37-wireguard--step3.jpg)
 
 ### Step 4: OUT TO THE WEB – Decrypted, then sent on
 
-![WireGuard step 4](images/37-wireguard--step4.jpg)
+![WireGuard step 4](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/37-wireguard--step4.jpg)
 
 ### Step 5: THE WAY BACK – Sealed again, for the laptop
 
-![WireGuard step 5](images/37-wireguard--step5.jpg)
+![WireGuard step 5](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/37-wireguard--step5.jpg)
 
 ### Step 6: KEEPING IT OPEN – A keepalive, and new keys
 
-![WireGuard step 6](images/37-wireguard--step6.jpg)
+![WireGuard step 6](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/37-wireguard--step6.jpg)
 
 ### Lesson summary
 
-![WireGuard summary](images/37-wireguard--summary.jpg)
+![WireGuard summary](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/37-wireguard--summary.jpg)
 
 ## Packet flow (whole lesson)
 
@@ -131,11 +131,11 @@ With nothing to send, a WireGuard tunnel is **completely silent.** Because the l
 
 ### Sequence diagram
 
-![Diagram](diagrams/37-wireguard-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/37-wireguard-02.png)
 
 *The lesson's own sequence diagram:*
 
-![WireGuard sequence](images/37-wireguard--sequence.jpg)
+![WireGuard sequence](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/37-wireguard--sequence.jpg)
 
 ## Packet decoder screenshots
 
@@ -145,19 +145,19 @@ The lesson's decoder view for the first, middle and last packet: headers, field 
 
 *192.168.1.10 → 192.0.2.51 · 190 B · t = 0.000s*
 
-![WireGuard packet 1 decode](images/37-wireguard--packet1.jpg)
+![WireGuard packet 1 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/37-wireguard--packet1.jpg)
 
 ### Packet 4: TCP – 52344 → 443 [SYN] Seq=0
 
 *192.0.2.51 → 203.0.113.10 · 66 B · t = 0.046s*
 
-![WireGuard packet 4 decode](images/37-wireguard--packet4.jpg)
+![WireGuard packet 4 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/37-wireguard--packet4.jpg)
 
 ### Packet 7: WireGuard – Keepalive, receiver=0x4f2a7c13, counter=1
 
 *192.168.1.10 → 192.0.2.51 · 74 B · t = 25.031s*
 
-![WireGuard packet 7 decode](images/37-wireguard--packet7.jpg)
+![WireGuard packet 7 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/37-wireguard--packet7.jpg)
 
 ---
 

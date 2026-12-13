@@ -8,11 +8,11 @@
 
 ## Overview
 
-![Ethernet overview](images/21-ethernet--overview.jpg)
+![Ethernet overview](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/21-ethernet--overview.jpg)
 
 ### How the layers fit together (outer to inner)
 
-![Diagram](diagrams/21-ethernet-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/21-ethernet-01.png)
 
 ## In-depth explanation of the example (plain-language version)
 
@@ -90,31 +90,31 @@ The router **removes the Ethernet frame**, lowers the TTL (128 → 127), applies
 
 ### Step 1: WHO HAS THE NAS? – A broadcast asks for a MAC address
 
-![Ethernet step 1](images/21-ethernet--step1.jpg)
+![Ethernet step 1](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/21-ethernet--step1.jpg)
 
 ### Step 2: LEARN, THEN FLOOD – The switch notes where the laptop is
 
-![Ethernet step 2](images/21-ethernet--step2.jpg)
+![Ethernet step 2](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/21-ethernet--step2.jpg)
 
 ### Step 3: ONLY THE NAS ANSWERS – The reply goes to one port
 
-![Ethernet step 3](images/21-ethernet--step3.jpg)
+![Ethernet step 3](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/21-ethernet--step3.jpg)
 
 ### Step 4: PORT TO PORT – Frames go only where they must
 
-![Ethernet step 4](images/21-ethernet--step4.jpg)
+![Ethernet step 4](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/21-ethernet--step4.jpg)
 
 ### Step 5: OFF THE NETWORK – A frame for the router
 
-![Ethernet step 5](images/21-ethernet--step5.jpg)
+![Ethernet step 5](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/21-ethernet--step5.jpg)
 
 ### Step 6: A NEW FRAME – Every hop rewraps the packet
 
-![Ethernet step 6](images/21-ethernet--step6.jpg)
+![Ethernet step 6](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/21-ethernet--step6.jpg)
 
 ### Lesson summary
 
-![Ethernet summary](images/21-ethernet--summary.jpg)
+![Ethernet summary](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/21-ethernet--summary.jpg)
 
 ## Packet flow (whole lesson)
 
@@ -135,11 +135,11 @@ The router **removes the Ethernet frame**, lowers the TTL (128 → 127), applies
 
 ### Sequence diagram
 
-![Diagram](diagrams/21-ethernet-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/21-ethernet-02.png)
 
 *The lesson's own sequence diagram:*
 
-![Ethernet sequence](images/21-ethernet--sequence.jpg)
+![Ethernet sequence](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/21-ethernet--sequence.jpg)
 
 ## Packet decoder screenshots
 
@@ -149,19 +149,19 @@ The lesson's decoder view for the first, middle and last packet: headers, field 
 
 *00:00:5e:00:53:10 → Broadcast · 60 B · t = 0.000000s*
 
-![Ethernet packet 1 decode](images/21-ethernet--packet1.jpg)
+![Ethernet packet 1 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/21-ethernet--packet1.jpg)
 
 ### Packet 7: TCP – Out port 2 · 50532 → 445 [SYN]
 
 *192.168.1.10 → 192.168.1.20 · 66 B · t = 0.000236s*
 
-![Ethernet packet 7 decode](images/21-ethernet--packet7.jpg)
+![Ethernet packet 7 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/21-ethernet--packet7.jpg)
 
 ### Packet 12: TCP – TTL 127 · 40112 → 443 [SYN] (new frame, after NAT)
 
 *198.51.100.7 → 203.0.113.10 · 66 B · t = 0.004190s*
 
-![Ethernet packet 12 decode](images/21-ethernet--packet12.jpg)
+![Ethernet packet 12 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/21-ethernet--packet12.jpg)
 
 ---
 

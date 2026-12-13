@@ -8,11 +8,11 @@
 
 ## Overview
 
-![HTTP overview](images/01-http--overview.jpg)
+![HTTP overview](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/01-http--overview.jpg)
 
 ### How the layers fit together (outer to inner)
 
-![Diagram](diagrams/01-http-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/01-http-01.png)
 
 ## In-depth explanation of the example (plain-language version)
 
@@ -158,27 +158,27 @@ The browser reads the HTML and paints the page on screen. The page will usually 
 
 ### Step 1: CLIENT REQUEST – Browser prepares the request
 
-![HTTP step 1](images/01-http--step1.jpg)
+![HTTP step 1](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/01-http--step1.jpg)
 
 ### Step 2: DNS RESOLUTION – Finds the server’s IP address
 
-![HTTP step 2](images/01-http--step2.jpg)
+![HTTP step 2](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/01-http--step2.jpg)
 
 ### Step 3: TCP CONNECTION – Establishes a reliable link
 
-![HTTP step 3](images/01-http--step3.jpg)
+![HTTP step 3](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/01-http--step3.jpg)
 
 ### Step 4: HTTP EXCHANGE – Request and response messages
 
-![HTTP step 4](images/01-http--step4.jpg)
+![HTTP step 4](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/01-http--step4.jpg)
 
 ### Step 5: PAGE RENDERING – Browser displays the content
 
-![HTTP step 5](images/01-http--step5.jpg)
+![HTTP step 5](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/01-http--step5.jpg)
 
 ### Lesson summary
 
-![HTTP summary](images/01-http--summary.jpg)
+![HTTP summary](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/01-http--summary.jpg)
 
 ## Packet flow (whole lesson)
 
@@ -194,11 +194,11 @@ The browser reads the HTML and paints the page on screen. The page will usually 
 
 ### Sequence diagram
 
-![Diagram](diagrams/01-http-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/01-http-02.png)
 
 *The lesson's own sequence diagram:*
 
-![HTTP sequence](images/01-http--sequence.jpg)
+![HTTP sequence](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/01-http--sequence.jpg)
 
 ## Packet decoder screenshots
 
@@ -208,19 +208,19 @@ The lesson's decoder view for the first, middle and last packet: headers, field 
 
 *192.168.1.10 → 8.8.8.8 · 75 B · t = 0.000s*
 
-![HTTP packet 1 decode](images/01-http--packet1.jpg)
+![HTTP packet 1 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/01-http--packet1.jpg)
 
 ### Packet 4: TCP – 80 → 52344 [SYN, ACK] Seq=0 Ack=1
 
 *203.0.113.10 → 192.168.1.10 · 66 B · t = 0.041s*
 
-![HTTP packet 4 decode](images/01-http--packet4.jpg)
+![HTTP packet 4 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/01-http--packet4.jpg)
 
 ### Packet 7: HTTP – HTTP/1.1 200 OK (text/html), 9 segments
 
 *203.0.113.10 → 192.168.1.10 · 12.8 KB · t = 0.076s*
 
-![HTTP packet 7 decode](images/01-http--packet7.jpg)
+![HTTP packet 7 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/01-http--packet7.jpg)
 
 ---
 

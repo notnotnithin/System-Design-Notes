@@ -24,13 +24,13 @@ If one class both stores the data, prints it and handles user commands, changing
 
 **Blog application**
 
-![Diagram](diagrams/37_MVC_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/37_MVC_Notes-01.png)
 
 **adding and showing a blog**
 
-![Diagram](diagrams/37_MVC_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/37_MVC_Notes-02.png)
 
-![Diagram](diagrams/37_MVC_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/37_MVC_Notes-03.png)
 
 *The controller updates the model*
 

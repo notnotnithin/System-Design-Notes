@@ -8,11 +8,11 @@
 
 ## Overview
 
-![WebSocket overview](images/03-websocket--overview.jpg)
+![WebSocket overview](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/03-websocket--overview.jpg)
 
 ### How the layers fit together (outer to inner)
 
-![Diagram](diagrams/03-websocket-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/03-websocket-01.png)
 
 ## In-depth explanation of the example (plain-language version)
 
@@ -95,31 +95,31 @@ The page calls `socket.close()`. The browser sends a **Close** frame with code `
 
 ### Step 1: TCP CONNECTION – TCP to the server, as for HTTP
 
-![WebSocket step 1](images/03-websocket--step1.jpg)
+![WebSocket step 1](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/03-websocket--step1.jpg)
 
 ### Step 2: ASK TO UPGRADE – An HTTP request with Upgrade: websocket
 
-![WebSocket step 2](images/03-websocket--step2.jpg)
+![WebSocket step 2](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/03-websocket--step2.jpg)
 
 ### Step 3: SWITCH PROTOCOLS – 101: from now on, WebSocket
 
-![WebSocket step 3](images/03-websocket--step3.jpg)
+![WebSocket step 3](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/03-websocket--step3.jpg)
 
 ### Step 4: LIVE UPDATES – Small frames, from either side
 
-![WebSocket step 4](images/03-websocket--step4.jpg)
+![WebSocket step 4](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/03-websocket--step4.jpg)
 
 ### Step 5: KEEPING IT ALIVE – Ping and pong
 
-![WebSocket step 5](images/03-websocket--step5.jpg)
+![WebSocket step 5](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/03-websocket--step5.jpg)
 
 ### Step 6: CLOSING – A close frame each way
 
-![WebSocket step 6](images/03-websocket--step6.jpg)
+![WebSocket step 6](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/03-websocket--step6.jpg)
 
 ### Lesson summary
 
-![WebSocket summary](images/03-websocket--summary.jpg)
+![WebSocket summary](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/03-websocket--summary.jpg)
 
 ## Packet flow (whole lesson)
 
@@ -139,11 +139,11 @@ The page calls `socket.close()`. The browser sends a **Close** frame with code `
 
 ### Sequence diagram
 
-![Diagram](diagrams/03-websocket-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/03-websocket-02.png)
 
 *The lesson's own sequence diagram:*
 
-![WebSocket sequence](images/03-websocket--sequence.jpg)
+![WebSocket sequence](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/03-websocket--sequence.jpg)
 
 ## Packet decoder screenshots
 
@@ -153,19 +153,19 @@ The lesson's decoder view for the first, middle and last packet: headers, field 
 
 *192.168.1.10 → 203.0.113.10 · 66 B · t = 0.000s*
 
-![WebSocket packet 1 decode](images/03-websocket--packet1.jpg)
+![WebSocket packet 1 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/03-websocket--packet1.jpg)
 
 ### Packet 6: WebSocket – WebSocket Text [FIN] [MASKED]
 
 *192.168.1.10 → 203.0.113.10 · 65 B · t = 2.400s*
 
-![WebSocket packet 6 decode](images/03-websocket--packet6.jpg)
+![WebSocket packet 6 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/03-websocket--packet6.jpg)
 
 ### Packet 11: WebSocket – WebSocket Connection Close [FIN]
 
 *203.0.113.10 → 192.168.1.10 · 60 B · t = 40.018s*
 
-![WebSocket packet 11 decode](images/03-websocket--packet11.jpg)
+![WebSocket packet 11 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/03-websocket--packet11.jpg)
 
 ---
 

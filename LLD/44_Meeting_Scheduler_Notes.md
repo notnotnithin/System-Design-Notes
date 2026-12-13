@@ -33,15 +33,15 @@ Design a system like a calendar and room-booking tool. An organiser invites peop
 
 **Meeting scheduler**
 
-![Diagram](diagrams/44_Meeting_Scheduler_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/44_Meeting_Scheduler_Notes-01.png)
 
 ## Step 3 – Scheduling a meeting
 
-![Diagram](diagrams/44_Meeting_Scheduler_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/44_Meeting_Scheduler_Notes-02.png)
 
-![Diagram](diagrams/44_Meeting_Scheduler_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/44_Meeting_Scheduler_Notes-03.png)
 
-![Diagram](diagrams/44_Meeting_Scheduler_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/44_Meeting_Scheduler_Notes-04.png)
 
 *Find a room, create the meeting, book, notify*
 
@@ -77,7 +77,7 @@ public Meeting scheduleMeeting(User organiser, Map<User, ParticipantResponse> pa
 ## Step 4 – Time overlap (the key logic)
 Two intervals **overlap** unless one ends before the other starts. A room is free for a new meeting only if it has **no booked slot that overlaps** the new interval, and its capacity is at least the number of participants.
 
-![Diagram](diagrams/44_Meeting_Scheduler_Notes-05.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/44_Meeting_Scheduler_Notes-05.png)
 
 *Overlap test*
 

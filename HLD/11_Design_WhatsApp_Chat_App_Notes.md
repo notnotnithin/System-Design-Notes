@@ -36,7 +36,7 @@ The numbers: **2 billion total users**, **DAU = 50 million**, and one user sends
 <!-- diagram:11-0 -->
 **Peer-to-peer versus a chat server**
 
-![Diagram](diagrams/11_Design_WhatsApp_Chat_App_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/11_Design_WhatsApp_Chat_App_Notes-01.png)
 <!-- /diagram:11-0 -->
 
 
@@ -54,7 +54,7 @@ User A and User B each have an IP address, so they could talk directly. But this
 <!-- diagram:11-1 -->
 **Polling versus WebSocket**
 
-![Diagram](diagrams/11_Design_WhatsApp_Chat_App_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/11_Design_WhatsApp_Chat_App_Notes-02.png)
 <!-- /diagram:11-1 -->
 
 
@@ -78,7 +78,7 @@ With normal HTTP the client sends a request, gets a response and the connection 
 <!-- diagram:11-2 -->
 **Chat architecture**
 
-![Diagram](diagrams/11_Design_WhatsApp_Chat_App_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/11_Design_WhatsApp_Chat_App_Notes-03.png)
 <!-- /diagram:11-2 -->
 
 

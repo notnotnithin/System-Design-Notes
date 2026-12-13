@@ -25,7 +25,7 @@ Source: https://drive.google.com/file/d/1kfnXbRlobCeK-U9kT56nyXI-4VY9EBAo/view?u
 <!-- diagram:16-0 -->
 **Producer, queue, consumer**
 
-![Diagram](diagrams/16_Distributed_Messaging_Queue_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/16_Distributed_Messaging_Queue_Notes-01.png)
 <!-- /diagram:16-0 -->
 
 
@@ -64,7 +64,7 @@ The advantages listed: (1) **latency improves,** because the user is not blocked
 <!-- diagram:16-1 -->
 **Point-to-point versus publish/subscribe**
 
-![Diagram](diagrams/16_Distributed_Messaging_Queue_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/16_Distributed_Messaging_Queue_Notes-02.png)
 <!-- /diagram:16-1 -->
 
 
@@ -88,7 +88,7 @@ The advantages listed: (1) **latency improves,** because the user is not blocked
 <!-- diagram:16-2 -->
 **Kafka: topic, partitions and consumer group**
 
-![Diagram](diagrams/16_Distributed_Messaging_Queue_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/16_Distributed_Messaging_Queue_Notes-03.png)
 <!-- /diagram:16-2 -->
 
 
@@ -130,7 +130,7 @@ A message has a **key** (optional), a **value** (the actual message), a **partit
 <!-- diagram:16-3 -->
 **Leader and follower replicas across brokers**
 
-![Diagram](diagrams/16_Distributed_Messaging_Queue_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/16_Distributed_Messaging_Queue_Notes-04.png)
 <!-- /diagram:16-3 -->
 
 
@@ -152,7 +152,7 @@ Partitions can live on **different Kafka servers** (Broker 1 has P0 of Topic 1, 
 <!-- diagram:16-4 -->
 **Retries and the dead letter queue**
 
-![Diagram](diagrams/16_Distributed_Messaging_Queue_Notes-05.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/16_Distributed_Messaging_Queue_Notes-05.png)
 <!-- /diagram:16-4 -->
 
 
@@ -177,7 +177,7 @@ Offsets 0 to 6 are processed fine; **offset 7 is a buggy message**, so the consu
 <!-- diagram:16-5 -->
 **RabbitMQ: exchange routes by key**
 
-![Diagram](diagrams/16_Distributed_Messaging_Queue_Notes-06.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/16_Distributed_Messaging_Queue_Notes-06.png)
 <!-- /diagram:16-5 -->
 
 

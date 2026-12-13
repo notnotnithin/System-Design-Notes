@@ -8,11 +8,11 @@
 
 ## Overview
 
-![DNS overview](images/14-dns--overview.jpg)
+![DNS overview](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/14-dns--overview.jpg)
 
 ### How the layers fit together (outer to inner)
 
-![Diagram](diagrams/14-dns-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/14-dns-01.png)
 
 ## In-depth explanation of the example (plain-language version)
 
@@ -87,27 +87,27 @@ The resolver sends the final answer back to the laptop (repeating the original t
 
 ### Step 1: ASK THE RESOLVER – The laptop hands the question off
 
-![DNS step 1](images/14-dns--step1.jpg)
+![DNS step 1](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/14-dns--step1.jpg)
 
 ### Step 2: ROOT SERVER – Points the way to .com
 
-![DNS step 2](images/14-dns--step2.jpg)
+![DNS step 2](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/14-dns--step2.jpg)
 
 ### Step 3: .COM TLD SERVER – Points the way to example.com
 
-![DNS step 3](images/14-dns--step3.jpg)
+![DNS step 3](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/14-dns--step3.jpg)
 
 ### Step 4: AUTHORITATIVE SERVER – Gives the actual answer
 
-![DNS step 4](images/14-dns--step4.jpg)
+![DNS step 4](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/14-dns--step4.jpg)
 
 ### Step 5: ANSWER & CACHE – The laptop gets its address
 
-![DNS step 5](images/14-dns--step5.jpg)
+![DNS step 5](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/14-dns--step5.jpg)
 
 ### Lesson summary
 
-![DNS summary](images/14-dns--summary.jpg)
+![DNS summary](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/14-dns--summary.jpg)
 
 ## Packet flow (whole lesson)
 
@@ -124,11 +124,11 @@ The resolver sends the final answer back to the laptop (repeating the original t
 
 ### Sequence diagram
 
-![Diagram](diagrams/14-dns-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/14-dns-02.png)
 
 *The lesson's own sequence diagram:*
 
-![DNS sequence](images/14-dns--sequence.jpg)
+![DNS sequence](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/14-dns--sequence.jpg)
 
 ## Packet decoder screenshots
 
@@ -138,19 +138,19 @@ The lesson's decoder view for the first, middle and last packet: headers, field 
 
 *192.168.1.10 → 8.8.8.8 · 75 B · t = 0.000s*
 
-![DNS packet 1 decode](images/14-dns--packet1.jpg)
+![DNS packet 1 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/14-dns--packet1.jpg)
 
 ### Packet 5: DNS – Referral: example.com. NS ×2 (with glue)
 
 *192.5.6.30 → 8.8.8.8 · 154 B · t = 0.032s*
 
-![DNS packet 5 decode](images/14-dns--packet5.jpg)
+![DNS packet 5 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/14-dns--packet5.jpg)
 
 ### Packet 8: DNS – Standard query response A 203.0.113.10
 
 *8.8.8.8 → 192.168.1.10 · 91 B · t = 0.082s*
 
-![DNS packet 8 decode](images/14-dns--packet8.jpg)
+![DNS packet 8 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/14-dns--packet8.jpg)
 
 ---
 

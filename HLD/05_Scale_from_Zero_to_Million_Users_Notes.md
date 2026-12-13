@@ -31,7 +31,7 @@ A system grows in nine steps, in this order. Each step adds one new part to fix 
 <!-- diagram:05-0 -->
 **Step 1: single server**
 
-![Diagram](diagrams/05_Scale_from_Zero_to_Million_Users_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/05_Scale_from_Zero_to_Million_Users_Notes-01.png)
 <!-- /diagram:05-0 -->
 
 
@@ -49,7 +49,7 @@ In the simplest setup the **client** (web or mobile) talks to **one server**, an
 <!-- diagram:05-1 -->
 **Step 2: separate application and database servers**
 
-![Diagram](diagrams/05_Scale_from_Zero_to_Million_Users_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/05_Scale_from_Zero_to_Million_Users_Notes-02.png)
 <!-- /diagram:05-1 -->
 
 
@@ -67,7 +67,7 @@ The application and the database are moved to **separate servers**: the client t
 <!-- diagram:05-2 -->
 **Step 3: load balancer and several app servers**
 
-![Diagram](diagrams/05_Scale_from_Zero_to_Million_Users_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/05_Scale_from_Zero_to_Million_Users_Notes-03.png)
 <!-- /diagram:05-2 -->
 
 
@@ -95,7 +95,7 @@ Now there are **several app servers (S1, S2, S3)** and a **load balancer** in fr
 <!-- diagram:05-3 -->
 **Step 4: master–slave replication**
 
-![Diagram](diagrams/05_Scale_from_Zero_to_Million_Users_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/05_Scale_from_Zero_to_Million_Users_Notes-04.png)
 <!-- /diagram:05-3 -->
 
 
@@ -119,7 +119,7 @@ We use **replication to handle failure**: there is a **master DB** and one or mo
 <!-- diagram:05-4 -->
 **Step 5: cache in front of the database**
 
-![Diagram](diagrams/05_Scale_from_Zero_to_Million_Users_Notes-05.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/05_Scale_from_Zero_to_Million_Users_Notes-05.png)
 <!-- /diagram:05-4 -->
 
 
@@ -142,7 +142,7 @@ The reasoning: every time the application server talks to the DB it is a **netwo
 <!-- diagram:05-5 -->
 **Step 6: CDN serves static content near the user**
 
-![Diagram](diagrams/05_Scale_from_Zero_to_Million_Users_Notes-06.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/05_Scale_from_Zero_to_Million_Users_Notes-06.png)
 <!-- /diagram:05-5 -->
 
 
@@ -170,7 +170,7 @@ First: **a CDN does caching, but not everything that does caching is a CDN.**
 <!-- diagram:05-6 -->
 **Step 7: two data centres with replication**
 
-![Diagram](diagrams/05_Scale_from_Zero_to_Million_Users_Notes-07.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/05_Scale_from_Zero_to_Million_Users_Notes-07.png)
 <!-- /diagram:05-6 -->
 
 
@@ -201,7 +201,7 @@ Here the system runs in **two data centres** (an India DC and a USA DC), each wi
 <!-- diagram:05-7 -->
 **Producer, exchange, queues, subscribers**
 
-![Diagram](diagrams/05_Scale_from_Zero_to_Million_Users_Notes-08.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/05_Scale_from_Zero_to_Million_Users_Notes-08.png)
 <!-- /diagram:05-7 -->
 
 
@@ -250,7 +250,7 @@ Vertical scaling means **adding more power to the existing DB server: more CPU a
 <!-- diagram:05-8 -->
 **Sharding by rows and by columns**
 
-![Diagram](diagrams/05_Scale_from_Zero_to_Million_Users_Notes-09.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/05_Scale_from_Zero_to_Million_Users_Notes-09.png)
 <!-- /diagram:05-8 -->
 
 

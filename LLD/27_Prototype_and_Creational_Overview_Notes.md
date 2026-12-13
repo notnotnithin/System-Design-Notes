@@ -18,7 +18,7 @@ Creational patterns are about **how objects get created** so the rest of the cod
 | **Prototype** | creating from scratch is costly, so **copy** an existing one | this note |
 | **Object Pool** | creating is expensive, so **reuse** a fixed set of objects | [43 Object Pool](43_Object_Pool_Pattern_Notes.md) |
 
-![Diagram](diagrams/27_Prototype_and_Creational_Overview_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/27_Prototype_and_Creational_Overview_Notes-01.png)
 
 ---
 
@@ -33,7 +33,7 @@ Creational patterns are about **how objects get created** so the rest of the cod
 
 **Student prototype**
 
-![Diagram](diagrams/27_Prototype_and_Creational_Overview_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/27_Prototype_and_Creational_Overview_Notes-02.png)
 
 *clone() builds a copy*
 
@@ -43,7 +43,7 @@ public StudentPrototype clone() {
 }
 ```
 
-![Diagram](diagrams/27_Prototype_and_Creational_Overview_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/27_Prototype_and_Creational_Overview_Notes-03.png)
 
 ### Shallow copy vs deep copy
 - **Shallow copy:** copies the fields, but objects inside (lists, other objects) are *shared* between the original and the copy. Changing one changes the other.

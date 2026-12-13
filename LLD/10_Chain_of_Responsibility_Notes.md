@@ -21,11 +21,11 @@ A logger must route messages by level: `DEBUG`, `INFO`, `ERROR`, `FATAL`. With o
 
 **Log processors chain**
 
-![Diagram](diagrams/10_Chain_of_Responsibility_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/10_Chain_of_Responsibility_Notes-01.png)
 
 **a message travelling the chain**
 
-![Diagram](diagrams/10_Chain_of_Responsibility_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/10_Chain_of_Responsibility_Notes-02.png)
 
 *Handle it or pass it on*
 

@@ -70,7 +70,7 @@ If you plot the **number of locks (y) against time (x)**, the line **rises** dur
 - The scheduler **deletes the edge whenever a lock is released** by the transaction that was making another wait.
 - The scheduler **looks for a cycle in the WFG** to identify a deadlock.
 
-![Diagram](diagrams/23_Two_Phase_Locking_2PL_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/23_Two_Phase_Locking_2PL_Notes-01.png)
 (Example: T1 → T2 → T3 → T4 → T5 → back to T1 is a **deadlock**.)
 
 - When a deadlock is identified, a transaction is **chosen from the cycle in the WFG to be ABORTED (such transactions are called the victim).**

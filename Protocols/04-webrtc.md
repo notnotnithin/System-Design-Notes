@@ -8,11 +8,11 @@
 
 ## Overview
 
-![WebRTC overview](images/04-webrtc--overview.jpg)
+![WebRTC overview](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/04-webrtc--overview.jpg)
 
 ### How the layers fit together (outer to inner)
 
-![Diagram](diagrams/04-webrtc-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/04-webrtc-01.png)
 
 ## In-depth explanation of the example (plain-language version)
 
@@ -95,39 +95,39 @@ Over that direct path, the two browsers run a security handshake (**DTLS**, whic
 
 ### Step 1: JOIN THE CALL – Through a signalling server
 
-![WebRTC step 1](images/04-webrtc--step1.jpg)
+![WebRTC step 1](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/04-webrtc--step1.jpg)
 
 ### Step 2: PUBLIC ADDRESS? – Ask a STUN server
 
-![WebRTC step 2](images/04-webrtc--step2.jpg)
+![WebRTC step 2](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/04-webrtc--step2.jpg)
 
 ### Step 3: THE OFFER – An SDP description, via the server
 
-![WebRTC step 3](images/04-webrtc--step3.jpg)
+![WebRTC step 3](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/04-webrtc--step3.jpg)
 
 ### Step 4: THE ANSWER – Sam’s browser replies
 
-![WebRTC step 4](images/04-webrtc--step4.jpg)
+![WebRTC step 4](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/04-webrtc--step4.jpg)
 
 ### Step 5: PUNCH THROUGH – Checks straight to each other
 
-![WebRTC step 5](images/04-webrtc--step5.jpg)
+![WebRTC step 5](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/04-webrtc--step5.jpg)
 
 ### Step 6: DTLS HANDSHAKE – Keys for the media
 
-![WebRTC step 6](images/04-webrtc--step6.jpg)
+![WebRTC step 6](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/04-webrtc--step6.jpg)
 
 ### Step 7: MEDIA FLOWS – Audio and video, direct
 
-![WebRTC step 7](images/04-webrtc--step7.jpg)
+![WebRTC step 7](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/04-webrtc--step7.jpg)
 
 ### Step 8: PEER TO PEER – And when it can’t be
 
-![WebRTC step 8](images/04-webrtc--step8.jpg)
+![WebRTC step 8](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/04-webrtc--step8.jpg)
 
 ### Lesson summary
 
-![WebRTC summary](images/04-webrtc--summary.jpg)
+![WebRTC summary](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/04-webrtc--summary.jpg)
 
 ## Packet flow (whole lesson)
 
@@ -156,11 +156,11 @@ Over that direct path, the two browsers run a security handshake (**DTLS**, whic
 
 ### Sequence diagram
 
-![Diagram](diagrams/04-webrtc-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/04-webrtc-02.png)
 
 *The lesson's own sequence diagram:*
 
-![WebRTC sequence](images/04-webrtc--sequence.jpg)
+![WebRTC sequence](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/04-webrtc--sequence.jpg)
 
 ## Packet decoder screenshots
 
@@ -170,19 +170,19 @@ The lesson's decoder view for the first, middle and last packet: headers, field 
 
 *192.168.1.10 → 203.0.113.10 · 109 B · t = 0.000s*
 
-![WebRTC packet 1 decode](images/04-webrtc--packet1.jpg)
+![WebRTC packet 1 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/04-webrtc--packet1.jpg)
 
 ### Packet 11: DTLSv1.2 – Client Hello
 
 *198.51.100.200 → 192.168.1.10 · 218 B · t = 2.470s*
 
-![WebRTC packet 11 decode](images/04-webrtc--packet11.jpg)
+![WebRTC packet 11 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/04-webrtc--packet11.jpg)
 
 ### Packet 20: SRTP – PT=96, SSRC=0x1B7C3F90, Seq=30119, Time=2286000, Mark
 
 *198.51.100.200 → 192.168.1.10 · 812 B · t = 2.664s*
 
-![WebRTC packet 20 decode](images/04-webrtc--packet20.jpg)
+![WebRTC packet 20 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/04-webrtc--packet20.jpg)
 
 ---
 

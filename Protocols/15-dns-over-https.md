@@ -8,11 +8,11 @@
 
 ## Overview
 
-![DNS over HTTPS overview](images/15-dns-over-https--overview.jpg)
+![DNS over HTTPS overview](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/15-dns-over-https--overview.jpg)
 
 ### How the layers fit together (outer to inner)
 
-![Diagram](diagrams/15-dns-over-https-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/15-dns-over-https-01.png)
 
 ## In-depth explanation of the example (plain-language version)
 
@@ -87,27 +87,27 @@ The resolver replies `200 OK` with a tiny 49-byte body: the ordinary DNS answer 
 
 ### Step 1: PLAIN DNS – Readable by anyone on the way
 
-![DNS over HTTPS step 1](images/15-dns-over-https--step1.jpg)
+![DNS over HTTPS step 1](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/15-dns-over-https--step1.jpg)
 
 ### Step 2: AN HTTPS LINK – TCP and TLS to dns.google
 
-![DNS over HTTPS step 2](images/15-dns-over-https--step2.jpg)
+![DNS over HTTPS step 2](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/15-dns-over-https--step2.jpg)
 
 ### Step 3: SEALED QUESTION – A DNS message in an HTTP request
 
-![DNS over HTTPS step 3](images/15-dns-over-https--step3.jpg)
+![DNS over HTTPS step 3](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/15-dns-over-https--step3.jpg)
 
 ### Step 4: SEALED ANSWER – The DNS answer in an HTTP response
 
-![DNS over HTTPS step 4](images/15-dns-over-https--step4.jpg)
+![DNS over HTTPS step 4](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/15-dns-over-https--step4.jpg)
 
 ### Step 5: WHAT STILL SHOWS – Hidden on the way, not from the resolver
 
-![DNS over HTTPS step 5](images/15-dns-over-https--step5.jpg)
+![DNS over HTTPS step 5](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/15-dns-over-https--step5.jpg)
 
 ### Lesson summary
 
-![DNS over HTTPS summary](images/15-dns-over-https--summary.jpg)
+![DNS over HTTPS summary](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/15-dns-over-https--summary.jpg)
 
 ## Packet flow (whole lesson)
 
@@ -126,11 +126,11 @@ The resolver replies `200 OK` with a tiny 49-byte body: the ordinary DNS answer 
 
 ### Sequence diagram
 
-![Diagram](diagrams/15-dns-over-https-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/15-dns-over-https-02.png)
 
 *The lesson's own sequence diagram:*
 
-![DNS over HTTPS sequence](images/15-dns-over-https--sequence.jpg)
+![DNS over HTTPS sequence](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/15-dns-over-https--sequence.jpg)
 
 ## Packet decoder screenshots
 
@@ -140,19 +140,19 @@ The lesson's decoder view for the first, middle and last packet: headers, field 
 
 *192.168.1.10 → 8.8.8.8 · 75 B · t = 0.000s*
 
-![DNS over HTTPS packet 1 decode](images/15-dns-over-https--packet1.jpg)
+![DNS over HTTPS packet 1 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/15-dns-over-https--packet1.jpg)
 
 ### Packet 6: TLSv1.3 – Client Hello (SNI=dns.google)
 
 *192.168.1.10 → 8.8.8.8 · 571 B · t = 1.024s*
 
-![DNS over HTTPS packet 6 decode](images/15-dns-over-https--packet6.jpg)
+![DNS over HTTPS packet 6 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/15-dns-over-https--packet6.jpg)
 
 ### Packet 10: TLSv1.3 – Application Data (HTTP/2: DNS answer)
 
 *8.8.8.8 → 192.168.1.10 · 200 B · t = 1.061s*
 
-![DNS over HTTPS packet 10 decode](images/15-dns-over-https--packet10.jpg)
+![DNS over HTTPS packet 10 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/15-dns-over-https--packet10.jpg)
 
 ---
 

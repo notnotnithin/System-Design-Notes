@@ -15,7 +15,7 @@ Source: https://drive.google.com/file/d/1uERH11qv6xWBvwHc0BoOJlnn89IzWt95/view?u
 <!-- diagram:35-0 -->
 **Server-side versus client-side load balancer**
 
-![Diagram](diagrams/35_Client_Side_Load_Balancer_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/35_Client_Side_Load_Balancer_Notes-01.png)
 <!-- /diagram:35-0 -->
 
 
@@ -86,7 +86,7 @@ After service discovery is set up, with RestTemplate we get the list of instance
 <!-- diagram:35-1 -->
 **What @LoadBalanced does on a call**
 
-![Diagram](diagrams/35_Client_Side_Load_Balancer_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/35_Client_Side_Load_Balancer_Notes-02.png)
 <!-- /diagram:35-1 -->
 
 
@@ -208,7 +208,7 @@ To use Random for product-service: add **`@LoadBalancerClient(name = "product-se
 <!-- diagram:35-2 -->
 **Per-service algorithm and a default**
 
-![Diagram](diagrams/35_Client_Side_Load_Balancer_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/35_Client_Side_Load_Balancer_Notes-03.png)
 <!-- /diagram:35-2 -->
 
 

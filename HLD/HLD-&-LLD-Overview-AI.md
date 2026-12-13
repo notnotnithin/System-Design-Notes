@@ -25,10 +25,10 @@ hovernotes-id: doc_c821c11d-66ec-4e61-952d-bc10a13d00c2
         - Focus on learning key patterns first
         - The goal is to use these patterns to solve practical interview questions and case studies
 
-![Low Level Design Roadmap overview](hover-notes-images/screenshot-01M7HVJSHF3CFNEXB6YSNVBRFY.png)
+![Low Level Design Roadmap overview](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/hover-notes-images/screenshot-01M7HVJSHF3CFNEXB6YSNVBRFY.png)
 [00:00:42](https://www.youtube.com/watch?v=rliSgjoOFTs&list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=1&t=42s)
 
-![Diagram](diagrams/HLD-_-LLD-Overview-AI-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/HLD-_-LLD-Overview-AI-01.png)
 
 ### Teaching Methodology and Interview Preparation
 
@@ -41,7 +41,7 @@ hovernotes-id: doc_c821c11d-66ec-4e61-952d-bc10a13d00c2
     - The questions provided are not theoretical exercises but are actual questions asked during interviews
     - These questions are frequently used by major product companies
 
-![List of design patterns and popular interview questions](hover-notes-images/screenshot-01M7HVKSRPSSNV0DYZSEYJF2JG.png)
+![List of design patterns and popular interview questions](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/hover-notes-images/screenshot-01M7HVKSRPSSNV0DYZSEYJF2JG.png)
 [00:01:59](https://www.youtube.com/watch?v=rliSgjoOFTs&list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=1&t=119s)
 
 | Patterns to be covered | Popular Interview Questions to Covered |
@@ -71,7 +71,7 @@ hovernotes-id: doc_c821c11d-66ec-4e61-952d-bc10a13d00c2
 - The following list represents the sequence of questions to be covered in future sessions
 - The curriculum is dynamic; if a student identifies a relevant question not listed, it can be added to the "bucket list"
 
-![Low Level Design roadmap and question status](hover-notes-images/screenshot-01M7HVMNRSJP8TA4SV5JK40265.png)
+![Low Level Design roadmap and question status](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/hover-notes-images/screenshot-01M7HVMNRSJP8TA4SV5JK40265.png)
 [00:03:21](https://www.youtube.com/watch?v=rliSgjoOFTs&list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=1&t=201s)
 
 | Patterns to be covered | Popular Interview Questions to be Covered |
@@ -122,7 +122,7 @@ hovernotes-id: doc_c821c11d-66ec-4e61-952d-bc10a13d00c2
 
 ### Low Level Design Roadmap Overview
 
-![System Design Roadmap: LLD vs HLD](hover-notes-images/screenshot-01M7HVNKV9BTD19R7KQDZCZ8SD.png)
+![System Design Roadmap: LLD vs HLD](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/hover-notes-images/screenshot-01M7HVNKV9BTD19R7KQDZCZ8SD.png)
 [00:05:22](https://www.youtube.com/watch?v=rliSgjoOFTs&list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=1&t=322s)
 
 - **Low Level Design (LLD)**
@@ -142,7 +142,7 @@ hovernotes-id: doc_c821c11d-66ec-4e61-952d-bc10a13d00c2
     - Some questions can be addressed early in the curriculum
     - Larger, more complex questions are placed at the bottom of the roadmap because they require a broader set of prerequisite concepts
 
-![High Level Design topics to be covered](hover-notes-images/screenshot-01M7HVPERPZQPYXMXJGX4A97HF.png)
+![High Level Design topics to be covered](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/hover-notes-images/screenshot-01M7HVPERPZQPYXMXJGX4A97HF.png)
 [00:05:54](https://www.youtube.com/watch?v=rliSgjoOFTs&list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=1&t=354s)
 
 ### High Level Design Topics to be Covered
@@ -199,7 +199,7 @@ hovernotes-id: doc_c821c11d-66ec-4e61-952d-bc10a13d00c2
     - Gossiping Protocols
     - Caching (including Cache Invalidation and Cache Eviction)
 
-![Detailed list of HLD components and storage types](hover-notes-images/screenshot-01M7HVRKA7AA2W0K3X29RD1T0E.png)
+![Detailed list of HLD components and storage types](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/hover-notes-images/screenshot-01M7HVRKA7AA2W0K3X29RD1T0E.png)
 [00:08:15](https://www.youtube.com/watch?v=rliSgjoOFTs&list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=1&t=495s)
 
 ### Database Scaling Strategies

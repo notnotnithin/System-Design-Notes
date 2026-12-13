@@ -38,7 +38,7 @@ The key rule is that **we cannot use all three together, we can only use two of 
 <!-- diagram:02-0 -->
 **Three nodes with replicated data**
 
-![Diagram](diagrams/02_CAP_Theorem_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/02_CAP_Theorem_Notes-01.png)
 <!-- /diagram:02-0 -->
 
 
@@ -107,7 +107,7 @@ Take node B holding `a = 4`. The application writes the update `a = 5` to B. B c
 <!-- diagram:02-1 -->
 **The system keeps working when the B–C link breaks**
 
-![Diagram](diagrams/02_CAP_Theorem_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/02_CAP_Theorem_Notes-02.png)
 <!-- /diagram:02-1 -->
 
 
@@ -133,7 +133,7 @@ So if B and C cannot talk to each other, the application can **still send its qu
 <!-- diagram:02-2 -->
 **The CAP triangle: pick any two**
 
-![Diagram](diagrams/02_CAP_Theorem_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/02_CAP_Theorem_Notes-03.png)
 <!-- /diagram:02-2 -->
 
 
@@ -157,7 +157,7 @@ The table says that **CA, CP and AP are each possible**, but **all three togethe
 <!-- diagram:02-3 -->
 **During a partition C must choose: stale answer or no answer**
 
-![Diagram](diagrams/02_CAP_Theorem_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/02_CAP_Theorem_Notes-04.png)
 <!-- /diagram:02-3 -->
 
 

@@ -24,11 +24,11 @@ A word processor shows a million characters. If each `Character` object stores i
 
 **Word processor flyweights**
 
-![Diagram](diagrams/30_Flyweight_Word_Processor_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/30_Flyweight_Word_Processor_Notes-01.png)
 
 **sharing letters**
 
-![Diagram](diagrams/30_Flyweight_Word_Processor_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/30_Flyweight_Word_Processor_Notes-02.png)
 
 *The factory reuses existing letters*
 
@@ -54,7 +54,7 @@ Many robots of the same type share one heavy `Sprites` object (the image data). 
 
 **Robot flyweights**
 
-![Diagram](diagrams/30_Flyweight_Word_Processor_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/30_Flyweight_Word_Processor_Notes-03.png)
 
 ## When to use
 - You need a very large number of similar objects.

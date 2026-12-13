@@ -22,11 +22,11 @@ A remote control with buttons for an air conditioner. If each button calls the A
 
 **Remote control with undo**
 
-![Diagram](diagrams/31_Command_Undo_Redo_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/31_Command_Undo_Redo_Notes-01.png)
 
 **execute then undo**
 
-![Diagram](diagrams/31_Command_Undo_Redo_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/31_Command_Undo_Redo_Notes-02.png)
 
 *Invoker with a history stack*
 
@@ -51,7 +51,7 @@ The code above keeps one stack (`commandHistory`) for **undo**. To add **redo**,
 - `redo()`: pop from the redo stack, call `execute()`, push back onto the undo stack.
 - Any *new* command clears the redo stack (the old future is no longer valid).
 
-![Diagram](diagrams/31_Command_Undo_Redo_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/31_Command_Undo_Redo_Notes-03.png)
 
 This is how text editors implement Ctrl+Z / Ctrl+Y.
 

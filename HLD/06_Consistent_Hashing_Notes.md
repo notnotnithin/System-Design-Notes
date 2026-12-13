@@ -64,7 +64,7 @@ With 100 rows split **by name range** (A–P to DB1 with 50 rows, Q–Z to DB2 w
 <!-- diagram:06-0 -->
 **Mod hashing: adding a node moves almost every key**
 
-![Diagram](diagrams/06_Consistent_Hashing_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/06_Consistent_Hashing_Notes-01.png)
 <!-- /diagram:06-0 -->
 
 
@@ -102,7 +102,7 @@ The goal: in consistent hashing, **rebalancing happens when nodes (servers) are 
 <!-- diagram:06-1 -->
 **Ring with 12 slots (clockwise): keys go to the next server**
 
-![Diagram](diagrams/06_Consistent_Hashing_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/06_Consistent_Hashing_Notes-02.png)
 <!-- /diagram:06-1 -->
 
 
@@ -133,7 +133,7 @@ Take a **virtual ring** with slots **0 to 11 (mod 12)**, read **clockwise**. The
 <!-- diagram:06-2 -->
 **After adding S4 at slot 5 only K7 moves (S2 to S4)**
 
-![Diagram](diagrams/06_Consistent_Hashing_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/06_Consistent_Hashing_Notes-03.png)
 <!-- /diagram:06-2 -->
 
 
@@ -156,7 +156,7 @@ Now **S4 is added at slot 5.** Key K7 (slot 4) now finds S4 first, so only K7 mo
 <!-- diagram:06-3 -->
 **Skewed servers: S1 takes almost all keys**
 
-![Diagram](diagrams/06_Consistent_Hashing_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/06_Consistent_Hashing_Notes-04.png)
 <!-- /diagram:06-3 -->
 
 
@@ -168,7 +168,7 @@ Now **S4 is added at slot 5.** Key K7 (slot 4) now finds S4 first, so only K7 mo
 <!-- diagram:06-4 -->
 **Virtual nodes spread each server over the ring**
 
-![Diagram](diagrams/06_Consistent_Hashing_Notes-05.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/06_Consistent_Hashing_Notes-05.png)
 <!-- /diagram:06-4 -->
 
 

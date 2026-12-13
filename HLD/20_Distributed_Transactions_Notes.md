@@ -49,7 +49,7 @@ A **local transaction** is written as: Begin → withdraw from A → deposit to 
 <!-- diagram:20-0 -->
 **ACID is local to each database**
 
-![Diagram](diagrams/20_Distributed_Transactions_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/20_Distributed_Transactions_Notes-01.png)
 <!-- /diagram:20-0 -->
 
 
@@ -96,7 +96,7 @@ There are three ways: **2-Phase Commit** (very popular, **synchronous**), **3-Ph
 <!-- diagram:20-1 -->
 **Two-phase commit**
 
-![Diagram](diagrams/20_Distributed_Transactions_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/20_Distributed_Transactions_Notes-02.png)
 <!-- /diagram:20-1 -->
 
 
@@ -148,7 +148,7 @@ Two things can fail: **the coordinator or a participant.** The message-loss case
 <!-- diagram:20-2 -->
 **Three-phase commit adds a pre-commit step**
 
-![Diagram](diagrams/20_Distributed_Transactions_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/20_Distributed_Transactions_Notes-03.png)
 <!-- /diagram:20-2 -->
 
 
@@ -180,7 +180,7 @@ It is a **non-blocking** protocol with three phases: **1. Prepare** (same as 2PC
 <!-- diagram:20-3 -->
 **SAGA: chain of local transactions and compensations**
 
-![Diagram](diagrams/20_Distributed_Transactions_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/20_Distributed_Transactions_Notes-04.png)
 <!-- /diagram:20-3 -->
 
 

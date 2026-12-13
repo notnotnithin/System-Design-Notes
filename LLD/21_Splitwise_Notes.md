@@ -34,11 +34,11 @@ Design an app where friends share expenses. Someone pays a bill, the app splits 
 
 **Splitwise**
 
-![Diagram](diagrams/21_Splitwise_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/21_Splitwise_Notes-01.png)
 
 ## Step 3 – Adding an expense
 
-![Diagram](diagrams/21_Splitwise_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/21_Splitwise_Notes-02.png)
 
 ## Step 4 – Updating balances (a worked example)
 A paid ₹300 for dinner, split equally between A, B and C (₹100 each).
@@ -49,7 +49,7 @@ A paid ₹300 for dinner, split equally between A, B and C (₹100 each).
 | **B** | **owes** A +100; own expense +100 |
 | **C** | **owes** A +100; own expense +100 |
 
-![Diagram](diagrams/21_Splitwise_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/21_Splitwise_Notes-03.png)
 
 For each split, the controller updates **both sides**: the payer's `amountGetBack` against the debtor, and the debtor's `amountOwe` against the payer. A person's own share is only added to their personal expense total.
 

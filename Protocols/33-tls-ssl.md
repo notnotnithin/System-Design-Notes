@@ -8,11 +8,11 @@
 
 ## Overview
 
-![TLS/SSL overview](images/33-tls-ssl--overview.jpg)
+![TLS/SSL overview](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/33-tls-ssl--overview.jpg)
 
 ### How the layers fit together (outer to inner)
 
-![Diagram](diagrams/33-tls-ssl-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/33-tls-ssl-01.png)
 
 ## In-depth explanation of the example (plain-language version)
 
@@ -99,31 +99,31 @@ After 75 quiet seconds the server sends an encrypted **`close_notify`** alert so
 
 ### Step 1: CLIENT HELLO – Everything the browser supports
 
-![TLS/SSL step 1](images/33-tls-ssl--step1.jpg)
+![TLS/SSL step 1](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/33-tls-ssl--step1.jpg)
 
 ### Step 2: SERVER HELLO – Choices made, keys computed
 
-![TLS/SSL step 2](images/33-tls-ssl--step2.jpg)
+![TLS/SSL step 2](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/33-tls-ssl--step2.jpg)
 
 ### Step 3: CERTIFICATE – Who the server is, proven
 
-![TLS/SSL step 3](images/33-tls-ssl--step3.jpg)
+![TLS/SSL step 3](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/33-tls-ssl--step3.jpg)
 
 ### Step 4: FINISHED – One round trip, then data
 
-![TLS/SSL step 4](images/33-tls-ssl--step4.jpg)
+![TLS/SSL step 4](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/33-tls-ssl--step4.jpg)
 
 ### Step 5: ENCRYPTED DATA – Records, tags and tickets
 
-![TLS/SSL step 5](images/33-tls-ssl--step5.jpg)
+![TLS/SSL step 5](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/33-tls-ssl--step5.jpg)
 
 ### Step 6: CLOSING – close_notify, then TCP
 
-![TLS/SSL step 6](images/33-tls-ssl--step6.jpg)
+![TLS/SSL step 6](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/33-tls-ssl--step6.jpg)
 
 ### Lesson summary
 
-![TLS/SSL summary](images/33-tls-ssl--summary.jpg)
+![TLS/SSL summary](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/33-tls-ssl--summary.jpg)
 
 ## Packet flow (whole lesson)
 
@@ -146,11 +146,11 @@ After 75 quiet seconds the server sends an encrypted **`close_notify`** alert so
 
 ### Sequence diagram
 
-![Diagram](diagrams/33-tls-ssl-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/33-tls-ssl-02.png)
 
 *The lesson's own sequence diagram:*
 
-![TLS/SSL sequence](images/33-tls-ssl--sequence.jpg)
+![TLS/SSL sequence](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/33-tls-ssl--sequence.jpg)
 
 ## Packet decoder screenshots
 
@@ -160,19 +160,19 @@ The lesson's decoder view for the first, middle and last packet: headers, field 
 
 *192.168.1.10 → 203.0.113.10 · 66 B · t = 0.000s*
 
-![TLS/SSL packet 1 decode](images/33-tls-ssl--packet1.jpg)
+![TLS/SSL packet 1 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/33-tls-ssl--packet1.jpg)
 
 ### Packet 8: TLSv1.3 – Change Cipher Spec, Finished (encrypted)
 
 *192.168.1.10 → 203.0.113.10 · 118 B · t = 0.070s*
 
-![TLS/SSL packet 8 decode](images/33-tls-ssl--packet8.jpg)
+![TLS/SSL packet 8 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/33-tls-ssl--packet8.jpg)
 
 ### Packet 14: TCP – 52411 → 443 [FIN, ACK]
 
 *192.168.1.10 → 203.0.113.10 · 60 B · t = 75.105s*
 
-![TLS/SSL packet 14 decode](images/33-tls-ssl--packet14.jpg)
+![TLS/SSL packet 14 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/33-tls-ssl--packet14.jpg)
 
 ---
 

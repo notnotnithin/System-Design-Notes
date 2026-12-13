@@ -8,11 +8,11 @@
 
 ## Overview
 
-![QUIC overview](images/08-quic--overview.jpg)
+![QUIC overview](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/08-quic--overview.jpg)
 
 ### How the layers fit together (outer to inner)
 
-![Diagram](diagrams/08-quic-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/08-quic-01.png)
 
 ## In-depth explanation of the example (plain-language version)
 
@@ -93,31 +93,31 @@ Because the connection is identified by its **connection ID**, if your laptop mo
 
 ### Step 1: CHOOSING HTTP/3 – An earlier visit said it can
 
-![QUIC step 1](images/08-quic--step1.jpg)
+![QUIC step 1](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/08-quic--step1.jpg)
 
 ### Step 2: INITIAL PACKETS – The Client Hello, straight away
 
-![QUIC step 2](images/08-quic--step2.jpg)
+![QUIC step 2](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/08-quic--step2.jpg)
 
 ### Step 3: SERVER HELLO – Then the certificate, encrypted
 
-![QUIC step 3](images/08-quic--step3.jpg)
+![QUIC step 3](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/08-quic--step3.jpg)
 
 ### Step 4: FINISHED + GET – The request, one round trip in
 
-![QUIC step 4](images/08-quic--step4.jpg)
+![QUIC step 4](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/08-quic--step4.jpg)
 
 ### Step 5: THE RESPONSE – On its own stream
 
-![QUIC step 5](images/08-quic--step5.jpg)
+![QUIC step 5](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/08-quic--step5.jpg)
 
 ### Step 6: NEW NETWORK – Known by ID, not by address
 
-![QUIC step 6](images/08-quic--step6.jpg)
+![QUIC step 6](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/08-quic--step6.jpg)
 
 ### Lesson summary
 
-![QUIC summary](images/08-quic--summary.jpg)
+![QUIC summary](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/08-quic--summary.jpg)
 
 ## Packet flow (whole lesson)
 
@@ -136,11 +136,11 @@ Because the connection is identified by its **connection ID**, if your laptop mo
 
 ### Sequence diagram
 
-![Diagram](diagrams/08-quic-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/08-quic-02.png)
 
 *The lesson's own sequence diagram:*
 
-![QUIC sequence](images/08-quic--sequence.jpg)
+![QUIC sequence](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/08-quic--sequence.jpg)
 
 ## Packet decoder screenshots
 
@@ -150,19 +150,19 @@ The lesson's decoder view for the first, middle and last packet: headers, field 
 
 *192.168.1.10 → 203.0.113.10 · 1292 B · t = 0.000s*
 
-![QUIC packet 1 decode](images/08-quic--packet1.jpg)
+![QUIC packet 1 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/08-quic--packet1.jpg)
 
 ### Packet 6: QUIC – Handshake, CRYPTO (Certificate Verify, Finished)
 
 *203.0.113.10 → 192.168.1.10 · 272 B · t = 0.018s*
 
-![QUIC packet 6 decode](images/08-quic--packet6.jpg)
+![QUIC packet 6 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/08-quic--packet6.jpg)
 
 ### Packet 10: QUIC – 1-RTT, ACK
 
 *192.168.1.10 → 203.0.113.10 · 73 B · t = 0.071s*
 
-![QUIC packet 10 decode](images/08-quic--packet10.jpg)
+![QUIC packet 10 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/08-quic--packet10.jpg)
 
 ---
 

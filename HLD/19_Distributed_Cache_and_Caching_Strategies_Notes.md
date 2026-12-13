@@ -20,7 +20,7 @@ Sources:
 <!-- diagram:19-0 -->
 **Caching in the request path**
 
-![Diagram](diagrams/19_Distributed_Cache_and_Caching_Strategies_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/19_Distributed_Cache_and_Caching_Strategies_Notes-01.png)
 <!-- /diagram:19-0 -->
 
 
@@ -49,7 +49,7 @@ Caching is **a technique to store frequently used data in fast-access memory ins
 <!-- diagram:19-1 -->
 **Distributed cache pool with a cache client**
 
-![Diagram](diagrams/19_Distributed_Cache_and_Caching_Strategies_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/19_Distributed_Cache_and_Caching_Strategies_Notes-02.png)
 <!-- /diagram:19-1 -->
 
 
@@ -79,7 +79,7 @@ With a **single cache service** all app servers (1, 2, 3) use one cache with **l
 <!-- diagram:19-2 -->
 **Cache-aside**
 
-![Diagram](diagrams/19_Distributed_Cache_and_Caching_Strategies_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/19_Distributed_Cache_and_Caching_Strategies_Notes-03.png)
 <!-- /diagram:19-2 -->
 
 
@@ -111,7 +111,7 @@ Flow (`Client → Server → Cache → DB`):
 <!-- diagram:19-3 -->
 **Read-through**
 
-![Diagram](diagrams/19_Distributed_Cache_and_Caching_Strategies_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/19_Distributed_Cache_and_Caching_Strategies_Notes-04.png)
 <!-- /diagram:19-3 -->
 
 
@@ -142,7 +142,7 @@ The application first checks the cache. On a **hit** it returns the data. On a *
 <!-- diagram:19-4 -->
 **Write-around**
 
-![Diagram](diagrams/19_Distributed_Cache_and_Caching_Strategies_Notes-05.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/19_Distributed_Cache_and_Caching_Strategies_Notes-05.png)
 <!-- /diagram:19-4 -->
 
 
@@ -172,7 +172,7 @@ It **writes directly into the DB and does not touch the cache.** It does not upd
 <!-- diagram:19-5 -->
 **Write-through**
 
-![Diagram](diagrams/19_Distributed_Cache_and_Caching_Strategies_Notes-06.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/19_Distributed_Cache_and_Caching_Strategies_Notes-06.png)
 <!-- /diagram:19-5 -->
 
 
@@ -203,7 +203,7 @@ It **first writes the data into the cache and then synchronously writes it into 
 <!-- diagram:19-6 -->
 **Write-back**
 
-![Diagram](diagrams/19_Distributed_Cache_and_Caching_Strategies_Notes-07.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/19_Distributed_Cache_and_Caching_Strategies_Notes-07.png)
 <!-- /diagram:19-6 -->
 
 

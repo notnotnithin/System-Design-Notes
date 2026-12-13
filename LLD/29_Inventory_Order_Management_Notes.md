@@ -31,13 +31,13 @@ Design an Amazon-style product delivery system with **warehouses and inventory**
 
 **Order management**
 
-![Diagram](diagrams/29_Inventory_Order_Management_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/29_Inventory_Order_Management_Notes-01.png)
 
 ## Step 3 – The order flow
 
-![Diagram](diagrams/29_Inventory_Order_Management_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/29_Inventory_Order_Management_Notes-02.png)
 
-![Diagram](diagrams/29_Inventory_Order_Management_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/29_Inventory_Order_Management_Notes-03.png)
 
 *The enum `OrderStatus` has `DELIVERED`, `CANCELLED`, `RETURNED`, `UNDELIVERED`. The earlier states are the natural flow around them.*
 
@@ -47,7 +47,7 @@ Design an Amazon-style product delivery system with **warehouses and inventory**
 
 **Payment (Strategy).** `PaymentMode.makePayment()` is implemented by `UPIPaymentMode` and `CardPaymentMode`; `Payment` holds one and calls it.
 
-![Diagram](diagrams/29_Inventory_Order_Management_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/29_Inventory_Order_Management_Notes-04.png)
 
 ## Design points to mention
 - **Facade:** `ProductDeliverySystem` gives callers one entry point ([Facade](25_Facade_Pattern_Notes.md)).

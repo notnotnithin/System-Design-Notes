@@ -22,13 +22,13 @@ In an auction, every bidder would have to know every other bidder to announce ne
 
 **Auction house**
 
-![Diagram](diagrams/34_Mediator_Pattern_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/34_Mediator_Pattern_Notes-01.png)
 
 **a new bid**
 
-![Diagram](diagrams/34_Mediator_Pattern_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/34_Mediator_Pattern_Notes-02.png)
 
-![Diagram](diagrams/34_Mediator_Pattern_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/34_Mediator_Pattern_Notes-03.png)
 
 *The mediator applies the rules and notifies*
 

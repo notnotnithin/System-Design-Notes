@@ -19,7 +19,7 @@ If Free:
     Update the DB
 ```
 
-![Diagram](diagrams/22_Concurrency_Control_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/22_Concurrency_Control_Notes-01.png)
 
 **In simple words:** if all three read "FREE" at the same moment, all three will think the seat is theirs and all three will write "Booked". That is the concurrency problem to solve.
 
@@ -41,7 +41,7 @@ The question: **"Will this solution work for a distributed system?"**
 
 ## 3. Solution 2 – Distributed concurrency control
 
-![Diagram](diagrams/22_Concurrency_Control_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/22_Concurrency_Control_Notes-02.png)
 
 Before learning this, we **MUST** know three important things first:
 1. What is the usage of **Transaction**?
@@ -179,7 +179,7 @@ Now back to the main problem: **how to resolve the concurrency issue.**
 
 Flow of OCC:
 
-![Diagram](diagrams/22_Concurrency_Control_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/22_Concurrency_Control_Notes-03.png)
 
 **In simple words:** nobody locks the row while they read and think. Each row has a version number. When a transaction finally wants to write, it locks the row only briefly and checks that the version is still the one it read. A saw version 1 and updated it to version 2. When B arrives, the version is no longer 1, so B rolls back and has to retry from the start.
 
@@ -189,7 +189,7 @@ Pessimistic Concurrency Control (PCC) works with **Repeatable Read** and **Seria
 
 **Deadlock:** T1 holds a shared lock on A and wants to write B, while T2 holds a shared lock on B and wants to write A. Each is waiting for the other to release a shared lock, so one of them gets **aborted**.
 
-![Diagram](diagrams/22_Concurrency_Control_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/22_Concurrency_Control_Notes-04.png)
 
 **In simple words:** pessimistic control assumes conflicts will happen, so it locks the rows up front. That keeps data safe, but it can lead to deadlocks and long waits, which is why the table above lists those as its downsides.
 

@@ -13,7 +13,7 @@ Source: https://drive.google.com/file/d/1dAg77qQ1t9mlHXc1VvO-dZXvaGWnvmaZ/view?u
 <!-- diagram:18-0 -->
 **Load balancer spreads the traffic**
 
-![Diagram](diagrams/18_Load_Balancer_and_Algorithms_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/18_Load_Balancer_and_Algorithms_Notes-01.png)
 <!-- /diagram:18-0 -->
 
 
@@ -33,7 +33,7 @@ Clients send requests, and **not all requests should go to only one server**, be
 <!-- diagram:18-1 -->
 **L4 versus L7 load balancing**
 
-![Diagram](diagrams/18_Load_Balancer_and_Algorithms_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/18_Load_Balancer_and_Algorithms_Notes-02.png)
 <!-- /diagram:18-1 -->
 
 
@@ -80,7 +80,7 @@ For the network LB the algorithms are **static** (Round Robin, Weighted Round Ro
 <!-- diagram:18-2 -->
 **Round robin**
 
-![Diagram](diagrams/18_Load_Balancer_and_Algorithms_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/18_Load_Balancer_and_Algorithms_Notes-03.png)
 <!-- /diagram:18-2 -->
 
 
@@ -106,7 +106,7 @@ Requests are handed to the servers **in turn:** with 4 clients and 2 servers, re
 <!-- diagram:18-3 -->
 **Weighted round robin: server 1 weight 3, server 2 weight 1**
 
-![Diagram](diagrams/18_Load_Balancer_and_Algorithms_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/18_Load_Balancer_and_Algorithms_Notes-04.png)
 <!-- /diagram:18-3 -->
 
 
@@ -131,7 +131,7 @@ Each server has a **weight, which is its capacity.** For example Server 1 weight
 <!-- diagram:18-4 -->
 **IP hash: same client, same server**
 
-![Diagram](diagrams/18_Load_Balancer_and_Algorithms_Notes-05.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/18_Load_Balancer_and_Algorithms_Notes-05.png)
 <!-- /diagram:18-4 -->
 
 
@@ -161,7 +161,7 @@ The LB computes **Hash(source IP address)** and uses that value to **assign the 
 <!-- diagram:18-5 -->
 **Least connection**
 
-![Diagram](diagrams/18_Load_Balancer_and_Algorithms_Notes-06.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/18_Load_Balancer_and_Algorithms_Notes-06.png)
 <!-- /diagram:18-5 -->
 
 
@@ -186,7 +186,7 @@ The LB **checks which server has fewer active connections** and sends the new re
 <!-- diagram:18-6 -->
 **Weighted least connection**
 
-![Diagram](diagrams/18_Load_Balancer_and_Algorithms_Notes-07.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/18_Load_Balancer_and_Algorithms_Notes-07.png)
 <!-- /diagram:18-6 -->
 
 
@@ -206,7 +206,7 @@ The LB **checks which server has fewer active connections** and sends the new re
 <!-- diagram:18-7 -->
 **Least response time**
 
-![Diagram](diagrams/18_Load_Balancer_and_Algorithms_Notes-08.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/18_Load_Balancer_and_Algorithms_Notes-08.png)
 <!-- /diagram:18-7 -->
 
 

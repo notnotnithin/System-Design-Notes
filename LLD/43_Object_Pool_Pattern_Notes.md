@@ -25,13 +25,13 @@ Opening a database connection is slow and expensive. If every request creates a 
 
 **Connection pool**
 
-![Diagram](diagrams/43_Object_Pool_Pattern_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/43_Object_Pool_Pattern_Notes-01.png)
 
 **borrow and return**
 
-![Diagram](diagrams/43_Object_Pool_Pattern_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/43_Object_Pool_Pattern_Notes-02.png)
 
-![Diagram](diagrams/43_Object_Pool_Pattern_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/43_Object_Pool_Pattern_Notes-03.png)
 
 *Borrowing a connection*
 

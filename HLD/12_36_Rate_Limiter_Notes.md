@@ -17,7 +17,7 @@ A service that **continues to work even when a downstream system fails**. Instea
 <!-- diagram:12_36-0 -->
 **Cascading failure: one slow service blocks the others**
 
-![Diagram](diagrams/12_36_Rate_Limiter_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/12_36_Rate_Limiter_Notes-01.png)
 <!-- /diagram:12_36-0 -->
 
 
@@ -50,7 +50,7 @@ This is a **cascading failure**: the problem is only in the Product service, but
 <!-- diagram:12_36-1 -->
 **Recommended order of the patterns**
 
-![Diagram](diagrams/12_36_Rate_Limiter_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/12_36_Rate_Limiter_Notes-02.png)
 <!-- /diagram:12_36-1 -->
 
 
@@ -86,7 +86,7 @@ Controls **the number of requests allowed to a microservice in a given time wind
 <!-- diagram:12_36-2 -->
 **Fixed window: the edge-of-window spike**
 
-![Diagram](diagrams/12_36_Rate_Limiter_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/12_36_Rate_Limiter_Notes-03.png)
 <!-- /diagram:12_36-2 -->
 
 
@@ -106,7 +106,7 @@ The requests are counted in a **fixed window**; when the count crosses the limit
 <!-- diagram:12_36-3 -->
 **Sliding log: count timestamps inside the window**
 
-![Diagram](diagrams/12_36_Rate_Limiter_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/12_36_Rate_Limiter_Notes-04.png)
 <!-- /diagram:12_36-3 -->
 
 
@@ -132,7 +132,7 @@ For every **accepted** request, the **exact timestamp** is stored. For each new 
 <!-- diagram:12_36-4 -->
 **Sliding window with sub-windows (10 s window, 2 s slices)**
 
-![Diagram](diagrams/12_36_Rate_Limiter_Notes-05.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/12_36_Rate_Limiter_Notes-05.png)
 <!-- /diagram:12_36-4 -->
 
 
@@ -155,7 +155,7 @@ The main window is divided into **equal sub-windows**, and the number of request
 <!-- diagram:12_36-5 -->
 **Weighted sliding window**
 
-![Diagram](diagrams/12_36_Rate_Limiter_Notes-06.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/12_36_Rate_Limiter_Notes-06.png)
 <!-- /diagram:12_36-5 -->
 
 
@@ -184,7 +184,7 @@ This simplifies the previous one by **removing the sub-windows and using an appr
 <!-- diagram:12_36-6 -->
 **Token bucket**
 
-![Diagram](diagrams/12_36_Rate_Limiter_Notes-07.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/12_36_Rate_Limiter_Notes-07.png)
 <!-- /diagram:12_36-6 -->
 
 
@@ -204,7 +204,7 @@ A bucket holds a limited number of **tokens.** **Each request uses one token**, 
 <!-- diagram:12_36-7 -->
 **Leaky bucket**
 
-![Diagram](diagrams/12_36_Rate_Limiter_Notes-08.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/12_36_Rate_Limiter_Notes-08.png)
 <!-- /diagram:12_36-7 -->
 
 

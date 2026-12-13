@@ -22,11 +22,11 @@ Your app expects a weighing machine that returns **kilograms**. A supplier gives
 
 **Weighing machine adapter**
 
-![Diagram](diagrams/20_Adapter_Pattern_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/20_Adapter_Pattern_Notes-01.png)
 
 **a call through the adapter**
 
-![Diagram](diagrams/20_Adapter_Pattern_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/20_Adapter_Pattern_Notes-02.png)
 
 *The conversion lives in the adapter*
 

@@ -33,16 +33,16 @@ Two patterns do the heavy lifting: **State** (what the ATM allows right now) and
 
 **ATM**
 
-![Diagram](diagrams/17_ATM_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/17_ATM_Notes-01.png)
 
 ## Step 3 – The state machine
 Each state only supports the actions that make sense. A wrong action prints an error.
 
-![Diagram](diagrams/17_ATM_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/17_ATM_Notes-02.png)
 
 ## Step 4 – A cash withdrawal
 
-![Diagram](diagrams/17_ATM_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/17_ATM_Notes-03.png)
 
 *Check both balances, then hand over the work to the chain*
 
@@ -71,7 +71,7 @@ public void cashWithdrawal(ATM atmObject, Card card, int withdrawalAmountRequest
 ## Step 5 – Which notes? (Chain of Responsibility)
 The chain is built as `₹2000 → ₹500 → ₹100`. Each processor takes as many notes of its value as it can, and passes the **remaining amount** to the next one.
 
-![Diagram](diagrams/17_ATM_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/17_ATM_Notes-04.png)
 
 If a denomination runs out of notes, the shortfall is pushed to the next (smaller) processor.
 

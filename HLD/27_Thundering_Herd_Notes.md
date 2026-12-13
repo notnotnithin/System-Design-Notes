@@ -13,7 +13,7 @@ Source: https://drive.google.com/file/d/1s_rhkuSserKURoOTwolrnMGifGHd9oKI/view?u
 <!-- diagram:27-0 -->
 **Thundering herd at the 12:00 PM sale**
 
-![Diagram](diagrams/27_Thundering_Herd_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/27_Thundering_Herd_Notes-01.png)
 <!-- /diagram:27-0 -->
 
 
@@ -51,7 +51,7 @@ So the load balancer is hit by *new requests **plus** retried requests,* all at 
 <!-- diagram:27-1 -->
 **Backoff spreads the retries over time**
 
-![Diagram](diagrams/27_Thundering_Herd_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/27_Thundering_Herd_Notes-02.png)
 <!-- /diagram:27-1 -->
 
 
@@ -89,7 +89,7 @@ Exponential backoff alone still makes **all the clients retry at the same moment
 <!-- diagram:27-2 -->
 **Rate limiter at the gateway**
 
-![Diagram](diagrams/27_Thundering_Herd_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/27_Thundering_Herd_Notes-03.png)
 <!-- /diagram:27-2 -->
 
 

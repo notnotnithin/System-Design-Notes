@@ -23,11 +23,11 @@ A car needs an interior and an exterior. If the client code does `new LuxuryInte
 
 **Car factories**
 
-![Diagram](diagrams/05_Abstract_Factory_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/05_Abstract_Factory_Notes-01.png)
 
 **building a luxury car**
 
-![Diagram](diagrams/05_Abstract_Factory_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/05_Abstract_Factory_Notes-02.png)
 
 *The provider picks the family*
 

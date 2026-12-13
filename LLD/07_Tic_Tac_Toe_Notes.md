@@ -29,7 +29,7 @@ Design a **two-player Tic-Tac-Toe** game on a 3×3 board. Players choose X or O 
 
 **Tic Tac Toe**
 
-![Diagram](diagrams/07_Tic_Tac_Toe_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/07_Tic_Tac_Toe_Notes-01.png)
 
 ## Step 3 – How the game runs
 The game keeps the players in a **queue (Deque)**:
@@ -40,9 +40,9 @@ The game keeps the players in a **queue (Deque)**:
 5. Otherwise add the player to the **back** of the queue (so turns alternate).
 6. Check whether this move wins. If yes, the game is over.
 
-![Diagram](diagrams/07_Tic_Tac_Toe_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/07_Tic_Tac_Toe_Notes-02.png)
 
-![Diagram](diagrams/07_Tic_Tac_Toe_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/07_Tic_Tac_Toe_Notes-03.png)
 
 *Placing a piece and handling an invalid move*
 
@@ -68,7 +68,7 @@ if (isWinner) {
 ## Winner check
 After each move, only the **row, column and diagonals that pass through the new cell** need to be checked: if every cell in one of these lines holds the same `PieceType`, the player wins. This is cheaper than scanning the whole board.
 
-![Diagram](diagrams/07_Tic_Tac_Toe_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/07_Tic_Tac_Toe_Notes-04.png)
 
 ## Design points to mention
 - **Single Responsibility:** `Board` knows cells, `Player` knows identity, `TicTacToeGame` knows the rules and turn order.

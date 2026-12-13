@@ -19,7 +19,7 @@ Sources:
 <!-- diagram:40_41-0 -->
 **Gateway as the single entry point**
 
-![Diagram](diagrams/40_41_API_Gateway_Part1_Part2_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/40_41_API_Gateway_Part1_Part2_Notes-01.png)
 <!-- /diagram:40_41-0 -->
 
 
@@ -124,7 +124,7 @@ The Product service (port 8082, `/products/{id}`) and the Order service (port 80
 <!-- diagram:40_41-1 -->
 **Gateway with Eureka and lb:// URIs**
 
-![Diagram](diagrams/40_41_API_Gateway_Part1_Part2_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/40_41_API_Gateway_Part1_Part2_Notes-02.png)
 <!-- /diagram:40_41-1 -->
 
 
@@ -206,7 +206,7 @@ This part builds on *Service Discovery* and *Client Side Load Balancer* (HLD #34
 <!-- diagram:40_41-2 -->
 **Request path through the gateway filters**
 
-![Diagram](diagrams/40_41_API_Gateway_Part1_Part2_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/40_41_API_Gateway_Part1_Part2_Notes-03.png)
 <!-- /diagram:40_41-2 -->
 
 
@@ -260,7 +260,7 @@ The answer to "why are some global filters after the route-specific filters?" is
 <!-- diagram:40_41-3 -->
 **JWT global filter logic**
 
-![Diagram](diagrams/40_41_API_Gateway_Part1_Part2_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/40_41_API_Gateway_Part1_Part2_Notes-04.png)
 <!-- /diagram:40_41-3 -->
 
 

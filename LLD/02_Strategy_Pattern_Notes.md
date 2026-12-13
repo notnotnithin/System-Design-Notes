@@ -21,11 +21,11 @@ A `PaymentProcessor` decides what to do with `if (type == "CARD") ... else if (t
 
 **Payment example**
 
-![Diagram](diagrams/02_Strategy_Pattern_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/02_Strategy_Pattern_Notes-01.png)
 
 **what happens at checkout**
 
-![Diagram](diagrams/02_Strategy_Pattern_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/02_Strategy_Pattern_Notes-02.png)
 
 *The context only knows the interface*
 
@@ -49,7 +49,7 @@ public class ShoppingCart {
 
 **Drive mode example**
 
-![Diagram](diagrams/02_Strategy_Pattern_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/02_Strategy_Pattern_Notes-03.png)
 
 ## When to use
 - One job can be done in several ways (payment, sorting, discount rules, routing, compression).

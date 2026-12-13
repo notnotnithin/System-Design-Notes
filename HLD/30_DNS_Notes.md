@@ -32,7 +32,7 @@ Source: Typed Zoho note – https://notebook.zohopublic.in/public/notes/9wn9oa7b
 
 ### Parts of a domain name
 
-![Diagram](diagrams/30_DNS_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/30_DNS_Notes-01.png)
 
 - `www.conceptandcoding.com.` is the **FQDN (Fully Qualified Domain Name)**.
 - `conceptandcoding.com` is the **domain name**.
@@ -44,7 +44,7 @@ Source: Typed Zoho note – https://notebook.zohopublic.in/public/notes/9wn9oa7b
 
 The browser wants to talk to `www.conceptandcoding.com`.
 
-![Diagram](diagrams/30_DNS_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/30_DNS_Notes-02.png)
 
 Points:
 - If we want to use Google's public DNS resolver, its IP is **8.8.8.8**.
@@ -56,7 +56,7 @@ Points:
 
 ## 6. Iterative approach
 
-![Diagram](diagrams/30_DNS_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/30_DNS_Notes-03.png)
 
 - The DNS resolver "looks in its cache; if not found, returns the address of the root domain".
 
@@ -116,7 +116,7 @@ When a user applies for a domain like `conceptandcoding.com`:
 1. **GoDaddy (the registrar)** communicates with the respective **TLD registry**.
 2. The **.com registry (maintained by Verisign)** receives the request plus the **name servers of GoDaddy** that will be used to resolve requests for `conceptandcoding.com`.
 
-![Diagram](diagrams/30_DNS_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/30_DNS_Notes-04.png)
 
 **In simple words:** the registrar tells the .com registry "this domain is mine, and these are the name servers that answer for it". That is how the TLD later knows whom to point to.
 
@@ -130,7 +130,7 @@ Example names: `conceptandcoding.com`, `mail.conceptandcoding.com`, `blog.concep
 - **If there is no zone,** only **one authoritative server** holds the DNS records (record name, IP address, TTL, etc.) and answers queries for **all** the sub-domains.
 - **But we can distribute the load** by creating more authoritative domain servers, just as load is distributed between TLD servers `.com`, `.au`. Instead of putting load on one server, the traffic is distributed.
 
-![Diagram](diagrams/30_DNS_Notes-05.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/30_DNS_Notes-05.png)
 
 **In simple words:** a zone is a slice of the domain tree handled by its own name server. Here `conceptandcoding.com` and `mail` are looked after by one server (Zone1), while `blog` and its `us` / `au` children are looked after by another (Zone2), so one server is not overloaded.
 

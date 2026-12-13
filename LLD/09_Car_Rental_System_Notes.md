@@ -34,15 +34,15 @@ A Zoomcar-style rental service. A user picks a **store** by location, searches v
 
 **Car rental**
 
-![Diagram](diagrams/09_Car_Rental_System_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/09_Car_Rental_System_Notes-01.png)
 
 ## Step 3 – Reservation flow
 
-![Diagram](diagrams/09_Car_Rental_System_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/09_Car_Rental_System_Notes-02.png)
 
 Then: **startTrip** (`SCHEDULED → IN_USE`), **submitVehicle** (`IN_USE → COMPLETED`, vehicle released), **generateBill**, **makePayment**.
 
-![Diagram](diagrams/09_Car_Rental_System_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/09_Car_Rental_System_Notes-03.png)
 
 ## Step 4 – Concurrency (the key discussion point)
 Two users try to reserve the same car at the same moment. We need two safeguards:
@@ -77,7 +77,7 @@ public boolean reserve(int vehicleId, int reservationId, LocalDate from, LocalDa
 Availability uses `DateInterval.overlaps(other)`: a new booking is allowed only if its dates don't overlap any existing booking of that vehicle.
 
 ## Step 5 – Billing and payment (Strategy)
-![Diagram](diagrams/09_Car_Rental_System_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/09_Car_Rental_System_Notes-04.png)
 Adding hourly billing or card payment means adding a new `BillingStrategy` or `PaymentStrategy` class ([Strategy pattern](02_Strategy_Pattern_Notes.md)).
 
 ## Design points to mention

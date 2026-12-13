@@ -21,11 +21,11 @@ An `EmployeeDao` can read, create, update and delete employees. Not everyone sho
 
 **Employee DAO with a protection proxy**
 
-![Diagram](diagrams/13_Proxy_Pattern_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/13_Proxy_Pattern_Notes-01.png)
 
 **allowed and denied**
 
-![Diagram](diagrams/13_Proxy_Pattern_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/13_Proxy_Pattern_Notes-02.png)
 
 *The proxy guards the real object*
 

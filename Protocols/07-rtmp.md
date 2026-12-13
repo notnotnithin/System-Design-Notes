@@ -8,11 +8,11 @@
 
 ## Overview
 
-![RTMP overview](images/07-rtmp--overview.jpg)
+![RTMP overview](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/07-rtmp--overview.jpg)
 
 ### How the layers fit together (outer to inner)
 
-![Diagram](diagrams/07-rtmp-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/07-rtmp-01.png)
 
 ## In-depth explanation of the example (plain-language version)
 
@@ -91,31 +91,31 @@ After about 30 minutes, OBS sends `FCUnpublish` and `deleteStream`. The server c
 
 ### Step 1: HANDSHAKE – TCP, then RTMP’s own
 
-![RTMP step 1](images/07-rtmp--step1.jpg)
+![RTMP step 1](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/07-rtmp--step1.jpg)
 
 ### Step 2: CONNECT – To the server’s live app
 
-![RTMP step 2](images/07-rtmp--step2.jpg)
+![RTMP step 2](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/07-rtmp--step2.jpg)
 
 ### Step 3: MAKE A STREAM – createStream returns stream 1
 
-![RTMP step 3](images/07-rtmp--step3.jpg)
+![RTMP step 3](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/07-rtmp--step3.jpg)
 
 ### Step 4: PUBLISH – The stream key goes live
 
-![RTMP step 4](images/07-rtmp--step4.jpg)
+![RTMP step 4](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/07-rtmp--step4.jpg)
 
 ### Step 5: VIDEO AND SOUND – Metadata, settings, then frames
 
-![RTMP step 5](images/07-rtmp--step5.jpg)
+![RTMP step 5](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/07-rtmp--step5.jpg)
 
 ### Step 6: STOP STREAMING – FCUnpublish and deleteStream
 
-![RTMP step 6](images/07-rtmp--step6.jpg)
+![RTMP step 6](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/07-rtmp--step6.jpg)
 
 ### Lesson summary
 
-![RTMP summary](images/07-rtmp--summary.jpg)
+![RTMP summary](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/07-rtmp--summary.jpg)
 
 ## Packet flow (whole lesson)
 
@@ -140,11 +140,11 @@ After about 30 minutes, OBS sends `FCUnpublish` and `deleteStream`. The server c
 
 ### Sequence diagram
 
-![Diagram](diagrams/07-rtmp-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/07-rtmp-02.png)
 
 *The lesson's own sequence diagram:*
 
-![RTMP sequence](images/07-rtmp--sequence.jpg)
+![RTMP sequence](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/07-rtmp--sequence.jpg)
 
 ## Packet decoder screenshots
 
@@ -154,19 +154,19 @@ The lesson's decoder view for the first, middle and last packet: headers, field 
 
 *192.168.1.10 → 203.0.113.10 · 66 B · t = 0.000s*
 
-![RTMP packet 1 decode](images/07-rtmp--packet1.jpg)
+![RTMP packet 1 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/07-rtmp--packet1.jpg)
 
 ### Packet 9: RTMP – releaseStream()|FCPublish()|createStream()
 
 *192.168.1.10 → 203.0.113.10 · 203 B · t = 0.107s*
 
-![RTMP packet 9 decode](images/07-rtmp--packet9.jpg)
+![RTMP packet 9 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/07-rtmp--packet9.jpg)
 
 ### Packet 16: RTMP – onStatus('NetStream.Unpublish.Success')
 
 *203.0.113.10 → 192.168.1.10 · 174 B · t = 1834.638s*
 
-![RTMP packet 16 decode](images/07-rtmp--packet16.jpg)
+![RTMP packet 16 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/07-rtmp--packet16.jpg)
 
 ---
 

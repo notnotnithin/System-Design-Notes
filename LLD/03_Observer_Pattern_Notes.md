@@ -22,11 +22,11 @@ An e-commerce app wants a **"Notify me when back in stock"** feature. Without th
 
 **Notify-me (back in stock) example**
 
-![Diagram](diagrams/03_Observer_Pattern_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/03_Observer_Pattern_Notes-01.png)
 
 **what happens on restock**
 
-![Diagram](diagrams/03_Observer_Pattern_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/03_Observer_Pattern_Notes-02.png)
 
 *Restock tells every observer*
 
@@ -52,7 +52,7 @@ public boolean purchase(int quantity) {
 
 **Weather station example**
 
-![Diagram](diagrams/03_Observer_Pattern_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/03_Observer_Pattern_Notes-03.png)
 
 ## Two styles
 - **Push:** the observable sends the new data inside `update(data)`.

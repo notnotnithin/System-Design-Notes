@@ -41,11 +41,11 @@ Code like `if (type == CIRCLE) shape = new Circle(); else if ...` is repeated in
 
 **Shapes, simple factory and factory-method creators**
 
-![Diagram](diagrams/05_Factory_Method_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/05_Factory_Method_Notes-01.png)
 
 **asking a creator for a shape**
 
-![Diagram](diagrams/05_Factory_Method_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/05_Factory_Method_Notes-02.png)
 
 ## Simple Factory vs Factory Method
 | | Simple Factory | Factory Method |

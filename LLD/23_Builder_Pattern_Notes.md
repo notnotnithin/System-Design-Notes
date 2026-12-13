@@ -22,11 +22,11 @@ A `Student` has many fields, and some are optional (`mobileNo`, `emailId`, `subj
 
 **Student builders**
 
-![Diagram](diagrams/23_Builder_Pattern_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/23_Builder_Pattern_Notes-01.png)
 
 **building an engineering student**
 
-![Diagram](diagrams/23_Builder_Pattern_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/23_Builder_Pattern_Notes-02.png)
 
 *The director calls the steps in order*
 

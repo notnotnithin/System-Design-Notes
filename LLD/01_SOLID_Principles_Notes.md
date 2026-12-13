@@ -28,7 +28,7 @@ SOLID is a set of five habits that keep object-oriented code easy to change. Wit
 
 **before and after**
 
-![Diagram](diagrams/01_SOLID_Principles_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/01_SOLID_Principles_Notes-01.png)
 
 *`InvoiceBad` stands for the original `Invoice` class that did three jobs.*
 
@@ -45,7 +45,7 @@ SOLID is a set of five habits that keep object-oriented code easy to change. Wit
 
 **extension without modification**
 
-![Diagram](diagrams/01_SOLID_Principles_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/01_SOLID_Principles_Notes-02.png)
 
 *`MongoInvoiceDao` is the "new feature": added without touching the other classes.*
 
@@ -81,7 +81,7 @@ public class DatabaseInvoiceDao implements InvoiceDao {
 
 **before and after**
 
-![Diagram](diagrams/01_SOLID_Principles_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/01_SOLID_Principles_Notes-03.png)
 
 **Rule of thumb:** if a child needs to throw "not supported" for a parent method, the hierarchy is wrong.
 
@@ -96,7 +96,7 @@ public class DatabaseInvoiceDao implements InvoiceDao {
 
 **small interfaces**
 
-![Diagram](diagrams/01_SOLID_Principles_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/01_SOLID_Principles_Notes-04.png)
 
 **Benefit:** classes stay small and focused, and a change to one interface affects only its users.
 
@@ -111,7 +111,7 @@ public class DatabaseInvoiceDao implements InvoiceDao {
 
 **depend on interfaces**
 
-![Diagram](diagrams/01_SOLID_Principles_Notes-05.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/01_SOLID_Principles_Notes-05.png)
 
 **Benefit:** you can swap implementations (also for tests) without touching the high-level class.
 

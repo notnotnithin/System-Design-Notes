@@ -16,7 +16,7 @@ A **hash map** stores **key → value** pairs and finds a value from its key in 
 
 ## The structure in the repo
 
-![Diagram](diagrams/12_HashMap_Internal_Implementation_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/12_HashMap_Internal_Implementation_Notes-01.png)
 
 - `hashTable` is the **array of buckets** (default size 16).
 - `Entry` is a node with a `key`, a `value` and a `next` pointer to the next entry in the same bucket.
@@ -24,13 +24,13 @@ A **hash map** stores **key → value** pairs and finds a value from its key in 
 
 ## How a key goes into a bucket
 
-![Diagram](diagrams/12_HashMap_Internal_Implementation_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/12_HashMap_Internal_Implementation_Notes-02.png)
 
 *Keys 8 and 16 share bucket 0, 1 and 9 share bucket 1, and so on: those are chains.*
 
 ## put(key, value)
 
-![Diagram](diagrams/12_HashMap_Internal_Implementation_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/12_HashMap_Internal_Implementation_Notes-03.png)
 
 *put: find the bucket, then update or append*
 
@@ -63,7 +63,7 @@ public void put(K key, V value) {
 
 ## get(key)
 
-![Diagram](diagrams/12_HashMap_Internal_Implementation_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/12_HashMap_Internal_Implementation_Notes-04.png)
 
 *get: same index, then walk the chain*
 

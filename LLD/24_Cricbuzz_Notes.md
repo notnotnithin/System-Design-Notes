@@ -30,18 +30,18 @@ Design the core of a cricket scoring application: teams, players, a match with i
 
 **Cricbuzz**
 
-![Diagram](diagrams/24_Cricbuzz_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/24_Cricbuzz_Notes-01.png)
 
 ## Step 3 – Hierarchy of a match
 
-![Diagram](diagrams/24_Cricbuzz_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/24_Cricbuzz_Notes-02.png)
 
-![Diagram](diagrams/24_Cricbuzz_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/24_Cricbuzz_Notes-03.png)
 
 ## Step 4 – One ball and the scorecards (Observer pattern)
 A ball decides its result (wicket or runs), changes the strike if needed, then **notifies observers**. The batting and bowling updaters each update their own scorecard, so the ball class does not know how scorecards work ([Observer pattern](03_Observer_Pattern_Notes.md)).
 
-![Diagram](diagrams/24_Cricbuzz_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/24_Cricbuzz_Notes-04.png)
 
 *A ball: outcome, strike change, notify observers*
 

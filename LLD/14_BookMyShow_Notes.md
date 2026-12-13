@@ -33,15 +33,15 @@ Note the **Controller → Service** layering: controllers are the entry points; 
 
 **BookMyShow**
 
-![Diagram](diagrams/14_BookMyShow_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/14_BookMyShow_Notes-01.png)
 
 ## Step 3 – Browse and book
 
-![Diagram](diagrams/14_BookMyShow_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/14_BookMyShow_Notes-02.png)
 
 ## Step 4 – Seat state
 
-![Diagram](diagrams/14_BookMyShow_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/14_BookMyShow_Notes-03.png)
 
 ## Step 5 – Concurrency: booking the same seat twice
 `Show.lockSeats(seatIds)` must be **all-or-nothing**: either every requested seat is locked for this user or none is. It works in four phases:
@@ -50,7 +50,7 @@ Note the **Controller → Service** layering: controllers are the entry points; 
 3. **Mark** all seats `LOCKED`.
 4. **Release** the per-seat locks in `finally`.
 
-![Diagram](diagrams/14_BookMyShow_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/LLD/diagrams/14_BookMyShow_Notes-04.png)
 
 *Atomic multi-seat locking*
 

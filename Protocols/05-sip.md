@@ -8,11 +8,11 @@
 
 ## Overview
 
-![SIP overview](images/05-sip--overview.jpg)
+![SIP overview](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/05-sip--overview.jpg)
 
 ### How the layers fit together (outer to inner)
 
-![Diagram](diagrams/05-sip-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/05-sip-01.png)
 
 ## In-depth explanation of the example (plain-language version)
 
@@ -95,31 +95,31 @@ Bob hangs up: **`BYE`** goes through the server to Alice, her phone replies **`2
 
 ### Step 1: SIGN IN – The phone tells the server where it is
 
-![SIP step 1](images/05-sip--step1.jpg)
+![SIP step 1](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/05-sip--step1.jpg)
 
 ### Step 2: CALL BOB – An INVITE, passed on by the server
 
-![SIP step 2](images/05-sip--step2.jpg)
+![SIP step 2](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/05-sip--step2.jpg)
 
 ### Step 3: RINGING – The answer retraces the route
 
-![SIP step 3](images/05-sip--step3.jpg)
+![SIP step 3](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/05-sip--step3.jpg)
 
 ### Step 4: ANSWERED – 200 OK, then ACK
 
-![SIP step 4](images/05-sip--step4.jpg)
+![SIP step 4](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/05-sip--step4.jpg)
 
 ### Step 5: TALKING – Voice flows as RTP
 
-![SIP step 5](images/05-sip--step5.jpg)
+![SIP step 5](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/05-sip--step5.jpg)
 
 ### Step 6: HANG UP – BYE, and 200 OK
 
-![SIP step 6](images/05-sip--step6.jpg)
+![SIP step 6](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/05-sip--step6.jpg)
 
 ### Lesson summary
 
-![SIP summary](images/05-sip--summary.jpg)
+![SIP summary](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/05-sip--summary.jpg)
 
 ## Packet flow (whole lesson)
 
@@ -149,11 +149,11 @@ Bob hangs up: **`BYE`** goes through the server to Alice, her phone replies **`2
 
 ### Sequence diagram
 
-![Diagram](diagrams/05-sip-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/diagrams/05-sip-02.png)
 
 *The lesson's own sequence diagram:*
 
-![SIP sequence](images/05-sip--sequence.jpg)
+![SIP sequence](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/05-sip--sequence.jpg)
 
 ## Packet decoder screenshots
 
@@ -163,19 +163,19 @@ The lesson's decoder view for the first, middle and last packet: headers, field 
 
 *192.168.1.10 → 203.0.113.50 · 349 B · t = 0.000s*
 
-![SIP packet 1 decode](images/05-sip--packet1.jpg)
+![SIP packet 1 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/05-sip--packet1.jpg)
 
 ### Packet 11: SIP/SDP – Status: 200 OK (INVITE)
 
 *203.0.113.50 → 192.168.1.10 · 570 B · t = 6.346s*
 
-![SIP packet 11 decode](images/05-sip--packet11.jpg)
+![SIP packet 11 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/05-sip--packet11.jpg)
 
 ### Packet 21: SIP – Status: 200 OK (BYE)
 
 *203.0.113.50 → 198.51.100.200 · 298 B · t = 9.868s*
 
-![SIP packet 21 decode](images/05-sip--packet21.jpg)
+![SIP packet 21 decode](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/Protocols/images/05-sip--packet21.jpg)
 
 ---
 

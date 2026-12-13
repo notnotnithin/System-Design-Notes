@@ -20,7 +20,7 @@ Sources:
 <!-- diagram:28-0 -->
 **API gateway routes by endpoint**
 
-![Diagram](diagrams/28_API_Gateway_Concepts_Notes-01.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/28_API_Gateway_Concepts_Notes-01.png)
 <!-- /diagram:28-0 -->
 
 
@@ -32,7 +32,7 @@ It **accepts the client's API request and routes it to the correct backend servi
 <!-- diagram:28-1 -->
 **Load balancer: instances of one service only**
 
-![Diagram](diagrams/28_API_Gateway_Concepts_Notes-02.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/28_API_Gateway_Concepts_Notes-02.png)
 <!-- /diagram:28-1 -->
 
 
@@ -64,7 +64,7 @@ An API gateway **accepts the client's API request and routes it to the correct b
 <!-- diagram:28-2 -->
 **API composition: one call, many services**
 
-![Diagram](diagrams/28_API_Gateway_Concepts_Notes-03.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/28_API_Gateway_Concepts_Notes-03.png)
 <!-- /diagram:28-2 -->
 
 
@@ -86,7 +86,7 @@ The problem: the **"My Orders" page** on a **mobile client** calls REST APIs to 
 <!-- diagram:28-3 -->
 **Authentication at the gateway**
 
-![Diagram](diagrams/28_API_Gateway_Concepts_Notes-04.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/28_API_Gateway_Concepts_Notes-04.png)
 <!-- /diagram:28-3 -->
 
 
@@ -120,7 +120,7 @@ The rules you can set: **manage burst limit** (the **maximum number of concurren
 <!-- diagram:28-4 -->
 **Service discovery behind the gateway**
 
-![Diagram](diagrams/28_API_Gateway_Concepts_Notes-05.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/28_API_Gateway_Concepts_Notes-05.png)
 <!-- /diagram:28-4 -->
 
 
@@ -162,7 +162,7 @@ Other capabilities: **request / response transformation, response caching and lo
 <!-- diagram:28-5 -->
 **Scaling the gateway across zones and regions**
 
-![Diagram](diagrams/28_API_Gateway_Concepts_Notes-06.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/28_API_Gateway_Concepts_Notes-06.png)
 <!-- /diagram:28-5 -->
 
 
@@ -191,7 +191,7 @@ The **client reaches the system through DNS** (**AWS Route 53, Azure Traffic Man
 <!-- diagram:28-6 -->
 **What Microservice A needs to call Microservice B**
 
-![Diagram](diagrams/28_API_Gateway_Concepts_Notes-07.png)
+![Diagram](https://raw.githubusercontent.com/notnotnithin/System-Design-Notes/main/HLD/diagrams/28_API_Gateway_Concepts_Notes-07.png)
 <!-- /diagram:28-6 -->
 
 
